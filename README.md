@@ -1,141 +1,148 @@
-# Revivir el i'm Watch (2026)
+# Reviving the i'm Watch (2026)
 
-El **i'm Watch** de i'm SpA (Italia, 2012) fue uno de los primeros relojes inteligentes con Android. Su
-nube (i'm Cloud) se apagó hacia 2016 y el reloj se quedó sin datos ni actualizaciones. Este repositorio
-reúne todo lo necesario para revivir uno:
-- el cable USB;
-- el acceso por adb;
-- un respaldo del eMMC;
-- un emulador que corre su firmware;
-- apps nuevas (carátulas, clima con avisos);
-- un módulo de kernel que enciende la pantalla al girar la muñeca;
-- una nube falsa;
-- una correa imprimible.
+The **i'm Watch** by i'm SpA (Italy, 2012) was one of the first Android smartwatches. Its cloud (i'm
+Cloud) shut down around 2016, which left the watch with no data and no updates. This repository has
+everything needed to bring one back:
+- the USB cable;
+- adb access;
+- an eMMC backup;
+- an emulator that runs the watch's own firmware;
+- new apps (watch faces, weather with alerts);
+- a kernel module that turns the screen on when you raise your wrist;
+- a fake cloud;
+- a printable strap.
 
-![Carátulas](docs/caratulas.png)
+The sub-folder READMEs and the code comments are in Spanish. Folder names are Spanish too; the table in
+section 2 translates them.
 
-## El reloj
+![Watch faces](docs/caratulas.png)
+
+## The watch
 
 | | |
 |---|---|
 | SoC | Freescale **i.MX233** (ARM926EJ-S, 454 MHz) |
-| Pantalla | 240x240 táctil (FocalTech FT5x06, I2C 0x38), framebuffer `mxsfb` RGB888 con doble búfer (virtual 240x480) |
-| Sistema | Android **1.6 Donut (API 4)**, kernel Linux 2.6.35.7, firmware `2.2.2_release_dev` (la imagen "i'm Droid" con adb, ya rooteada) |
-| Almacenamiento | eMMC de 3.6 GB: p1 FAT32 `/imdata` (= `/sdcard`), p3 factory, p4 bootstream SB, p5 `/system` ext3, p6 `/data` ext3 |
-| Sensores | Acelerómetro y magnetómetro ST LSM303DLHC (I2C 0x19/0x1E), micrófono ADMP441 (I2S), bocina por el DAC del SoC |
-| Radio | Bluetooth clásico con la pila Stonestreet One Bluetopia (PAN, SPP, HFP, MAP). No tiene BLE, Wi-Fi ni GPS |
-| No tiene | Vibrador, sensor de luz, sensor de ritmo cardiaco |
+| Display | 240x240 touchscreen (FocalTech FT5x06, I2C 0x38), `mxsfb` framebuffer, RGB888, double-buffered (virtual 240x480) |
+| System | Android **1.6 Donut (API 4)**, Linux kernel 2.6.35.7, firmware `2.2.2_release_dev` (the "i'm Droid" image with adb, already rooted) |
+| Storage | 3.6 GB eMMC: p1 FAT32 `/imdata` (= `/sdcard`), p3 factory, p4 SB bootstream, p5 `/system` ext3, p6 `/data` ext3 |
+| Sensors | ST LSM303DLHC accelerometer + magnetometer (I2C 0x19/0x1E), ADMP441 microphone (I2S), speaker on the SoC DAC |
+| Radio | Classic Bluetooth on the Stonestreet One Bluetopia stack (PAN, SPP, HFP, MAP). No BLE, Wi-Fi or GPS |
+| Missing | Vibration motor, light sensor, heart-rate sensor |
 
-## 1. El cable: el jack de 3.5 mm es USB
+## 1. The cable: the 3.5 mm jack is USB
 
-El jack de "audífonos" del reloj es en realidad **USB 2.0**: carga y datos. El cable original era propio y
-su pinout no estaba publicado. Lo sacamos midiendo:
+The watch's "headphone" jack is actually **USB 2.0**: charging and data. The original cable was
+proprietary and its pinout was never published. We worked it out with a multimeter:
 
-![Cable USB](docs/cable_usb_jack.svg)
+![USB cable](docs/cable_usb_jack.svg)
 
-| Sección del plug TRRS | Señal | Color USB | Pin USB-A |
+| TRRS plug section | Signal | USB wire colour | USB-A pin |
 |---|---|---|---|
-| Base (manga, junto al cuerpo) | VBUS 5 V | rojo | 1 |
-| Anillo 1 | GND | negro | 4 |
-| Anillo 2 | D− (o D+) | blanco | 2 |
-| Punta | D+ (o D−) | verde | 3 |
+| Sleeve (next to the body) | VBUS 5 V | red | 1 |
+| Ring 1 | GND | black | 4 |
+| Ring 2 | D− (or D+) | white | 2 |
+| Tip | D+ (or D−) | green | 3 |
 
-- **Cómo se midió.** Con la batería desconectada y el multímetro en modo diodo, la roja en GND y la negra
-  en la base dan ~779 mV estables: es el diodo de protección de VBUS. Al invertir las puntas, la lectura
-  sube hasta OL mientras se cargan los capacitores de entrada. La punta y el anillo 2 dan OL en los dos
-  sentidos: son la pareja de datos.
-- **Por qué VBUS va en la base.** Al meter el plug, la base es la única sección que no roza el contacto de
-  GND, así que no hace un corto momentáneo.
-- **D+ y D−.** Si la computadora no ve el reloj, intercambia el verde y el blanco. Invertirlos no daña
-  nada.
-- **Cuidado con los cables genéricos** "USB a 3.5 mm" de carga: ponen 5 V en la punta y GND en la base.
-  En este reloj eso invierte VBUS y GND, así que mide cualquier cable antes de conectarlo.
-- **La batería original estaba inflada** y se cambió por una nueva antes de las pruebas.
+(The diagram labels are in Spanish: *Base (manga)* = sleeve, *Anillo* = ring, *Punta* = tip.)
 
-![Pads del jack y del cargador](docs/fotos/interior_pads_jack.jpg)
+- **How it was measured.** With the battery disconnected and the multimeter in diode mode, red probe on
+  GND and black on the sleeve reads a steady ~779 mV: that is the VBUS protection diode. With the probes
+  reversed, the reading climbs to OL while the input capacitors charge. Tip and ring 2 read OL both ways:
+  they are the data pair.
+- **Why VBUS is on the sleeve.** When you insert the plug, the sleeve is the only section that never
+  slides past the GND contact, so it cannot cause a momentary short.
+- **D+ and D−.** If the computer does not see the watch, swap the green and white wires. Swapping them
+  does no harm.
+- **Watch out for generic "USB to 3.5 mm" charging cables.** They put 5 V on the tip and GND on the
+  sleeve. On this watch that reverses VBUS and GND, so measure any cable before you plug it in.
+- **The original battery was swollen.** It was replaced with a new one before any testing.
 
-*Interior, con la tapa abierta y la batería inflada ya retirada. Los pads plateados grandes de arriba
-son las patas del jack de 3.5 mm (el cuerpo negro asoma a la derecha). El pad rectangular de arriba a la
-derecha es GND: tiene continuidad con el negativo de la batería.*
+![Jack pads](docs/fotos/interior_pads_jack.jpg)
 
-### Conectarse
+*Inside, with the back open and the swollen battery removed. The large silver pads at the top are the
+3.5 mm jack's solder pads; the black jack body shows on the right. The rectangular pad at the top right is
+GND: it has continuity with the battery negative.*
 
-Por USB, el reloj aparece solo como **"RNDIS/Ethernet Gadget"** (VID 0525, PID a4a2). No ofrece
-almacenamiento masivo ni adb por USB: **adb va por red**. El reloj tiene una IP fija, `10.0.0.168`, en su
+### Connecting
+
+Over USB the watch shows up only as **"RNDIS/Ethernet Gadget"** (VID 0525, PID a4a2). It offers no mass
+storage and no USB adb: **adb runs over the network**. The watch has a fixed IP, `10.0.0.168`, on its
 `usb0`.
 
 ```bash
-# macOS: la interfaz nueva (enXX) aparece al conectar el reloj
+# macOS: a new interface (enXX) appears when you plug the watch in
 sudo ifconfig en18 inet 10.0.0.1 netmask 255.255.255.0 alias
 adb connect 10.0.0.168:5555
 adb -s 10.0.0.168:5555 shell
 ```
 
-Si reinicias el reloj, el Mac pierde el alias y hay que volver a ponerlo. La guía oficial de i'm SpA
-(archivada en Wayback) usaba la misma IP.
+If the watch reboots, the Mac loses the alias and you have to add it again. i'm SpA's official guide
+(archived on the Wayback Machine) used the same IP.
 
-> **Advertencias del reloj real**
-> - **No leas `/sys/class/regulator/*`:** reinicia el reloj (oops del kernel).
-> - **`www.imcloud.com` pertenece a otra persona desde 2016.** Este repo la bloquea en el `hosts` del
->   reloj y del emulador.
-> - **Respalda antes de tocar `/system`:** `adb pull /dev/block/mmcblk0` (~1.2 MB/s). El `nc` de busybox
->   corta las copias.
+> **Warnings for the real watch**
+> - **Do not read `/sys/class/regulator/*`:** it reboots the watch (kernel oops).
+> - **`www.imcloud.com` has belonged to someone else since 2016.** This repo blocks it in the watch's
+>   and the emulator's `hosts` file.
+> - **Back up before you touch `/system`:** `adb pull /dev/block/mmcblk0` (~1.2 MB/s). Busybox `nc`
+>   truncates copies.
 
-## 2. Qué hay en el repositorio
+## 2. What is in the repository
 
-| Carpeta | Qué es |
+| Folder | What it is |
 |---|---|
-| [`complementarias/caratulas`](complementarias/caratulas/README.md) | APK con 7 carátulas: Gradiente, Tourbillon, Buceo, Anillo, Cifras, Panel y Franjas. Salen en el selector de relojes del launcher (mantén presionada la hora). |
-| [`complementarias/clima`](complementarias/clima/README.md) | App **Clima** con datos de Open-Meteo para varias ciudades y 4 páginas por ciudad. Avisa con sonido y alerta en pantalla cuando empieza a llover o la temperatura baja a 10° o menos. También alimenta la app de clima original. |
-| [`complementarias/sensores`](complementarias/sensores/README.md) | Mapa de sensores y pines. `modulo_muneca/` es un módulo de kernel propio (`muneca.ko`): enciende la pantalla al girar la muñeca y la apaga al bajar el brazo, usando INT1 del LSM303DLHC (GPIO1_13), incluso desde suspensión. |
-| [`complementarias/nube`](complementarias/nube/README.md) | **i'm Cloud falso**: servidor HTTPS que contesta al agente del reloj (imagent) con clima, noticias y citas. |
-| [`complementarias/plan_complementarias.md`](complementarias/plan_complementarias.md) | Ideas e investigación: iPhone, Bluetooth, notificaciones. |
-| [`emulador`](emulador/README.md) | El **firmware del reloj corriendo en un emulador** en un Mac con Apple Silicon: QEMU1 de las SDK Tools 25.1.7 bajo Rosetta 2, con un parche de señales en `rosetta/`. `build/scripts/build_apk.sh` compila APKs para API 4 sin Gradle. |
-| [`espejo`](espejo/README.md) | Espejo en el navegador: ve la pantalla del reloj o del emulador y mándale toques y teclas. |
-| [`herramientas`](herramientas/README.md) | `imgkit`: extrae, edita y reempaca las imágenes ext3 del reloj en macOS, sin montarlas. |
-| [`correa`](correa/README.md) | Correa de TPU paramétrica en OpenSCAD, con cierre de botón o hebilla, y sus STL listos para imprimir. |
-| `perfil_memoria` | Perfil de memoria del reloj (~2 MB libres) y plan para aligerarlo. |
-| `trabajo/p5` | Copia extraída de la partición `/system` del reloj. |
-| `trabajo/decomp` | Apps del sistema decompiladas con jadx: imagent, clima, launcher, iws, sport… |
-| `trabajo/kernel_src` | Fuentes del kernel usadas como referencia para el módulo. |
-| `respaldo_*` | Respaldos de lo que se cambió en el reloj (hosts, apps quitadas, datos del clima), con instrucciones para restaurar. |
-| `imdata_extraido` | Calibración de los sensores y metadatos de actualizaciones de `/imdata`. |
+| [`complementarias/caratulas`](complementarias/caratulas/README.md) (watch faces) | APK with 7 watch faces: Gradiente, Tourbillon, Buceo, Anillo, Cifras, Panel and Franjas. They appear in the launcher's watch picker (long-press the time). |
+| [`complementarias/clima`](complementarias/clima/README.md) (weather) | **Clima** app with Open-Meteo data for several cities and 4 pages per city. It plays a sound and shows an on-screen alert when rain starts or the temperature drops to 10 °C or below. It also feeds the stock weather app. |
+| [`complementarias/sensores`](complementarias/sensores/README.md) (sensors) | Sensor and pin map. `modulo_muneca/` is our own kernel module (`muneca.ko`): it turns the screen on when you raise your wrist and off when you lower your arm, using the LSM303DLHC INT1 line (GPIO1_13), even from suspend. |
+| [`complementarias/nube`](complementarias/nube/README.md) (cloud) | **Fake i'm Cloud**: an HTTPS server that answers the watch's agent (imagent) with weather, news and appointments. |
+| [`complementarias/plan_complementarias.md`](complementarias/plan_complementarias.md) | Ideas and research: iPhone, Bluetooth, notifications. |
+| [`emulador`](emulador/README.md) (emulator) | The **watch's firmware running in an emulator** on an Apple Silicon Mac: QEMU1 from SDK Tools 25.1.7 under Rosetta 2, with a signal patch in `rosetta/`. `build/scripts/build_apk.sh` builds API 4 APKs without Gradle. |
+| [`espejo`](espejo/README.md) (mirror) | Browser mirror: see the watch's or the emulator's screen and send it taps and keys. |
+| [`herramientas`](herramientas/README.md) (tools) | `imgkit`: extracts, edits and repacks the watch's ext3 images on macOS without mounting them. |
+| [`correa`](correa/README.md) (strap) | Parametric TPU strap in OpenSCAD, with a button or buckle closure, plus print-ready STLs. |
+| `perfil_memoria` (memory profile) | Memory profile of the watch (~2 MB free) and a plan to slim it down. |
+| `trabajo/p5` | Extracted copy of the watch's `/system` partition. |
+| `trabajo/decomp` | System apps decompiled with jadx: imagent, weather, launcher, iws, sport… |
+| `trabajo/kernel_src` | Kernel sources used as a reference for the module. |
+| `respaldo_*` (backups) | Backups of everything changed on the watch (hosts, removed apps, weather data), with restore instructions. |
+| `imdata_extraido` | Sensor calibration and update metadata from `/imdata`. |
 
-### Clima
+### Weather
 
-![Clima](docs/clima.png)
+![Weather](docs/clima.png)
 
-## 3. Compilar e instalar una app
+## 3. Building and installing an app
 
 ```bash
 E=$PWD/emulador P=$PWD/complementarias/clima
 KS=$E/build/prueba-debug.keystore FW_DIR=$PWD/trabajo/p5/arbol/framework \
   bash $E/build/scripts/build_apk.sh $P $E/sdk25/platforms/android-4/android.jar $P/out
-adb -s emulator-5554 install -r $P/out/app.apk      # emulador
-adb -s 10.0.0.168:5555 install -r $P/out/app.apk    # reloj real
+adb -s emulator-5554 install -r $P/out/app.apk      # emulator
+adb -s 10.0.0.168:5555 install -r $P/out/app.apk    # real watch
 ```
 
-- Necesitas JDK 17 y `d8`.
-- `FW_DIR` revisa que cada clase o método que usa la app exista en el framework real del reloj.
-- La llave `prueba-debug.keystore` es solo de depuración. Firma siempre con la misma para poder actualizar.
+- You need JDK 17 and `d8`.
+- `FW_DIR` checks that every class and method the app uses exists in the watch's real framework.
+- `prueba-debug.keystore` is a debug-only key. Always sign with the same key so updates install over the
+  previous version.
 
-## 4. Lo que NO está aquí
+## 4. What is NOT here
 
-- **Datos personales:** el respaldo completo del eMMC, las particiones (`/data` tiene mensajes, cuentas y
-  fotos) y la galería de `/imdata`.
-- **Discos del emulador:** `userdata`, la SD (es copia de p1) y la caché. `emulador/avd/*.ini` y
-  `config.ini` sí están.
-- **La llave TLS de la nube falsa.** Genera una propia (ver `complementarias/nube/README.md`).
+- **Personal data:** the full eMMC backup, the partitions (`/data` holds messages, accounts and photos)
+  and the `/imdata` gallery.
+- **Emulator disks:** `userdata`, the SD card (a copy of p1) and the cache. The AVDs' `config.ini` files
+  are included. `correr_emulador.sh` regenerates `emulador/avd/*.ini` on every start, because it holds the
+  absolute path of your copy.
+- **The fake cloud's TLS key.** Generate your own (see `complementarias/nube/README.md`).
 
-`emulador/system_reloj_emu.img` (el `/system` del reloj, ya adaptado) sí está, así que el emulador arranca
-sin el reloj. Para la SD, copia la p1 de tu propio reloj (`adb pull /dev/block/mmcblk0p1`) y ponle una
-tabla de particiones como se explica en `emulador/README.md`. Si no tienes SD, crea un AVD con una SD
-vacía.
+`emulador/system_reloj_emu.img` (the watch's `/system`, already adapted) is included, so the emulator
+boots without a watch. For the SD card, copy p1 from your own watch (`adb pull /dev/block/mmcblk0p1`) and
+add a partition table as described in `emulador/README.md`. If you have no SD image, create the AVD with
+an empty SD card.
 
-## Créditos y licencias
+## Credits and licences
 
-- El firmware, las apps de i'm SpA y el código decompilado pertenecen a sus dueños. Se incluyen solo como
-  referencia para conservar el dispositivo.
-- El SDK de Android (`emulador/sdk25`, `emulador/sdk_api4_system`) está bajo la licencia del SDK de Android.
-- El kernel Linux está bajo GPLv2.
-- Lo demás (apps, módulo, scripts, correa y documentación) es trabajo propio de este proyecto.
+- The firmware, i'm SpA's apps and the decompiled code belong to their owners. They are included only as
+  a reference for preserving the device.
+- The Android SDK (`emulador/sdk25`, `emulador/sdk_api4_system`) is under the Android SDK licence.
+- The Linux kernel is under GPLv2.
+- Everything else (apps, module, scripts, strap and docs) is this project's own work.
