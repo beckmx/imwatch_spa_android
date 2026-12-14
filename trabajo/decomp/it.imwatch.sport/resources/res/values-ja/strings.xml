@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">アプリの設定</string>
+    <string name="application_configuration_dialog_message">アプリの設定が見つかりません。i\'m Cloudをチェックしてください</string>
+    <string name="application_connection_dialog_title">アプリの接続</string>
+    <string name="application_connection_dialog_message">インターネットに接続されていません</string>
+    <string name="service_disconnected">今、電話をすることはできません。 しばらくしてから試してください。</string>
+    <string name="emergency_call_dialog_number_for_display">緊急通報番号</string>
+    <string name="no_preferred_phone">お気に入りの電話が設定されていません</string>
+    <string name="no_preferred_phone_connected">接続されている電話が存在しません</string>
+    <string name="device_disconnected">Bluetooth プロファイルが未接続です。 再試行してください。</string>
+    <string name="hfp_disconnected">Bluetoothを使った電話のプロファイルが有効化されていません。 有効化して再試行してください。</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth OFF</string>
+    <string name="dialog_bluetooth_power_message">BluetoothがOFFになっています。 BluetoothをONにして続けますか？</string>
+    <string name="contact_service_disconnected">今、連絡先をダウンロードすることはできません。 しばらくしてから試してください。</string>
+    <string name="menu_settings">設定</string>
+    <string name="error_binding">Bluetoothを使ってコミュニケーションできません</string>
+    <string name="ask_turn_on_bt">BluetoothがOFFになっています。 ONにしてから続けてください</string>
+    <string name="no_devices">利用できるデバイスがありません。 新しいデバイスを検索</string>
+    <string name="loading">読み込み</string>
+    <string name="bluetooth_start_discovery">新しいデバイスを検索…</string>
+    <string name="not_compatible">このデバイスはアプリと互換性がありません</string>
+    <string name="connecting">接続…</string>
+    <string name="error">エラー</string>
+    <string name="connection_error">接続のエラー。 もう一度試してください。</string>
+    <string name="chronometer">クロノメーター</string>
+    <string name="chart">グラフ</string>
+    <string name="stop_label">ストップ</string>
+    <string name="start_label">スタート</string>
+    <string name="list_of_devices">デバイスのリスト</string>
+    <string name="searching">検索中です...</string>
+    <string name="dialog_stop_button">ストップ</string>
+    <string name="dialog_continue_button">続ける</string>
+    <string name="dialog_stop_text">トレーニングを終了しますか？</string>
+    <string name="time_">時間:</string>
+    <string name="lap">ラップ</string>
+    <string name="max">最高</string>
+    <string name="skip_label">スキップ</string>
+</resources>

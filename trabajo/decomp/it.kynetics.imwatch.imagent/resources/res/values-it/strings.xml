@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Configurazione app</string>
+    <string name="application_configuration_dialog_message">Conf. app mancante. Controlla i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Conn. app</string>
+    <string name="application_connection_dialog_message">Nessuna connessione ad internet</string>
+    <string name="service_disconnected">Impossibile effettuare una chiamata ora. Riprova tra un momento</string>
+    <string name="emergency_call_dialog_number_for_display">Numero di emergenza</string>
+    <string name="no_preferred_phone">Nessun telefono configurato come preferito</string>
+    <string name="no_preferred_phone_connected">Nessun telefono connesso</string>
+    <string name="device_disconnected">Profilo Bluetooth non connesso. Riprova.</string>
+    <string name="hfp_disconnected">Profilo Bluetooth Chiamate non connesso. Attivalo e riprova.</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth spento</string>
+    <string name="dialog_bluetooth_power_message">Il bluetooth è spento. Vuoi accenderlo e continuare?</string>
+    <string name="contact_service_disconnected">Impossibile scaricare i contatti ora. Riprova tra un momento</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">Aggiornamento Firmware</string>
+    <string name="notification_text_new_firmware">Nuovo firmware disponibile!</string>
+    <string name="notification_title_offline">Non in linea</string>
+    <string name="message_new_firmware">E\' disponibile un nuovo firmware. Per scaricarlo ed aggiornare il dispositivo accedere al sito i\'m Cloud.</string>
+    <string name="notification_text_offline">Il dispositivo non è in rete</string>
+    <string name="notification_title_update_error">Errore i\'m Cloud</string>
+    <string name="notification_text_update_error">Errore contatto servizio i\'m Cloud</string>
+    <string name="notification_title_confirmation">Registra il dispositivo</string>
+    <string name="notification_text_confirmation">Clicca per confermare</string>
+    <string name="message_confirmation">Conferma che la registrazione di questo dispositivo è per l\'utente indicato di seguito. Se pensi si tratti di un errore interrompi la registrazione.</string>
+    <string name="confirm">Conferma</string>
+    <string name="deny">Interrompi</string>
+    <string name="alert_foregorund_text">&lt;b&gt;%1$s&lt;/b&gt; si sta comportando in maniera anomala.\nL\'applicazione verrà terminata</string>
+    <string name="alert_foreground_title">Attenzione</string>
+    <string name="notification_title_new_terms">Termini di licenza</string>
+    <string name="notification_text_new_terms">Accetta i nuovi termini di licenza</string>
+    <string name="message_new_terms">Per favore visita il sito di i\'m Cloud e accetta i nuovi termini di licenza sotto la sezione \'Personal Info\'.</string>
+    <string name="message_register_device">Vai sul sito i\'m Cloud e registra il tuo dispositivo.</string>
+    <string name="message_remove_device">Qualcosa non va con la registrazione del tuo dispositivo. Vai sul sito i\'m Cloud, rimuovi il tuo dispositivo e ripeti la registrazione. Se il problema persiste contatta l\'assistenza.</string>
+    <string name="perm_update_label">Sync con i\'m Cloud</string>
+    <string name="perm_update_description">Permette all\'app di ricevere la configurazione ed i dati da i\'m Cloud</string>
+    <string name="perm_update_internal_label">Sync con i\'m Cloud (sistema)</string>
+    <string name="perm_update_internal_description">Permette all\'app di sistema di ricevere la configurazione ed i dati da i\'m Cloud</string>
+    <string name="sync_status_notif_title">Non sincronizzato</string>
+    <string name="sync_status_notif_summary">Clicca per sincronizzare</string>
+    <string name="fake_data_message">I dati visualizzati in alcune app sono dati di esempio. Configura le tue app su i\'m Cloud.</string>
+</resources>

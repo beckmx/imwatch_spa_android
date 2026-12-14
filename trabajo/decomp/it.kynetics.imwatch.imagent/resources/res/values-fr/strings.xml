@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Configuration app.</string>
+    <string name="application_configuration_dialog_message">Aucune configuration app. Vérifier i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Connexion app.</string>
+    <string name="application_connection_dialog_message">Aucune connexion internet</string>
+    <string name="service_disconnected">Impossible d\'effectuer un appel maintenant. Réessayez un peu plus tard</string>
+    <string name="emergency_call_dialog_number_for_display">Numéro d\'urgence</string>
+    <string name="no_preferred_phone">Aucun téléphone configuré comme favori</string>
+    <string name="no_preferred_phone_connected">Aucun téléphone connecté</string>
+    <string name="device_disconnected">Profil Bluetooth non connecté. Essayez encore.</string>
+    <string name="hfp_disconnected">Le profil appels Bluetooth n\'est pas activé. Activez-le et réessayez</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth désactivé</string>
+    <string name="dialog_bluetooth_power_message">Le Bluetooth est désactivé. Voulez-vous l\'activer et continuer ?</string>
+    <string name="contact_service_disconnected">Impossible de télécharger les contacts maintenant. Réessayez un peu plus tard</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">Mise à jour du micrologiciel</string>
+    <string name="notification_text_new_firmware">Nouveau micrologiciel disponible !</string>
+    <string name="notification_title_offline">Hors connexion</string>
+    <string name="message_new_firmware">Un nouveau micrologiciel est maintenant disponible. Veuillez visiter le site Internet i\'m Cloud pour le télécharger et mettre votre dispositif à jour.</string>
+    <string name="notification_text_offline">Le dispositif est hors connexion</string>
+    <string name="notification_title_update_error">Erreur i\'m Cloud</string>
+    <string name="notification_text_update_error">Erreur en contactant i\'m Cloud</string>
+    <string name="notification_title_confirmation">Enregistrer le dispositif</string>
+    <string name="notification_text_confirmation">Cliquer ici pour confirmer</string>
+    <string name="message_confirmation">Veuillez confirmer que vous souhaitez enregistrer ce dispositif au nom de l\'utilisateur indiqué ci-dessous. Si vous pensez que c\'est une erreur, refusez l\'enregistrement.</string>
+    <string name="confirm">Confirmer</string>
+    <string name="deny">Refuser</string>
+    <string name="notification_title_new_terms">Termes et Conditions</string>
+    <string name="notification_text_new_terms">Accepter les nouveaux termes et conditions</string>
+    <string name="message_new_terms">Veuillez visiter le site Internet i\'m Cloud et accepter les nouveaux Termes et Conditions dans la section « Informations personnelles ».</string>
+    <string name="message_register_device">Veuillez visiter le site Internet i\'m Cloud et enregistrer votre dispositif.</string>
+    <string name="message_remove_device">Quelque chose ne va pas avec l\'enregistrement de votre dispositif. Essayer de visiter le site Internet i\'m Cloud, de supprimer votre dispositif, puis de l\'enregistrer de nouveau. Si le problème persiste, contacter le service de support.</string>
+    <string name="sync_status_notif_title">Non synchronisé</string>
+    <string name="sync_status_notif_summary">Cliquer pour synchroniser</string>
+    <string name="fake_data_message">Les données affichées dans certaines applications sont des données à titre d\'exemple. Configurer les applications sur i\'m Cloud.</string>
+</resources>

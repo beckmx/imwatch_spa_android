@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Configurazione app</string>
+    <string name="application_configuration_dialog_message">Conf. app mancante. Controlla i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Conn. app</string>
+    <string name="application_connection_dialog_message">Nessuna connessione ad internet</string>
+    <string name="service_disconnected">Impossibile effettuare una chiamata ora. Riprova tra un momento</string>
+    <string name="emergency_call_dialog_number_for_display">Numero di emergenza</string>
+    <string name="no_preferred_phone">Nessun telefono configurato come preferito</string>
+    <string name="no_preferred_phone_connected">Nessun telefono connesso</string>
+    <string name="device_disconnected">Profilo Bluetooth non connesso. Riprova.</string>
+    <string name="hfp_disconnected">Profilo Bluetooth Chiamate non connesso. Attivalo e riprova.</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth spento</string>
+    <string name="dialog_bluetooth_power_message">Il bluetooth è spento. Vuoi accenderlo e continuare?</string>
+    <string name="contact_service_disconnected">Impossibile scaricare i contatti ora. Riprova tra un momento</string>
+    <string name="application_name">Launcher i\'m Watch</string>
+    <string name="activity_not_found">L\'applicazione non è installata sul tuo i\'m Watch.</string>
+    <string name="choose_application_dialog">Scegli app rapida</string>
+    <string name="empty_apps_message">Nessuna app da visualizzare</string>
+    <string name="call_log_details_error">Impossibile ottenere i dettagli per la chiamata dal registro delle chiamate.</string>
+    <string name="error_service_disconnected">Connessione con i\'m Watch Service persa.</string>
+    <string name="notif_missedCallTitle">Chiamata senza risposta</string>
+    <string name="notif_missedCallsTitle">Chiamate senza risposta</string>
+    <string name="notif_missedCallsMsg">%s chiamate senza risposta</string>
+    <string name="notif_missedCallTicker">Chiamata senza risposta da %s</string>
+    <string name="clear_log_confirm">Sei sicuro di voler svuotare il registro delle chiamate?</string>
+    <string name="ack_all_log_confirm">Sei sicuro di voler segnare tutte le voci del registro delle chiamate come lette?</string>
+    <string name="call_log_entry_mark_read">Segna come letta</string>
+    <string name="call_log_entry_call">Chiama</string>
+    <string name="call_log_entry_remove">Rimuovi dal registro</string>
+    <string name="unknown">Sconosciuto</string>
+    <string name="private_num">Numero privato</string>
+    <string name="call_error">Impossibile iniziare la chiamata.</string>
+    <string name="empty_message">Registro chiamate vuoto</string>
+    <string name="missed_call">Chiamate perse</string>
+</resources>

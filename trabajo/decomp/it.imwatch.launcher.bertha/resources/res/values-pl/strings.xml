@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Konfiguracja apl.</string>
+    <string name="application_configuration_dialog_message">Brak.konf. apl. Sprawdź i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Poł. apl.</string>
+    <string name="application_connection_dialog_message">Brak połączenia z internetem</string>
+    <string name="service_disconnected">Nawiązanie połączenia w tej chwili nie jest możliwe. Spróbuj ponownie później</string>
+    <string name="emergency_call_dialog_number_for_display">Numer alarmowy</string>
+    <string name="no_preferred_phone">Żaden telefon nie został skonfigurowany jako ulubiony</string>
+    <string name="no_preferred_phone_connected">Żaden telefon nie został połączony</string>
+    <string name="device_disconnected">Profil Bluetooth niepołączony. Spróbuj ponownie.</string>
+    <string name="hfp_disconnected">Profil połączeń Bluetooth nie został uaktywniony. Uaktywnij i spróbuj ponownie</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth wyłączony</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth jest wyłączony. Chcesz włączyć go i kontynuować?</string>
+    <string name="contact_service_disconnected">Pobranie kontaktów w tej chwili nie jest możliwe. Spróbuj ponownie później</string>
+    <string name="application_name">Launcher i\'m Watch</string>
+    <string name="activity_not_found">Aplikacja nie została zainstalowana w Twoim i\'m Watch.</string>
+    <string name="choose_application_dialog">Wybierz szybką apl.</string>
+    <string name="empty_apps_message">Brak apl. do wyświetlenia</string>
+    <string name="call_log_details_error">Uzyskanie informacji o połączeniu z rejestru połączeń nie jest możliwe.</string>
+    <string name="error_service_disconnected">Utracone połączenie z i\'m Watch Service.</string>
+    <string name="notif_missedCallTitle">Połączenie bez odpowiedzi</string>
+    <string name="notif_missedCallsTitle">Połączenia bez odpowiedzi</string>
+    <string name="notif_missedCallsMsg">%s połączenia bez odpowiedzi</string>
+    <string name="notif_missedCallTicker">Połączenie bez odpowiedzi od %s</string>
+    <string name="clear_log_confirm">Jesteś pewny, że chcesz wyczyścić rejestr połączeń?</string>
+    <string name="ack_all_log_confirm">Jesteś pewny, że chcesz zaznaczyć wszystkie pozycje w rejestrze połączeń jako przeczytane?</string>
+    <string name="call_log_entry_mark_read">Zaznacz jako przeczytane</string>
+    <string name="call_log_entry_call">Nawiąż połączenie</string>
+    <string name="call_log_entry_remove">Usuń z rejestru</string>
+    <string name="unknown">Nieznany</string>
+    <string name="private_num">Numer prywatny</string>
+    <string name="call_error">Nawiązanie połączenia nie jest możliwe.</string>
+    <string name="empty_message">Rejestr połączeń jest pusty</string>
+</resources>

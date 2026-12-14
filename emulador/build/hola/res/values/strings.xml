@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hola Reloj</string>
+    <string name="saludo">Hola, i\'m Watch (240x240, ldpi)</string>
+    <string name="boton">Tocar</string>
+</resources>

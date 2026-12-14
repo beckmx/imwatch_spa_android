@@ -1,0 +1,423 @@
+Processing 'out35/dex/classes.dex'...
+Opened 'out35/dex/classes.dex', DEX version '035'
+Class #0            -
+  Class descriptor  : 'Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0;'
+  Access flags      : 0x1011 (PUBLIC FINAL SYNTHETIC)
+  Superclass        : 'Ljava/lang/Object;'
+  Interfaces        -
+    #0              : 'Ljava/lang/Runnable;'
+  Static fields     -
+  Instance fields   -
+    #0              : (in Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0;)
+      name          : 'f$0'
+      type          : 'Lmx/prueba/hola/HolaActivity;'
+      access        : 0x1011 (PUBLIC FINAL SYNTHETIC)
+  Direct methods    -
+    #0              : (in Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0;)
+      name          : '<init>'
+      type          : '(Lmx/prueba/hola/HolaActivity;)V'
+      access        : 0x11001 (PUBLIC SYNTHETIC CONSTRUCTOR)
+      code          -
+      registers     : 2
+      ins           : 2
+      outs          : 1
+      insns size    : 6 16-bit code units
+00047c:                                        |[00047c] mx.prueba.hola.HolaActivity$$ExternalSyntheticLambda0.<init>:(Lmx/prueba/hola/HolaActivity;)V
+00048c: 7010 0400 0000                         |0000: invoke-direct {v0}, Ljava/lang/Object;.<init>:()V // method@0004
+000492: 5b01 0100                              |0003: iput-object v1, v0, Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0;.f$0:Lmx/prueba/hola/HolaActivity; // field@0001
+000496: 0e00                                   |0005: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=0
+      locals        :
+        0x0000 - 0x0006 reg=0 this Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0;
+        0x0000 - 0x0006 reg=1 (null) Lmx/prueba/hola/HolaActivity;
+
+  Virtual methods   -
+    #0              : (in Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0;)
+      name          : 'run'
+      type          : '()V'
+      access        : 0x0011 (PUBLIC FINAL)
+      code          -
+      registers     : 2
+      ins           : 1
+      outs          : 1
+      insns size    : 6 16-bit code units
+000498:                                        |[000498] mx.prueba.hola.HolaActivity$$ExternalSyntheticLambda0.run:()V
+0004a8: 5410 0100                              |0000: iget-object v0, v1, Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0;.f$0:Lmx/prueba/hola/HolaActivity; // field@0001
+0004ac: 6e10 0f00 0000                         |0002: invoke-virtual {v0}, Lmx/prueba/hola/HolaActivity;.lambda$onCreate$0$mx-prueba-hola-HolaActivity:()V // method@000f
+0004b2: 0e00                                   |0005: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=0
+      locals        :
+        0x0000 - 0x0006 reg=1 this Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0;
+
+  source_file_idx   : 2 (D8$$SyntheticClass)
+
+Class #1            -
+  Class descriptor  : 'Lmx/prueba/hola/HolaActivity;'
+  Access flags      : 0x0001 (PUBLIC)
+  Superclass        : 'Landroid/app/Activity;'
+  Interfaces        -
+  Static fields     -
+  Instance fields   -
+    #0              : (in Lmx/prueba/hola/HolaActivity;)
+      name          : 'texto'
+      type          : 'Landroid/widget/TextView;'
+      access        : 0x0002 (PRIVATE)
+    #1              : (in Lmx/prueba/hola/HolaActivity;)
+      name          : 'toques'
+      type          : 'I'
+      access        : 0x0002 (PRIVATE)
+  Direct methods    -
+    #0              : (in Lmx/prueba/hola/HolaActivity;)
+      name          : '<init>'
+      type          : '()V'
+      access        : 0x10001 (PUBLIC CONSTRUCTOR)
+      code          -
+      registers     : 2
+      ins           : 1
+      outs          : 1
+      insns size    : 7 16-bit code units
+0004e0:                                        |[0004e0] mx.prueba.hola.HolaActivity.<init>:()V
+0004f0: 7010 0000 0100                         |0000: invoke-direct {v1}, Landroid/app/Activity;.<init>:()V // method@0000
+0004f6: 1200                                   |0003: const/4 v0, #int 0 // #0
+0004f8: 5910 0300                              |0004: iput v0, v1, Lmx/prueba/hola/HolaActivity;.toques:I // field@0003
+0004fc: 0e00                                   |0006: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=9
+        0x0004 line=10
+      locals        :
+        0x0000 - 0x0007 reg=1 this Lmx/prueba/hola/HolaActivity;
+
+  Virtual methods   -
+    #0              : (in Lmx/prueba/hola/HolaActivity;)
+      name          : 'alTocar'
+      type          : '(Landroid/view/View;)V'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 4
+      ins           : 2
+      outs          : 2
+      insns size    : 28 16-bit code units
+000500:                                        |[000500] mx.prueba.hola.HolaActivity.alTocar:(Landroid/view/View;)V
+000510: 5223 0300                              |0000: iget v3, v2, Lmx/prueba/hola/HolaActivity;.toques:I // field@0003
+000514: d803 0301                              |0002: add-int/lit8 v3, v3, #int 1 // #01
+000518: 5923 0300                              |0004: iput v3, v2, Lmx/prueba/hola/HolaActivity;.toques:I // field@0003
+00051c: 5423 0200                              |0006: iget-object v3, v2, Lmx/prueba/hola/HolaActivity;.texto:Landroid/widget/TextView; // field@0002
+000520: 2200 0e00                              |0008: new-instance v0, Ljava/lang/StringBuilder; // type@000e
+000524: 1a01 1f00                              |000a: const-string v1, "Toques: " // string@001f
+000528: 7020 0600 1000                         |000c: invoke-direct {v0, v1}, Ljava/lang/StringBuilder;.<init>:(Ljava/lang/String;)V // method@0006
+00052e: 5221 0300                              |000f: iget v1, v2, Lmx/prueba/hola/HolaActivity;.toques:I // field@0003
+000532: 6e20 0700 1000                         |0011: invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;.append:(I)Ljava/lang/StringBuilder; // method@0007
+000538: 6e10 0800 0000                         |0014: invoke-virtual {v0}, Ljava/lang/StringBuilder;.toString:()Ljava/lang/String; // method@0008
+00053e: 0c00                                   |0017: move-result-object v0
+000540: 6e20 0300 0300                         |0018: invoke-virtual {v3, v0}, Landroid/widget/TextView;.setText:(Ljava/lang/CharSequence;)V // method@0003
+000546: 0e00                                   |001b: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=25
+        0x0006 line=26
+      locals        :
+        0x0000 - 0x001c reg=2 this Lmx/prueba/hola/HolaActivity;
+        0x0000 - 0x001c reg=3 (null) Landroid/view/View;
+
+    #1              : (in Lmx/prueba/hola/HolaActivity;)
+      name          : 'lambda$onCreate$0$mx-prueba-hola-HolaActivity'
+      type          : '()V'
+      access        : 0x1000 (SYNTHETIC)
+      code          -
+      registers     : 4
+      ins           : 1
+      outs          : 2
+      insns size    : 22 16-bit code units
+000548:                                        |[000548] mx.prueba.hola.HolaActivity.lambda$onCreate$0$mx-prueba-hola-HolaActivity:()V
+000558: 5430 0200                              |0000: iget-object v0, v3, Lmx/prueba/hola/HolaActivity;.texto:Landroid/widget/TextView; // field@0002
+00055c: 2201 0e00                              |0002: new-instance v1, Ljava/lang/StringBuilder; // type@000e
+000560: 1a02 0100                              |0004: const-string v2, "API " // string@0001
+000564: 7020 0600 2100                         |0006: invoke-direct {v1, v2}, Ljava/lang/StringBuilder;.<init>:(Ljava/lang/String;)V // method@0006
+00056a: 6002 0000                              |0009: sget v2, Landroid/os/Build$VERSION;.SDK_INT:I // field@0000
+00056e: 6e20 0700 2100                         |000b: invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;.append:(I)Ljava/lang/StringBuilder; // method@0007
+000574: 6e10 0800 0100                         |000e: invoke-virtual {v1}, Ljava/lang/StringBuilder;.toString:()Ljava/lang/String; // method@0008
+00057a: 0c01                                   |0011: move-result-object v1
+00057c: 6e20 0300 1000                         |0012: invoke-virtual {v0, v1}, Landroid/widget/TextView;.setText:(Ljava/lang/CharSequence;)V // method@0003
+000582: 0e00                                   |0015: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=19
+      locals        :
+        0x0000 - 0x0016 reg=3 this Lmx/prueba/hola/HolaActivity;
+
+    #2              : (in Lmx/prueba/hola/HolaActivity;)
+      name          : 'onCreate'
+      type          : '(Landroid/os/Bundle;)V'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 2
+      ins           : 2
+      outs          : 2
+      insns size    : 27 16-bit code units
+000584:                                        |[000584] mx.prueba.hola.HolaActivity.onCreate:(Landroid/os/Bundle;)V
+000594: 6f20 0100 1000                         |0000: invoke-super {v0, v1}, Landroid/app/Activity;.onCreate:(Landroid/os/Bundle;)V // method@0001
+00059a: 1501 037f                              |0003: const/high16 v1, #int 2130903040 // #7f03
+00059e: 6e20 1200 1000                         |0005: invoke-virtual {v0, v1}, Lmx/prueba/hola/HolaActivity;.setContentView:(I)V // method@0012
+0005a4: 1501 057f                              |0008: const/high16 v1, #int 2131034112 // #7f05
+0005a8: 6e20 0d00 1000                         |000a: invoke-virtual {v0, v1}, Lmx/prueba/hola/HolaActivity;.findViewById:(I)Landroid/view/View; // method@000d
+0005ae: 0c01                                   |000d: move-result-object v1
+0005b0: 1f01 0600                              |000e: check-cast v1, Landroid/widget/TextView; // type@0006
+0005b4: 5b01 0200                              |0010: iput-object v1, v0, Lmx/prueba/hola/HolaActivity;.texto:Landroid/widget/TextView; // field@0002
+0005b8: 2201 0f00                              |0012: new-instance v1, Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0; // type@000f
+0005bc: 7020 0900 0100                         |0014: invoke-direct {v1, v0}, Lmx/prueba/hola/HolaActivity$$ExternalSyntheticLambda0;.<init>:(Lmx/prueba/hola/HolaActivity;)V // method@0009
+0005c2: 7210 0500 0100                         |0017: invoke-interface {v1}, Ljava/lang/Runnable;.run:()V // method@0005
+0005c8: 0e00                                   |001a: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=15
+        0x0005 line=16
+        0x000a line=17
+        0x0012 line=19
+        0x0017 line=20
+      locals        :
+        0x0000 - 0x001b reg=0 this Lmx/prueba/hola/HolaActivity;
+        0x0000 - 0x001b reg=1 (null) Landroid/os/Bundle;
+
+    #3              : (in Lmx/prueba/hola/HolaActivity;)
+      name          : 'onKeyDown'
+      type          : '(ILandroid/view/KeyEvent;)Z'
+      access        : 0x0001 (PUBLIC)
+      code          -
+      registers     : 4
+      ins           : 3
+      outs          : 3
+      insns size    : 13 16-bit code units
+0004b4:                                        |[0004b4] mx.prueba.hola.HolaActivity.onKeyDown:(ILandroid/view/KeyEvent;)Z
+0004c4: 1240                                   |0000: const/4 v0, #int 4 // #4
+0004c6: 3302 0700                              |0001: if-ne v2, v0, 0008 // +0007
+0004ca: 6e10 0e00 0100                         |0003: invoke-virtual {v1}, Lmx/prueba/hola/HolaActivity;.finish:()V // method@000e
+0004d0: 1212                                   |0006: const/4 v2, #int 1 // #1
+0004d2: 0f02                                   |0007: return v2
+0004d4: 6f30 0200 2103                         |0008: invoke-super {v1, v2, v3}, Landroid/app/Activity;.onKeyDown:(ILandroid/view/KeyEvent;)Z // method@0002
+0004da: 0a02                                   |000b: move-result v2
+0004dc: 0f02                                   |000c: return v2
+      catches       : (none)
+      positions     :
+        0x0003 line=32
+        0x0008 line=33
+      locals        :
+        0x0000 - 0x000d reg=1 this Lmx/prueba/hola/HolaActivity;
+        0x0000 - 0x000d reg=2 (null) I
+        0x0000 - 0x000d reg=3 (null) Landroid/view/KeyEvent;
+
+  source_file_idx   : 3 (HolaActivity.java)
+
+Class #2            -
+  Class descriptor  : 'Lmx/prueba/hola/R$attr;'
+  Access flags      : 0x0011 (PUBLIC FINAL)
+  Superclass        : 'Ljava/lang/Object;'
+  Interfaces        -
+  Static fields     -
+  Instance fields   -
+  Direct methods    -
+    #0              : (in Lmx/prueba/hola/R$attr;)
+      name          : '<init>'
+      type          : '()V'
+      access        : 0x10001 (PUBLIC CONSTRUCTOR)
+      code          -
+      registers     : 1
+      ins           : 1
+      outs          : 1
+      insns size    : 4 16-bit code units
+0005cc:                                        |[0005cc] mx.prueba.hola.R$attr.<init>:()V
+0005dc: 7010 0400 0000                         |0000: invoke-direct {v0}, Ljava/lang/Object;.<init>:()V // method@0004
+0005e2: 0e00                                   |0003: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=11
+      locals        :
+        0x0000 - 0x0004 reg=0 this Lmx/prueba/hola/R$attr;
+
+  Virtual methods   -
+  source_file_idx   : 29 (R.java)
+
+Class #3            -
+  Class descriptor  : 'Lmx/prueba/hola/R$drawable;'
+  Access flags      : 0x0011 (PUBLIC FINAL)
+  Superclass        : 'Ljava/lang/Object;'
+  Interfaces        -
+  Static fields     -
+    #0              : (in Lmx/prueba/hola/R$drawable;)
+      name          : 'icon'
+      type          : 'I'
+      access        : 0x0019 (PUBLIC STATIC FINAL)
+      value         : 2130837504
+  Instance fields   -
+  Direct methods    -
+    #0              : (in Lmx/prueba/hola/R$drawable;)
+      name          : '<init>'
+      type          : '()V'
+      access        : 0x10001 (PUBLIC CONSTRUCTOR)
+      code          -
+      registers     : 1
+      ins           : 1
+      outs          : 1
+      insns size    : 4 16-bit code units
+0005e4:                                        |[0005e4] mx.prueba.hola.R$drawable.<init>:()V
+0005f4: 7010 0400 0000                         |0000: invoke-direct {v0}, Ljava/lang/Object;.<init>:()V // method@0004
+0005fa: 0e00                                   |0003: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=13
+      locals        :
+        0x0000 - 0x0004 reg=0 this Lmx/prueba/hola/R$drawable;
+
+  Virtual methods   -
+  source_file_idx   : 29 (R.java)
+
+Class #4            -
+  Class descriptor  : 'Lmx/prueba/hola/R$id;'
+  Access flags      : 0x0011 (PUBLIC FINAL)
+  Superclass        : 'Ljava/lang/Object;'
+  Interfaces        -
+  Static fields     -
+    #0              : (in Lmx/prueba/hola/R$id;)
+      name          : 'boton'
+      type          : 'I'
+      access        : 0x0019 (PUBLIC STATIC FINAL)
+      value         : 2131034113
+    #1              : (in Lmx/prueba/hola/R$id;)
+      name          : 'texto'
+      type          : 'I'
+      access        : 0x0019 (PUBLIC STATIC FINAL)
+      value         : 2131034112
+  Instance fields   -
+  Direct methods    -
+    #0              : (in Lmx/prueba/hola/R$id;)
+      name          : '<init>'
+      type          : '()V'
+      access        : 0x10001 (PUBLIC CONSTRUCTOR)
+      code          -
+      registers     : 1
+      ins           : 1
+      outs          : 1
+      insns size    : 4 16-bit code units
+0005fc:                                        |[0005fc] mx.prueba.hola.R$id.<init>:()V
+00060c: 7010 0400 0000                         |0000: invoke-direct {v0}, Ljava/lang/Object;.<init>:()V // method@0004
+000612: 0e00                                   |0003: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=16
+      locals        :
+        0x0000 - 0x0004 reg=0 this Lmx/prueba/hola/R$id;
+
+  Virtual methods   -
+  source_file_idx   : 29 (R.java)
+
+Class #5            -
+  Class descriptor  : 'Lmx/prueba/hola/R$layout;'
+  Access flags      : 0x0011 (PUBLIC FINAL)
+  Superclass        : 'Ljava/lang/Object;'
+  Interfaces        -
+  Static fields     -
+    #0              : (in Lmx/prueba/hola/R$layout;)
+      name          : 'main'
+      type          : 'I'
+      access        : 0x0019 (PUBLIC STATIC FINAL)
+      value         : 2130903040
+  Instance fields   -
+  Direct methods    -
+    #0              : (in Lmx/prueba/hola/R$layout;)
+      name          : '<init>'
+      type          : '()V'
+      access        : 0x10001 (PUBLIC CONSTRUCTOR)
+      code          -
+      registers     : 1
+      ins           : 1
+      outs          : 1
+      insns size    : 4 16-bit code units
+000614:                                        |[000614] mx.prueba.hola.R$layout.<init>:()V
+000624: 7010 0400 0000                         |0000: invoke-direct {v0}, Ljava/lang/Object;.<init>:()V // method@0004
+00062a: 0e00                                   |0003: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=20
+      locals        :
+        0x0000 - 0x0004 reg=0 this Lmx/prueba/hola/R$layout;
+
+  Virtual methods   -
+  source_file_idx   : 29 (R.java)
+
+Class #6            -
+  Class descriptor  : 'Lmx/prueba/hola/R$string;'
+  Access flags      : 0x0011 (PUBLIC FINAL)
+  Superclass        : 'Ljava/lang/Object;'
+  Interfaces        -
+  Static fields     -
+    #0              : (in Lmx/prueba/hola/R$string;)
+      name          : 'app_name'
+      type          : 'I'
+      access        : 0x0019 (PUBLIC STATIC FINAL)
+      value         : 2130968576
+    #1              : (in Lmx/prueba/hola/R$string;)
+      name          : 'boton'
+      type          : 'I'
+      access        : 0x0019 (PUBLIC STATIC FINAL)
+      value         : 2130968578
+    #2              : (in Lmx/prueba/hola/R$string;)
+      name          : 'saludo'
+      type          : 'I'
+      access        : 0x0019 (PUBLIC STATIC FINAL)
+      value         : 2130968577
+  Instance fields   -
+  Direct methods    -
+    #0              : (in Lmx/prueba/hola/R$string;)
+      name          : '<init>'
+      type          : '()V'
+      access        : 0x10001 (PUBLIC CONSTRUCTOR)
+      code          -
+      registers     : 1
+      ins           : 1
+      outs          : 1
+      insns size    : 4 16-bit code units
+00062c:                                        |[00062c] mx.prueba.hola.R$string.<init>:()V
+00063c: 7010 0400 0000                         |0000: invoke-direct {v0}, Ljava/lang/Object;.<init>:()V // method@0004
+000642: 0e00                                   |0003: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=23
+      locals        :
+        0x0000 - 0x0004 reg=0 this Lmx/prueba/hola/R$string;
+
+  Virtual methods   -
+  source_file_idx   : 29 (R.java)
+
+Class #7            -
+  Class descriptor  : 'Lmx/prueba/hola/R;'
+  Access flags      : 0x0011 (PUBLIC FINAL)
+  Superclass        : 'Ljava/lang/Object;'
+  Interfaces        -
+  Static fields     -
+  Instance fields   -
+  Direct methods    -
+    #0              : (in Lmx/prueba/hola/R;)
+      name          : '<init>'
+      type          : '()V'
+      access        : 0x10001 (PUBLIC CONSTRUCTOR)
+      code          -
+      registers     : 1
+      ins           : 1
+      outs          : 1
+      insns size    : 4 16-bit code units
+000644:                                        |[000644] mx.prueba.hola.R.<init>:()V
+000654: 7010 0400 0000                         |0000: invoke-direct {v0}, Ljava/lang/Object;.<init>:()V // method@0004
+00065a: 0e00                                   |0003: return-void
+      catches       : (none)
+      positions     :
+        0x0000 line=10
+      locals        :
+        0x0000 - 0x0004 reg=0 this Lmx/prueba/hola/R;
+
+  Virtual methods   -
+  source_file_idx   : 29 (R.java)
+

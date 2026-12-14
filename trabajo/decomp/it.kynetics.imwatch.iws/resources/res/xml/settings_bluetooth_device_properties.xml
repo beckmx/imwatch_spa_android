@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/bluetooth"
+    android:key="bluetooth_device_info">
+    <Preference
+        android:title="@string/name"
+        android:key="@string/bt_name"
+        style="?android:attr/preferenceInformationStyle"/>
+    <PreferenceCategory
+        android:title="@string/bt_device_profiles_title"
+        android:key="@string/bt_device_profiles">
+        <it.kynetics.imwatch.iws.activities.BluetoothCheckboxPreference
+            android:layout="@layout/custom_checkboxpreference"
+            android:title="@string/bt_tethering_title"
+            android:key="@string/bt_tethering"
+            android:defaultValue="true"/>
+        <it.kynetics.imwatch.iws.activities.BluetoothCheckboxPreference
+            android:layout="@layout/custom_checkboxpreference"
+            android:title="@string/bt_call_title"
+            android:key="@string/bt_call"
+            android:defaultValue="true"/>
+        <it.kynetics.imwatch.iws.activities.BluetoothCheckboxPreference
+            android:layout="@layout/custom_checkboxpreference"
+            android:title="@string/bt_messages_title"
+            android:key="@string/bt_messages"
+            android:defaultValue="true"/>
+        <Preference
+            android:title="@string/bt_address_book_title"
+            android:key="@string/bt_address_book"/>
+    </PreferenceCategory>
+</PreferenceScreen>

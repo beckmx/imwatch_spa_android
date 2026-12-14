@@ -1,0 +1,34 @@
+# Solo se excluyen datos personales, secretos y archivos generados con rutas locales.
+
+# Respaldos completos del reloj: /data trae mensajes, cuentas y fotos (y pesan GB)
+particiones/
+respaldo_emmc/
+
+# Discos del emulador: userdata, caché y la SD (copia de /imdata con fotos personales)
+emulador/avd/*.avd/*.img
+emulador/avd/*.avd/*.lock
+# Se regeneran en cada arranque con la ruta absoluta de la copia local
+emulador/avd/*.ini
+emulador/avd/*.avd/hardware-qemu.ini
+emulador/logs/
+emulador/emuhome/.emulator_console_auth_token
+emulador/emuhome/breakpad/
+
+# Fotos y archivos personales de /imdata
+imdata_extraido/gallery/
+imdata_extraido/albumthumbs/
+imdata_extraido/hoja_fotos.jpg
+imdata_extraido/LOST.DIR/
+
+# Datos de cuentas de las apps quitadas
+respaldo_apps_quitadas_2026-12-12/data_data/
+respaldo_apps_quitadas_2026-12-12/data_system/
+
+# Nube falsa: llave privada y registros de peticiones
+complementarias/nube/tls/key.pem
+complementarias/nube/registros/
+
+# Metadatos del sistema
+.DS_Store
+._*
+__pycache__/

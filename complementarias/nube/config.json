@@ -1,0 +1,47 @@
+{
+  "modo": "success",
+  "apps": {
+    "it.kynetics.imwatch.weather": "clima",
+    "it.kynetics.imwatch.news": "noticias",
+    "it.kynetics.imwatch.appointments": "citas"
+  },
+  "pendientes": [
+    "it.kynetics.imwatch.stockmarket",
+    "it.kynetics.imwatch.images",
+    "it.kynetics.imwatch.email"
+  ],
+  "clima": {
+    "cache_s": 900,
+    "ubicaciones": [
+      {
+        "nombre": "Monterrey",
+        "pais": "Mexico",
+        "lat": 25.67,
+        "lon": -100.31,
+        "unidad": "C"
+      }
+    ]
+  },
+  "noticias": {
+    "base_url": "http://10.0.2.2:8080",
+    "cache_s": 1800,
+    "max_items": 15,
+    "fuentes": [
+      {
+        "titulo": "Mundo",
+        "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=es-419&gl=MX&ceid=MX:es-419"
+      },
+      {
+        "titulo": "Nacional",
+        "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=es-419&gl=MX&ceid=MX:es-419"
+      },
+      {
+        "titulo": "Tecnología",
+        "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=es-419&gl=MX&ceid=MX:es-419"
+      }
+    ]
+  },
+  "citas": {
+    "lista": []
+  }
+}

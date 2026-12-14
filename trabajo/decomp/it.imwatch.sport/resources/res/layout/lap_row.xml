@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingLeft="5dp"
+    android:paddingTop="2dp"
+    android:paddingRight="5dp"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+    <TextView
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:id="@+id/lapLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/lap_row_left_margin"
+        android:text="@string/lap"
+        android:layout_alignParentLeft="true"/>
+    <TextView
+        android:textAppearance="?android:attr/textAppearanceLarge"
+        android:gravity="right"
+        android:id="@+id/lapTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/lap_row_right_margin"
+        android:text="0:00:00"
+        android:layout_toRightOf="@+id/lapLabel"
+        android:layout_alignBaseline="@+id/lapLabel"
+        android:layout_alignParentRight="true"/>
+</RelativeLayout>

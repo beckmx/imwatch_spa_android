@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">應用程式設定</string>
+    <string name="application_configuration_dialog_message">遺失應用程式設定。請檢查i\'m Cloud</string>
+    <string name="application_connection_dialog_title">應用程式連線</string>
+    <string name="application_connection_dialog_message">無網際網路連線</string>
+    <string name="service_disconnected">現在無法呼叫。 請稍候再試</string>
+    <string name="emergency_call_dialog_number_for_display">緊急電話號碼</string>
+    <string name="no_preferred_phone">無電話設為最喜愛</string>
+    <string name="no_preferred_phone_connected">無電話連接</string>
+    <string name="device_disconnected">藍牙無法配對.請重試.</string>
+    <string name="hfp_disconnected">藍牙通話預置文件未被啟用。 啟用並重試</string>
+    <string name="dialog_bluetooth_power_title">藍亞禁用</string>
+    <string name="dialog_bluetooth_power_message">藍亞在禁用狀態。 要啟用並繼續嗎?</string>
+    <string name="contact_service_disconnected">現在無法下載聯系人。 請稍候再試</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">固件更新</string>
+    <string name="notification_text_new_firmware">新固件發布!</string>
+    <string name="notification_title_offline">離線</string>
+    <string name="message_new_firmware">新固件版本已發布。 請訪問i\'m Cloud網站下載並進行你的設備配置更新 。</string>
+    <string name="notification_text_offline">設備離線</string>
+    <string name="notification_title_update_error">i\'m Cloud 錯誤</string>
+    <string name="notification_text_update_error">到i\'m Cloud連接錯誤</string>
+    <string name="notification_title_confirmation">註冊設備</string>
+    <string name="notification_text_confirmation">點擊此區確認</string>
+    <string name="message_confirmation">請確認要為以下用戶註冊此設備。 如果你認為有錯誤，請拒絕註冊。</string>
+    <string name="confirm">確認</string>
+    <string name="deny">拒絕</string>
+    <string name="notification_title_new_terms">條款和條件</string>
+    <string name="notification_text_new_terms">接受新條款和條件</string>
+    <string name="message_new_terms">請訪問i\'m Cloud網站並在 \'個人資料\' 部分中\'接受新條款和條件。</string>
+    <string name="message_register_device">請訪問i\'m Cloud網站並註冊你的設備。</string>
+    <string name="message_remove_device">你的設備註冊出現問題。 訪問 i\'m Cloud 網站，刪除你的設備並重新註冊。 如果問題依然存在聯系服務中心。</string>
+    <string name="sync_status_notif_title">未同步</string>
+    <string name="sync_status_notif_summary">點擊進行同步</string>
+    <string name="fake_data_message">某些應用中的顯示數據為演示數據。在i\'m Cloud中配置你的應用程序。</string>
+</resources>

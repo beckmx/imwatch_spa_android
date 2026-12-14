@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="default_circle_indicator_radius">3dp</dimen>
+    <dimen name="default_circle_indicator_stroke_width">1dp</dimen>
+    <dimen name="default_line_indicator_line_width">12dp</dimen>
+    <dimen name="default_line_indicator_gap_width">4dp</dimen>
+    <dimen name="default_line_indicator_stroke_width">1dp</dimen>
+    <dimen name="default_title_indicator_clip_padding">4dp</dimen>
+    <dimen name="default_title_indicator_footer_line_height">2dp</dimen>
+    <dimen name="default_title_indicator_footer_indicator_height">4dp</dimen>
+    <dimen name="default_title_indicator_footer_indicator_underline_padding">20dp</dimen>
+    <dimen name="default_title_indicator_footer_padding">7dp</dimen>
+    <dimen name="default_title_indicator_text_size">15dp</dimen>
+    <dimen name="default_title_indicator_title_padding">5dp</dimen>
+    <dimen name="default_title_indicator_top_padding">7dp</dimen>
+    <dimen name="time_rect_height">128dp</dimen>
+    <dimen name="time_rect_counter_text_size">85sp</dimen>
+    <dimen name="time_rect_startstop_text_size">32sp</dimen>
+    <dimen name="time_rect_margins_top">-20dp</dimen>
+    <dimen name="time_rect_padding">-20dp</dimen>
+    <dimen name="bpm_text_size">53sp</dimen>
+    <dimen name="bpm_padding">7px</dimen>
+    <dimen name="lap_row_left_margin">20dp</dimen>
+    <dimen name="lap_row_right_margin">20dp</dimen>
+    <dimen name="lap_stat_bpm_text_size">35sp</dimen>
+</resources>

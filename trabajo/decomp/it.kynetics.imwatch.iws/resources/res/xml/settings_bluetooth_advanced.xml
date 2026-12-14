@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/bluetooth_advanced_preferences_title"
+    android:key="bluetooth_advanced_settings">
+    <CheckBoxPreference
+        android:title="@string/bluetooth_smart_tethering_title"
+        android:key="@string/bt_smart_tethering"
+        android:summary="@string/bluetooth_smart_tethering_summary"
+        android:defaultValue="true"/>
+    <CheckBoxPreference
+        android:title="@string/call_voice_toggle_title"
+        android:key="@string/call_voice_enabled"
+        android:defaultValue="false"
+        android:summaryOn="@string/call_voice_toggle_summary_on"
+        android:summaryOff="@string/call_voice_toggle_summary_off"/>
+    <PreferenceCategory
+        android:title="@string/bluetooth_beep_preference_category_title"
+        android:key="@string/bt_beep_preference_category">
+        <CheckBoxPreference
+            android:title="@string/bluetooth_beep_disconnection_title"
+            android:key="@string/bt_beep_disconnection_enabled"
+            android:summary="@string/bluetooth_beep_disconnection_summary"
+            android:defaultValue="false"/>
+        <CheckBoxPreference
+            android:title="@string/bluetooth_beep_connection_title"
+            android:key="@string/bt_beep_connection_enabled"
+            android:summary="@string/bluetooth_beep_connection_summary"
+            android:defaultValue="false"/>
+    </PreferenceCategory>
+</PreferenceScreen>

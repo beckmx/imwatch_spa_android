@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">App configuratie</string>
+    <string name="application_configuration_dialog_message">App configuratie gemist. Check i\'m Cloud</string>
+    <string name="application_connection_dialog_title">App verbinding</string>
+    <string name="application_connection_dialog_message">Geen internet verbinding</string>
+    <string name="service_disconnected">Bellen is nu niet mogelijk. Probeer het straks nog eens</string>
+    <string name="emergency_call_dialog_number_for_display">Alarmnummer</string>
+    <string name="no_preferred_phone">Geen telefoon als favoriet geconfigureerd</string>
+    <string name="no_preferred_phone_connected">Geen telefoon aangesloten</string>
+    <string name="device_disconnected">Bluetooth-profiel niet aangesloten. Probeer opnieuw.</string>
+    <string name="hfp_disconnected">Het Bluetooth-belprofiel is niet geactiveerd. Activeer het en probeer opnieuw</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth uit</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth is uitgeschakeld. Wil je het inschakelen en doorgaan?</string>
+    <string name="contact_service_disconnected">De contacten downloaden is nu niet mogelijk. Probeer het straks nog eens</string>
+    <string name="application_name">i\'m Watch Launcher</string>
+    <string name="activity_not_found">De applicatie is niet geïnstalleerd op je i\'m Watch.</string>
+    <string name="choose_application_dialog">Kies snelle app</string>
+    <string name="empty_apps_message">Geen app om weer te geven</string>
+    <string name="call_log_details_error">Kan geen gegevens krijgen voor de bellijst.</string>
+    <string name="error_service_disconnected">Verbinding met i\'m Watch Service verloren.</string>
+    <string name="notif_missedCallTitle">Gemiste oproep</string>
+    <string name="notif_missedCallsTitle">Gemiste oproepen</string>
+    <string name="notif_missedCallsMsg">%s gemiste oproepen</string>
+    <string name="notif_missedCallTicker">Gemiste oproep van %s</string>
+    <string name="clear_log_confirm">Weet je zeker dat je de bellijst wilt wissen?</string>
+    <string name="ack_all_log_confirm">Weet je zeker dat je alle oproepen van de bellijst wilt markeren als gelezen?</string>
+    <string name="call_log_entry_mark_read">Als gelezen markeren</string>
+    <string name="call_log_entry_call">Oproep</string>
+    <string name="call_log_entry_remove">Verwijderen van lijst</string>
+    <string name="unknown">Onbekende beller</string>
+    <string name="private_num">Privénummer</string>
+    <string name="call_error">Kan de oproep niet starten.</string>
+    <string name="empty_message">Belregister leeg</string>
+</resources>

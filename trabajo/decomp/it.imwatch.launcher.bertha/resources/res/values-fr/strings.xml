@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Configuration app.</string>
+    <string name="application_configuration_dialog_message">Aucune configuration app. Vérifier i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Connexion app.</string>
+    <string name="application_connection_dialog_message">Aucune connexion internet</string>
+    <string name="service_disconnected">Impossible d\'effectuer un appel maintenant. Réessayez un peu plus tard</string>
+    <string name="emergency_call_dialog_number_for_display">Numéro d\'urgence</string>
+    <string name="no_preferred_phone">Aucun téléphone configuré comme favori</string>
+    <string name="no_preferred_phone_connected">Aucun téléphone connecté</string>
+    <string name="device_disconnected">Profil Bluetooth non connecté. Essayez encore.</string>
+    <string name="hfp_disconnected">Le profil appels Bluetooth n\'est pas activé. Activez-le et réessayez</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth désactivé</string>
+    <string name="dialog_bluetooth_power_message">Le Bluetooth est désactivé. Voulez-vous l\'activer et continuer ?</string>
+    <string name="contact_service_disconnected">Impossible de télécharger les contacts maintenant. Réessayez un peu plus tard</string>
+    <string name="application_name">Launcher i\'m Watch</string>
+    <string name="activity_not_found">L\'application n\'est pas installée sur votre i\'m Watch.</string>
+    <string name="choose_application_dialog">Choisissez app rapide</string>
+    <string name="empty_apps_message">Aucune app à visualiser</string>
+    <string name="call_log_details_error">Incapable d\'obtenir les détails pour l\'entrée du journal des appels.</string>
+    <string name="error_service_disconnected">Connexion à i\'m Watch Service perdue.</string>
+    <string name="notif_missedCallTitle">Appel en absence</string>
+    <string name="notif_missedCallsTitle">Appels en absence</string>
+    <string name="notif_missedCallsMsg">%s appels en absence</string>
+    <string name="notif_missedCallTicker">Appel en absence de %s</string>
+    <string name="clear_log_confirm">Êtes-vous sûr de vouloir vider le journal des appels ?</string>
+    <string name="ack_all_log_confirm">Êtes-vous sûr de vouloir marquer toutes les entrées du journal des appels comme lues ?</string>
+    <string name="call_log_entry_mark_read">Marquer comme lu</string>
+    <string name="call_log_entry_call">Appel</string>
+    <string name="call_log_entry_remove">Supprimer du journal</string>
+    <string name="unknown">Appelant inconnu</string>
+    <string name="private_num">Numéro privé</string>
+    <string name="call_error">Incapable de commencer l\'appel.</string>
+    <string name="empty_message">Journal des appels vide</string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Clima: pantalla de clima propia (3 ciudades, por hora, 7 días, sol) y alimentador de la app original.
+     Baja el clima de Open-Meteo y también se lo entrega a la app de clima original del reloj
+     (it.kynetics.imwatch.weather) por su servicio ImCloudWeatherService. No modifica ninguna app original.
+     El paquete NO empieza con it.imwatch ni it.kynetics.imwatch (imagent los trata distinto). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="mx.consultware.clima"
+    android:versionCode="3"
+    android:versionName="3.0">
+
+    <uses-sdk android:minSdkVersion="4" android:targetSdkVersion="4" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application android:label="@string/app_name" android:icon="@drawable/ic_clima">
+
+        <activity android:name=".ClimaActivity"
+            android:label="@string/app_name"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+            android:launchMode="singleTask">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Momentos en que el reloj tiene red por el iPhone:
+             - SYNC_STATE_CHANGED active=true: arranca imagent (iws ya levantó el PAN).
+             - it.imwatch.tethering.status_change connected=true: iws acaba de conectar el PAN.
+             NO se declara it.imwatch.imcloud.UPDATE: imagent mataría la app si no responde en 10 s. -->
+        <receiver android:name=".Receptor">
+            <intent-filter>
+                <action android:name="android.intent.action.SYNC_STATE_CHANGED" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="it.imwatch.tethering.status_change" />
+            </intent-filter>
+        </receiver>
+
+        <service android:name=".ServicioClima" />
+
+        <!-- Aviso de lluvia o frío: alarma programada con el pronóstico guardado (no necesita red). -->
+        <activity android:name=".AvisoActivity"
+            android:label="@string/app_name"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+            android:taskAffinity="mx.consultware.clima.aviso"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop" />
+        <receiver android:name=".AvisoReceptor">
+            <intent-filter>
+                <action android:name="mx.consultware.clima.AVISO" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_REPLACED" />
+                <data android:scheme="package" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

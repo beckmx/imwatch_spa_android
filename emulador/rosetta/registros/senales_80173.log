@@ -1,0 +1,30 @@
+16:40:52.254 cargado en emulator pid=80173 itimer_us=0 alrm_hilo=0 mascara_inicial=0x00000000
+16:40:52.259 sigprocmask como=1 set=0x00080000 hilo=principal
+16:40:52.338 sigprocmask como=3 set=0x00000000 hilo=principal
+16:40:52.720 cargado en emulator64-arm pid=80173 itimer_us=0 alrm_hilo=0 mascara_inicial=0x00000000
+16:40:52.837 sigaction int(2) SIG_DFL flags=0x2 mascara=0x00000000 hilo=principal
+16:40:52.837 sigaction quit(3) SIG_DFL flags=0x2 mascara=0x00000000 hilo=principal
+16:40:53.254 sigprocmask como=3 set=0x00000000 hilo=principal
+16:40:53.256 sigprocmask como=3 set=0x00000000 hilo=principal
+16:40:53.257 sigprocmask como=3 set=0x00000000 hilo=principal
+16:40:53.257 sigprocmask como=3 set=0x00000000 hilo=principal
+16:40:53.258 sigprocmask como=3 set=0x00000000 hilo=principal
+16:40:53.258 sigprocmask como=3 set=0x00000000 hilo=principal
+16:40:53.306 sigaction pipe(13) SIG_IGN flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+16:40:53.640 sigaction alrm(14) manejador flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+16:40:53.640 hilo del timer: MainLoopThread
+16:40:53.640 setitimer(0) intervalo=0.000999 valor=0.010000 hilo=MainLoopThread
+16:40:53.690 sigaction usr1(30) manejador flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+16:40:53.691 sigaction usr2(31) manejador flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+16:40:53.692 sigaction int(2) manejador flags=0x0 mascara=0x00000000 hilo=MainLoopThread
+16:40:53.692 sigaction hup(1) manejador flags=0x0 mascara=0x00000000 hilo=MainLoopThread
+16:40:53.692 sigaction term(15) manejador flags=0x0 mascara=0x00000000 hilo=MainLoopThread
+16:40:53.692 sigaction chld(20) SIG_DFL flags=0x8 mascara=0x00000000 hilo=MainLoopThread
+16:40:57.731 5s: alrm[p4076 t0 o6] setitimer=1
+16:41:02.729 5s: alrm[p4992 t0 o6]
+16:41:07.731 5s: alrm[p5007 t0 o0]
+16:41:12.723 5s: alrm[p4996 t0 o0]
+16:41:17.726 5s: alrm[p5008 t0 o0]
+16:41:22.731 5s: alrm[p5006 t0 o1]
+16:41:27.907 5s: alrm[p4842 t0 o99]
+16:41:32.918 5s: alrm[p4672 t0 o69]

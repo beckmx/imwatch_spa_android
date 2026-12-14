@@ -1,0 +1,36 @@
+17:13:53.130 cargado en emulator pid=15807 itimer_us=0 alrm_hilo=0 contar=1 sin_appnap=1
+17:13:53.588 cargado en emulator64-arm pid=15807 itimer_us=0 alrm_hilo=0 contar=1 sin_appnap=1
+17:13:53.733 sigaction int(2) SIG_DFL flags=0x2 mascara=0x00000000 hilo=principal
+17:13:53.733 sigaction quit(3) SIG_DFL flags=0x2 mascara=0x00000000 hilo=principal
+17:13:54.114 sigaction pipe(13) SIG_IGN flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+17:13:54.480 sigaction alrm(14) manejador flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+17:13:54.480 sin App Nap: actividad activa
+17:13:54.480 setitimer(0) intervalo=999 us valor=10000 us hilo=MainLoopThread
+17:13:54.633 sigaction usr1(30) manejador flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+17:13:54.634 sigaction usr2(31) manejador flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+17:13:54.635 sigaction int(2) manejador flags=0x0 mascara=0x00000000 hilo=MainLoopThread
+17:13:54.635 sigaction hup(1) manejador flags=0x0 mascara=0x00000000 hilo=MainLoopThread
+17:13:54.635 sigaction term(15) manejador flags=0x0 mascara=0x00000000 hilo=MainLoopThread
+17:13:54.635 sigaction chld(20) SIG_DFL flags=0x8 mascara=0x00000000 hilo=MainLoopThread
+17:13:58.599 5s: alrm[p4018 d0 o61]
+17:14:03.599 5s: alrm[p4994 d1 o7]
+17:14:08.598 5s: alrm[p4948 d1 o23]
+17:14:13.598 5s: alrm[p4998 d0 o7]
+17:14:18.599 5s: alrm[p4886 d3 o17]
+17:14:23.599 5s: alrm[p4676 d10 o173]
+17:14:28.599 5s: alrm[p4987 d0 o14]
+17:14:33.599 5s: alrm[p4878 d6 o48]
+17:14:38.595 5s: alrm[p4981 d1 o15]
+17:14:43.599 5s: alrm[p4999 d0 o7]
+17:14:48.602 5s: alrm[p4861 d0 o9]
+17:14:53.596 5s: alrm[p4931 d1 o25]
+17:14:58.597 5s: alrm[p4915 d1 o73]
+17:15:03.597 5s: alrm[p4373 d22 o275]
+17:15:08.595 5s: alrm[p4728 d11 o105]
+17:15:13.596 5s: alrm[p4973 d1 o20]
+17:15:18.597 5s: alrm[p4998 d0 o3]
+17:15:23.599 5s: alrm[p4851 d3 o25]
+17:15:28.597 5s: alrm[p4993 d0 o6]
+17:15:33.594 5s: alrm[p4958 d1 o17]
+17:15:38.599 5s: alrm[p5008 d0 o2]
+17:15:43.610 5s: alrm[p4211 d11 o76]

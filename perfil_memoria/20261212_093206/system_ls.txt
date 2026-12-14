@@ -1,0 +1,337 @@
+ls: /system/xbin: No such file or directory
+/data/app:
+-rw-r--r--    1 1000     1000        43893 Jul 27  2014 [0;0mcom.apk.battery.apk[0m
+-rw-r--r--    1 1000     1000        68632 Jul 27  2014 [0;0mcom.codyuselton.imwatchtimer.apk[0m
+-rw-r--r--    1 1000     1000        10782 Jul 31  2014 [0;0mcom.example.android.gestures.demo.apk[0m
+-rw-r--r--    1 1000     1000        11104 Jul 31  2014 [0;0mcom.example.android.gestures.demo.list.apk[0m
+-rw-r--r--    1 1000     1000       318104 Jul 28  2014 [0;0mcom.example.imwatchd.apk[0m
+-rw-r--r--    1 1000     1000       472371 Jul 27  2014 [0;0mcom.iblabs.simmic.apk[0m
+-rw-r--r--    1 1000     1000       191664 Aug  1  2014 [0;0min.wptrafficanalyzer.viewpagerdemo.apk[0m
+-rw-r--r--    1 1000     1000       319433 Jul 27  2014 [0;0mit.eputility.worldcam.apk[0m
+-rw-r--r--    1 1000     1000       317551 Jul 27  2014 [0;0mit.imwatch.callvoiceenabler.kitt.apk[0m
+-rw-rw-rw-    1 1000     1000     14173004 Jul 12  2013 [0;0mit.imwatch.imoticon.apk[0m
+-rw-r--r--    1 1000     1000       174932 Jul 31  2014 [0;0mit.imwatch.sample.numpad.apk[0m
+-rw-r--r--    1 1000     1000        24223 Jul 27  2014 [0;0mit.imwatch.torch.apk[0m
+-rw-r--r--    1 1000     1000        28670 Jul 27  2014 [0;0mit.imwatch.tuner.apk[0m
+-rw-r--r--    1 1000     1000       166710 Jul 27  2014 [0;0mjp.sakira.imcamerashutter.apk[0m
+-rw-r--r--    1 1000     1000       279070 Aug  5  2014 [0;0mmx.consultware.suitch.apk[0m
+-rw-r--r--    1 1000     1000       277100 Jul 31  2014 [0;0mmx.consultware.watcht.apk[0m
+-rw-r--r--    1 1000     1000       178435 Jul 27  2014 [0;0morg.nf.sideloadmanager.apk[0m
+
+/data/data:
+drwxr-xr-x    3 10001    10001        1024 Jul 27  2014 [1;34mandroid.tts[0m
+drwxr-xr-x    3 10011    10011        1024 Jul 27  2014 [1;34mcom.android.camera[0m
+drwxr-xr-x    3 10002    10002        1024 Jul 27  2014 [1;34mcom.android.contacts[0m
+drwxr-xr-x    3 10002    10002        1024 Jul 27  2014 [1;34mcom.android.googlesearch[0m
+drwxr-xr-x    3 10013    10013        1024 Jul 27  2014 [1;34mcom.android.htmlviewer[0m
+drwxr-xr-x    3 10002    10002        1024 Jul 27  2014 [1;34mcom.android.inputmethod.latin[0m
+drwxr-xr-x    3 10023    10023        1024 Jul 27  2014 [1;34mcom.android.packageinstaller[0m
+drwxr-xr-x    3 10002    10002        1024 Jul 27  2014 [1;34mcom.android.providers.applications[0m
+drwxr-xr-x    4 10019    10019        1024 Jul 27  2014 [1;34mcom.android.providers.calendar[0m
+drwxr-xr-x    4 10002    10002        1024 Jul 27  2014 [1;34mcom.android.providers.contacts[0m
+drwxr-xr-x    4 10011    10011        1024 Jul 27  2014 [1;34mcom.android.providers.downloads[0m
+drwxr-xr-x    4 10011    10011        1024 Jul 27  2014 [1;34mcom.android.providers.drm[0m
+drwxr-xr-x    4 10011    10011        1024 Jul 27  2014 [1;34mcom.android.providers.media[0m
+drwxr-xr-x    4 1000     1000         1024 Jul 27  2014 [1;34mcom.android.providers.settings[0m
+drwxr-xr-x    3 1001     1001         1024 Jul 27  2014 [1;34mcom.android.providers.telephony[0m
+drwxr-xr-x    4 10002    10002        1024 Jul 27  2014 [1;34mcom.android.providers.userdictionary[0m
+drwxr-xr-x    3 1000     1000         1024 Jul 27  2014 [1;34mcom.android.server.vpn[0m
+drwxr-xr-x    5 1000     1000         1024 Jul 27  2014 [1;34mcom.android.settings[0m
+drwxr-xr-x    3 10031    10031        1024 Jul 27  2014 [1;34mcom.apk.battery[0m
+drwxr-xr-x    3 10034    10034        1024 Jul 27  2014 [1;34mcom.codyuselton.imwatchtimer[0m
+drwxr-xr-x    3 10042    10042        1024 Jul 31  2014 [1;34mcom.example.android.gestures.demo[0m
+drwxr-xr-x    3 10043    10043        1024 Jul 31  2014 [1;34mcom.example.android.gestures.demo.list[0m
+drwxr-xr-x    3 10039    10039        1024 Jul 28  2014 [1;34mcom.example.imwatchd[0m
+drwxr-xr-x    3 10038    10038        1024 Jul 27  2014 [1;34mcom.iblabs.simmic[0m
+drwxr-xr-x    3 10004    10004        1024 Jul 27  2014 [1;34mcom.svox.pico[0m
+drwxr-xr-x    4 10044    10044        1024 Jul 31  2014 [1;34min.wptrafficanalyzer.viewpagerdemo[0m
+drwxr-xr-x    3 10035    10035        1024 Jul 27  2014 [1;34mit.eputility.worldcam[0m
+drwxr-xr-x    5 10012    10012        1024 Aug  8  2014 [1;34mit.imwatch.alarmclock[0m
+drwxr-xr-x    3 1000     1000         1024 Jul 27  2014 [1;34mit.imwatch.bluetooth.api[0m
+drwxr-xr-x    3 10027    10027        1024 Jul 27  2014 [1;34mit.imwatch.calculator[0m
+drwxr-xr-x    3 10030    10030        1024 Jul 27  2014 [1;34mit.imwatch.callvoiceenabler.kitt[0m
+drwxr-xr-x    3 10026    10026        1024 Jul 27  2014 [1;34mit.imwatch.compass[0m
+drwxr-xr-x    4 10029    10029        1024 Jul 27  2014 [1;34mit.imwatch.imoticon[0m
+drwxr-xr-x    3 10009    10009        1024 Jul 27  2014 [1;34mit.imwatch.imtime[0m
+drwxr-xr-x    5 10016    10016        1024 Jul 27  2014 [1;34mit.imwatch.instagram[0m
+drwxr-xr-x    4 10028    10028        1024 Jul 27  2014 [1;34mit.imwatch.launcher.bertha[0m
+drwxr-xr-x    4 10014    10014        1024 Jul 27  2014 [1;34mit.imwatch.phone.tardis[0m
+drwxr-xr-x    3 10041    10041        1024 Jul 31  2014 [1;34mit.imwatch.sample.numpad[0m
+drwxr-xr-x    3 10017    10017        1024 Jul 27  2014 [1;34mit.imwatch.sport[0m
+drwxr-xr-x    3 10037    10037        1024 Jul 27  2014 [1;34mit.imwatch.torch[0m
+drwxr-xr-x    4 10033    10033        1024 Dec 11 17:15 [1;34mit.imwatch.tuner[0m
+drwxr-xr-x    5 10022    10022        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.appointments[0m
+drwxr-xr-x    5 10021    10021        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.email[0m
+drwxr-xr-x    5 10000    10000        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.facebook[0m
+drwxr-xr-x    3 1000     1000         1024 Jul 27  2014 [1;34mit.kynetics.imwatch.firstboot[0m
+drwxr-xr-x    3 10007    10007        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.gallery[0m
+drwxr-xr-x    4 1000     1000         1024 Jul 27  2014 [1;34mit.kynetics.imwatch.imagent[0m
+drwxr-xr-x    5 10025    10025        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.images[0m
+drwxr-xr-x    6 1000     1000         1024 Jul 27  2014 [1;34mit.kynetics.imwatch.imarket[0m
+drwxr-xr-x    4 1000     1000         1024 Jul 27  2014 [1;34mit.kynetics.imwatch.iws[0m
+drwxr-xr-x    4 10005    10005        1024 Jul 28  2014 [1;34mit.kynetics.imwatch.messages[0m
+drwxr-xr-x    4 10006    10006        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.music[0m
+drwxr-xr-x    5 10010    10010        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.news[0m
+drwxr-xr-x    4 10015    10015        1024 Aug  2  2014 [1;34mit.kynetics.imwatch.settings[0m
+drwxr-xr-x    3 1000     1000         1024 Jul 27  2014 [1;34mit.kynetics.imwatch.shutdownservice[0m
+drwxr-xr-x    6 10008    10008        1024 Jul 28  2014 [1;34mit.kynetics.imwatch.stockmarket[0m
+drwxr-xr-x    5 10024    10024        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.twitter[0m
+drwxr-xr-x    3 10020    10020        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.volumes[0m
+drwxr-xr-x    3 10003    10003        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.watch[0m
+drwxr-xr-x    5 10018    10018        1024 Jul 27  2014 [1;34mit.kynetics.imwatch.weather[0m
+drwxr-xr-x    3 10032    10032        1024 Jul 27  2014 [1;34mjp.sakira.imcamerashutter[0m
+drwxr-xr-x    4 10045    10045        1024 Jul 31  2014 [1;34mmx.consultware.suitch[0m
+drwxr-xr-x    4 10040    10040        1024 Jul 29  2014 [1;34mmx.consultware.watcht[0m
+drwxr-xr-x    3 10036    10036        1024 Jul 27  2014 [1;34morg.nf.sideloadmanager[0m
+
+/system/app:
+-rw-r--r--    1 1000     1000        16771 Jul 10  2013 [0;0mApplicationsProvider.apk[0m
+-rw-r--r--    1 1000     1000       112884 Jul 10  2013 [0;0mCalendarProvider.apk[0m
+-rw-r--r--    1 1000     1000       627974 Jul 10  2013 [0;0mCamera.apk[0m
+-rw-r--r--    1 1000     1000       617983 Jul 10  2013 [0;0mContacts.apk[0m
+-rw-r--r--    1 1000     1000        50043 Jul 10  2013 [0;0mContactsProvider.apk[0m
+-rw-r--r--    1 1000     1000        90749 Jul 10  2013 [0;0mDownloadProvider.apk[0m
+-rw-r--r--    1 1000     1000        17453 Jul 10  2013 [0;0mDrmProvider.apk[0m
+-rw-r--r--    1 1000     1000        58780 Jul 10  2013 [0;0mGoogleSearch.apk[0m
+-rw-r--r--    1 1000     1000        13846 Jul 10  2013 [0;0mHTMLViewer.apk[0m
+-rw-r--r--    1 1000     1000       247668 Jul 10  2013 [0;0mLatinIME.apk[0m
+-rw-r--r--    1 1000     1000        40397 Jul 10  2013 [0;0mMediaProvider.apk[0m
+-rw-r--r--    1 1000     1000        94935 Jul 10  2013 [0;0mPackageInstaller.apk[0m
+-rw-r--r--    1 1000     1000         7647 Jul 10  2013 [0;0mPicoTts.apk[0m
+-rw-r--r--    1 1000     1000      2180979 Jul 10  2013 [0;0mSettings.apk[0m
+-rw-r--r--    1 1000     1000        30503 Jul 10  2013 [0;0mSettingsProvider.apk[0m
+-rw-r--r--    1 1000     1000         5909 Jul 10  2013 [0;0mShutdownService.apk[0m
+-rw-r--r--    1 1000     1000        16769 Jul 10  2013 [0;0mSubscribedFeedsProvider.apk[0m
+-rw-r--r--    1 1000     1000        40279 Jul 10  2013 [0;0mTelephonyProvider.apk[0m
+-rw-r--r--    1 1000     1000        14802 Jul 10  2013 [0;0mTtsService.apk[0m
+-rw-r--r--    1 1000     1000         6540 Jul 10  2013 [0;0mUserDictionaryProvider.apk[0m
+-rw-r--r--    1 1000     1000        26981 Jul 10  2013 [0;0mVpnServices.apk[0m
+-rw-rw-rw-    1 1000     1000       281988 Jul 12  2013 [0;0mit.imwatch.alarmclock.apk[0m
+-rw-rw-rw-    1 1000     1000       326113 Jul 12  2013 [0;0mit.imwatch.bluetooth.api.apk[0m
+-rw-rw-rw-    1 1000     1000        81339 Jul 12  2013 [0;0mit.imwatch.calculator.apk[0m
+-rw-rw-rw-    1 1000     1000       265407 Jul 12  2013 [0;0mit.imwatch.compass.apk[0m
+-rw-rw-rw-    1 1000     1000       466656 Jul 12  2013 [0;0mit.imwatch.imtime.apk[0m
+-rw-rw-rw-    1 1000     1000       521141 Jul 12  2013 [0;0mit.imwatch.instagram.apk[0m
+-rw-rw-rw-    1 1000     1000       746981 Jul 12  2013 [0;0mit.imwatch.launcher.bertha.apk[0m
+-rw-r--r--    1 1000     1000       676688 Jul 15  2013 [0;0mit.imwatch.phone.tardis.apk[0m
+-rw-r--r--    1 1000     1000       908659 May 30  2013 [0;0mit.imwatch.sport.apk[0m
+-rw-rw-rw-    1 1000     1000       484734 Jul 12  2013 [0;0mit.kynetics.imwatch.appointments.apk[0m
+-rw-rw-rw-    1 1000     1000       751827 Jul 12  2013 [0;0mit.kynetics.imwatch.email.apk[0m
+-rw-rw-rw-    1 1000     1000       349208 Jul 12  2013 [0;0mit.kynetics.imwatch.facebook.apk[0m
+-rw-rw-rw-    1 1000     1000        66767 Jul 12  2013 [0;0mit.kynetics.imwatch.firstboot.apk[0m
+-rw-rw-rw-    1 1000     1000        13531 Jul 12  2013 [0;0mit.kynetics.imwatch.gallery.apk[0m
+-rw-rw-rw-    1 1000     1000       511245 Jul 12  2013 [0;0mit.kynetics.imwatch.imagent.apk[0m
+-rw-rw-rw-    1 1000     1000       455865 Jul 12  2013 [0;0mit.kynetics.imwatch.images.apk[0m
+-rw-r--r--    1 1000     1000       445536 Jan 24  2014 [0;0mit.kynetics.imwatch.imarket.apk[0m
+-rw-r--r--    1 1000     1000       664266 Jul 15  2013 [0;0mit.kynetics.imwatch.iws.apk[0m
+-rw-rw-rw-    1 1000     1000       472812 Jul 12  2013 [0;0mit.kynetics.imwatch.messages.apk[0m
+-rw-rw-rw-    1 1000     1000       892113 Jul 12  2013 [0;0mit.kynetics.imwatch.music.apk[0m
+-rw-r--r--    1 1000     1000       484122 Jan 21  2014 [0;0mit.kynetics.imwatch.news.apk[0m
+-rw-rw-rw-    1 1000     1000        91453 Jul 12  2013 [0;0mit.kynetics.imwatch.settings.apk[0m
+-rw-rw-rw-    1 1000     1000       475367 Jul 12  2013 [0;0mit.kynetics.imwatch.stockmarket.apk[0m
+-rw-rw-rw-    1 1000     1000       486813 Jul 12  2013 [0;0mit.kynetics.imwatch.twitter.apk[0m
+-rw-rw-rw-    1 1000     1000        87111 Jul 12  2013 [0;0mit.kynetics.imwatch.volumes.apk[0m
+-rw-rw-rw-    1 1000     1000       104097 Jul 12  2013 [0;0mit.kynetics.imwatch.watch.apk[0m
+-rw-rw-rw-    1 1000     1000       520716 Jul 12  2013 [0;0mit.kynetics.imwatch.weather.apk[0m
+
+/system/bin:
+-rwxr-xr-x    1 1000     1000       944788 Jul 10  2013 [1;32mSS1BTPM[0m
+-rwxr-xr-x    1 1000     1000          191 Jul 10  2013 [1;32mam[0m
+-rwxr-xr-x    1 1000     1000         5564 Jul 10  2013 [1;32mapp_process[0m
+-rwxr-xr-x    1 1000     1000        86800 Jul 10  2013 [1;32mapplypatch[0m
+-rwxr-xr-x    1 1000     1000       332044 Feb 18  2014 [1;32maudioserver[0m
+-rwxr-xr-x    1 1000     1000          199 Jul 10  2013 [1;32mbmgr[0m
+-rwxr-xr-x    1 1000     1000        14260 Jul 10  2013 [1;32mbootanimation[0m
+lrwxrwxrwx    1 1000     1000            9 Mar  7  2014 [1;36mbugreport[0m -> [1;32mdumpstate[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mcat[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mchmod[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mchown[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mcmp[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         5420 Jul 10  2013 [1;32mdalvikvm[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mdate[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000       109436 Jul 10  2013 [1;32mdbus-daemon[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mdd[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        22124 Jul 10  2013 [1;32mdebuggerd[0m
+-rwxr-xr-x    1 1000     1000         9644 Jul 10  2013 [1;32mdexopt[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mdf[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        44536 Jul 10  2013 [1;32mdhcpcd[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mdmesg[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            9 Mar  7  2014 [1;36mdumpcrash[0m -> [1;32mdumpstate[0m
+-rwxr-xr-x    1 1000     1000        14188 Dec 23  2013 [1;32mdumpstate[0m
+-rwxr-xr-x    1 1000     1000         9724 Jul 10  2013 [1;32mdumpsys[0m
+-rwxr-xr-x    1 1000     1000         5460 Jul 10  2013 [1;32mdvz[0m
+-rwxr-xr-x    1 1000     1000        22544 Jul 10  2013 [1;32mfsck_msdos[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mgetevent[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mgetprop[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         5496 Jul 10  2013 [1;32mgzip[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mhd[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mid[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mifconfig[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36miftop[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000          194 Jul 10  2013 [1;32mime[0m
+-rw-r--r--    1 1000     1000          201 Jul 10  2013 [0;0minput[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36minsmod[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        14024 Jul 10  2013 [1;32minstalld[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mioctl[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        13932 Jul 10  2013 [1;32mkeystore[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mkill[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        68256 Jul 10  2013 [1;32mlinker[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mln[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mlog[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         9736 Jul 10  2013 [1;32mlogcat[0m
+-rwxr-xr-x    1 1000     1000         9672 Jul 10  2013 [1;32mlogwrapper[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mls[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mlsmod[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         5412 Jul 10  2013 [1;32mmediaserver[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mmkdir[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000          205 Jul 10  2013 [1;32mmonkey[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mmount[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        18216 Jul 10  2013 [1;32mmtpd[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mmv[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         5616 Jul 10  2013 [1;32mnetcfg[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mnetstat[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mnewfs_msdos[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mnotify[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        26628 Jul 10  2013 [1;32mping[0m
+-rwxr-xr-x    1 1000     1000          191 Jul 10  2013 [1;32mpm[0m
+-rwxr-xr-x    1 1000     1000       147648 Jul 10  2013 [1;32mpppd[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mprintenv[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mps[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000       163132 Jul 10  2013 [1;32mracoon[0m
+-rwxr-xr-x    1 1000     1000       346496 Jul 10  2013 [1;32mradiotest[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mreboot[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mrenice[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         5604 Jul 10  2013 [1;32mrild[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mrm[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mrmdir[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mrmmod[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mroute[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         5304 Jul 10  2013 [1;32mschedtest[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mschedtop[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36msendevent[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         9764 Jul 10  2013 [1;32mservice[0m
+-rwxr-xr-x    1 1000     1000         9828 Jul 10  2013 [1;32mservicemanager[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36msetconsole[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36msetprop[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        86944 Jul 10  2013 [1;32msh[0m
+-rwxr-xr-x    1 1000     1000         5240 Jul 10  2013 [1;32mshutdown[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36msleep[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36msmd[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        74436 Jul 10  2013 [1;32msplash[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mstart[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mstop[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         5340 Jul 10  2013 [1;32msurfaceflinger[0m
+-rwxr-xr-x    1 1000     1000          192 Jul 10  2013 [1;32msvc[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36msync[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000         5332 Jul 10  2013 [1;32msystem_server[0m
+-rwxr-xr-x    1 1000     1000        73168 Jul 10  2013 [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mtop[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mumount[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mvmstat[0m -> [1;32mtoolbox[0m
+-rwxr-xr-x    1 1000     1000        92540 Jul 10  2013 [1;32mvoipserver[0m
+-rwxr-xr-x    1 1000     1000        43120 Jul 10  2013 [1;32mvold[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mwatchprops[0m -> [1;32mtoolbox[0m
+lrwxrwxrwx    1 1000     1000            7 Mar  7  2014 [1;36mwipe[0m -> [1;32mtoolbox[0m
+
+/system/framework:
+-rw-r--r--    1 1000     1000         7242 Jul 10  2013 [0;0mam.jar[0m
+-rw-r--r--    1 1000     1000        70961 Jul 10  2013 [0;0mandroid.policy.jar[0m
+-rw-r--r--    1 1000     1000        72496 Jul 10  2013 [0;0mandroid.test.runner.jar[0m
+-rw-r--r--    1 1000     1000         5648 Jul 10  2013 [0;0mbmgr.jar[0m
+-rw-r--r--    1 1000     1000         6683 Jul 10  2013 [0;0mcom.android.im.plugin.jar[0m
+-rw-r--r--    1 1000     1000        76339 Jul 10  2013 [0;0mcom.stonestreetone.bluetopiapm.jar[0m
+-rw-r--r--    1 1000     1000      1572098 Jul 10  2013 [0;0mcore.jar[0m
+-rw-r--r--    1 1000     1000       383653 Jul 10  2013 [0;0mext.jar[0m
+-rw-r--r--    1 1000     1000      3739513 Jul 10  2013 [0;0mframework-res.apk[0m
+-rw-r--r--    1 1000     1000        11493 Jul 10  2013 [0;0mframework-tests.jar[0m
+-rw-r--r--    1 1000     1000      2317185 Jul 10  2013 [0;0mframework.jar[0m
+-rw-r--r--    1 1000     1000         3385 Jul 10  2013 [0;0mime.jar[0m
+-rw-r--r--    1 1000     1000         2492 Jul 10  2013 [0;0minput.jar[0m
+-rw-r--r--    1 1000     1000        29705 Jul 10  2013 [0;0mmonkey.jar[0m
+-rw-r--r--    1 1000     1000        10076 Jul 10  2013 [0;0mpm.jar[0m
+-rw-r--r--    1 1000     1000       456084 Jul 10  2013 [0;0mservices.jar[0m
+-rw-r--r--    1 1000     1000         3695 Jul 10  2013 [0;0msvc.jar[0m
+
+/system/lib:
+-rwxr-xr-x    1 1000     1000         9548 Jul 10  2013 [1;32mbrowsertestplugin.so[0m
+drwxr-xr-x    2 1000     1000         1024 Mar  7  2014 [1;34mfirmware[0m
+drwxr-xr-x    2 1000     1000         1024 Mar  7  2014 [1;34mhw[0m
+-rw-r--r--    1 1000     1000        37240 Jul 10  2013 [0;0mlibEGL.so[0m
+-rw-r--r--    1 1000     1000       198064 Jul 10  2013 [0;0mlibFFTEm.so[0m
+-rw-r--r--    1 1000     1000        21208 Jul 10  2013 [0;0mlibGLESv1_CM.so[0m
+-rw-r--r--    1 1000     1000       105716 Jul 10  2013 [0;0mlibagl.so[0m
+-rw-r--r--    1 1000     1000       448424 Jul 10  2013 [0;0mlibandroid_runtime.so[0m
+-rw-r--r--    1 1000     1000        18072 Jul 10  2013 [0;0mlibandroid_servers.so[0m
+-rwxr-xr-x    1 1000     1000       601748 Jul 10  2013 [1;32mlibasound.so[0m
+-rw-r--r--    1 1000     1000        47848 Jul 10  2013 [0;0mlibaudio.so[0m
+-rw-r--r--    1 1000     1000       112092 Jul 10  2013 [0;0mlibaudioflinger.so[0m
+-rwxr-xr-x    1 1000     1000       425608 Jul 10  2013 [1;32mlibbtpmj.so[0m
+-rw-r--r--    1 1000     1000       243980 Jul 10  2013 [0;0mlibc.so[0m
+-rw-r--r--    1 1000     1000        88500 Jul 10  2013 [0;0mlibcameraservice.so[0m
+-rw-r--r--    1 1000     1000        13940 Jul 10  2013 [0;0mlibcerttool_jni.so[0m
+-rw-r--r--    1 1000     1000        54576 Jul 10  2013 [0;0mlibcorecg.so[0m
+-rw-r--r--    1 1000     1000       762820 Jul 10  2013 [0;0mlibcrypto.so[0m
+-rw-r--r--    1 1000     1000         5144 Jul 10  2013 [0;0mlibctest.so[0m
+-rw-r--r--    1 1000     1000        59308 Jul 10  2013 [0;0mlibcutils.so[0m
+-rw-r--r--    1 1000     1000       280984 Jul 10  2013 [0;0mlibdbus.so[0m
+-rw-r--r--    1 1000     1000         9076 Jul 10  2013 [0;0mlibdl.so[0m
+-rw-r--r--    1 1000     1000        34068 Jul 10  2013 [0;0mlibdrm1.so[0m
+-rw-r--r--    1 1000     1000        13624 Jul 10  2013 [0;0mlibdrm1_jni.so[0m
+-rw-r--r--    1 1000     1000       544264 Jul 10  2013 [0;0mlibdvm.so[0m
+-rwxr-xr-x    1 1000     1000         9616 Jul 10  2013 [1;32mlibemoji.so[0m
+-rw-r--r--    1 1000     1000        40768 Jul 10  2013 [0;0mlibexif.so[0m
+-rw-r--r--    1 1000     1000        92572 Jul 10  2013 [0;0mlibexpat.so[0m
+-rw-r--r--    1 1000     1000         5168 Jul 10  2013 [0;0mlibhardware.so[0m
+-rw-r--r--    1 1000     1000        31856 Jul 10  2013 [0;0mlibhardware_legacy.so[0m
+-rw-r--r--    1 1000     1000        27864 Jul 10  2013 [0;0mlibi2c-jni.so[0m
+-rwxr-xr-x    1 1000     1000      1598028 Jul 10  2013 [1;32mlibicudata.so[0m
+-rw-r--r--    1 1000     1000       707148 Jul 10  2013 [0;0mlibicui18n.so[0m
+-rw-r--r--    1 1000     1000       798196 Jul 10  2013 [0;0mlibicuuc.so[0m
+-rwxr-xr-x    1 1000     1000         9340 Jul 10  2013 [1;32mlibjni_latinime.so[0m
+-rwxr-xr-x    1 1000     1000        71804 Jul 10  2013 [1;32mlibjni_pinyinime.so[0m
+-rw-r--r--    1 1000     1000        13488 Jul 10  2013 [0;0mliblog.so[0m
+-rw-r--r--    1 1000     1000       136148 Jul 10  2013 [0;0mlibm.so[0m
+-rw-r--r--    1 1000     1000       238864 Jul 10  2013 [0;0mlibmedia.so[0m
+-rw-r--r--    1 1000     1000        35716 Jul 10  2013 [0;0mlibmedia_jni.so[0m
+-rw-r--r--    1 1000     1000        93008 Jul 10  2013 [0;0mlibmediaplayerservice.so[0m
+-rw-r--r--    1 1000     1000       235940 Jul 10  2013 [0;0mlibnativehelper.so[0m
+-rw-r--r--    1 1000     1000        17564 Jul 10  2013 [0;0mlibnetutils.so[0m
+-rw-r--r--    1 1000     1000        71392 Jul 10  2013 [0;0mlibomx_mp3dec_sharedlibrary.so[0m
+-rw-r--r--    1 1000     1000        89576 Jul 10  2013 [0;0mlibomx_sharedlibrary.so[0m
+-rw-r--r--    1 1000     1000       307384 Jul 10  2013 [0;0mlibopencore_author.so[0m
+-rw-r--r--    1 1000     1000       885960 Jul 10  2013 [0;0mlibopencore_common.so[0m
+-rw-r--r--    1 1000     1000        99916 Jul 10  2013 [0;0mlibopencore_download.so[0m
+-rw-r--r--    1 1000     1000        14240 Jul 10  2013 [0;0mlibopencore_downloadreg.so[0m
+-rw-r--r--    1 1000     1000       167236 Jul 10  2013 [0;0mlibopencore_mp4local.so[0m
+-rw-r--r--    1 1000     1000        18668 Jul 10  2013 [0;0mlibopencore_mp4localreg.so[0m
+-rw-r--r--    1 1000     1000       230360 Jul 10  2013 [0;0mlibopencore_net_support.so[0m
+-rw-r--r--    1 1000     1000       806780 Jul 10  2013 [0;0mlibopencore_player.so[0m
+-rw-r--r--    1 1000     1000       499536 Jul 10  2013 [0;0mlibopencore_rtsp.so[0m
+-rw-r--r--    1 1000     1000        14240 Jul 10  2013 [0;0mlibopencore_rtspreg.so[0m
+-rw-r--r--    1 1000     1000       107804 Jul 10  2013 [0;0mlibpixelflinger.so[0m
+-rwxr-xr-x    1 1000     1000         4988 Jul 10  2013 [1;32mlibreference-cdma-sms.so[0m
+-rw-r--r--    1 1000     1000        21896 Jul 10  2013 [0;0mlibreference-ril.so[0m
+-rw-r--r--    1 1000     1000        31668 Jul 10  2013 [0;0mlibril.so[0m
+-rw-r--r--    1 1000     1000      1216456 Jul 10  2013 [0;0mlibsgl.so[0m
+-rwxr-xr-x    1 1000     1000        38996 Jul 10  2013 [1;32mlibskiagl.so[0m
+-rw-r--r--    1 1000     1000       342464 Jul 10  2013 [0;0mlibsonivox.so[0m
+-rw-r--r--    1 1000     1000        26500 Jul 10  2013 [0;0mlibsoundpool.so[0m
+-rw-r--r--    1 1000     1000       302984 Jul 10  2013 [0;0mlibsqlite.so[0m
+-rw-r--r--    1 1000     1000       363732 Jul 10  2013 [0;0mlibsrec_jni.so[0m
+-rw-r--r--    1 1000     1000       155756 Jul 10  2013 [0;0mlibssl.so[0m
+-rw-r--r--    1 1000     1000         5124 Jul 10  2013 [0;0mlibstdc++.so[0m
+-rw-r--r--    1 1000     1000       234680 Jul 10  2013 [0;0mlibsurfaceflinger.so[0m
+-rw-r--r--    1 1000     1000         9768 Jul 10  2013 [0;0mlibsystem_server.so[0m
+-rw-r--r--    1 1000     1000        13680 Jul 10  2013 [0;0mlibsysutils.so[0m
+-rw-r--r--    1 1000     1000        13368 Jul 10  2013 [0;0mlibthread_db.so[0m
+-rwxr-xr-x    1 1000     1000       232316 Jul 10  2013 [1;32mlibttspico.so[0m
+-rwxr-xr-x    1 1000     1000        17980 Jul 10  2013 [1;32mlibttssynthproxy.so[0m
+-rw-r--r--    1 1000     1000       200800 Jul 10  2013 [0;0mlibui.so[0m
+-rw-r--r--    1 1000     1000       312768 Jul 10  2013 [0;0mlibutils.so[0m
+-rw-r--r--    1 1000     1000       120012 Jul 10  2013 [0;0mlibvorbisidec.so[0m
+-rw-r--r--    1 1000     1000        52940 Jul 10  2013 [0;0mlibwbxml.so[0m
+-rw-r--r--    1 1000     1000         9764 Jul 10  2013 [0;0mlibwbxml_jni.so[0m
+-rw-r--r--    1 1000     1000      4068716 Jul 10  2013 [0;0mlibwebcore.so[0m
+-rw-r--r--    1 1000     1000         9444 Jul 10  2013 [0;0mlibwpa_client.so[0m
+-rw-r--r--    1 1000     1000         9476 Jul 10  2013 [0;0mlibxml2wbxml.so[0m
+-rw-r--r--    1 1000     1000        79192 Jul 10  2013 [0;0mlibz.so[0m

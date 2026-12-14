@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="process_use_network">
+        <item>it.imwatch.imoticon</item>
+        <item>it.kynetics.imwatch.email</item>
+        <item>it.kynetics.imwatch.images</item>
+        <item>it.kynetics.imwatch.imusic</item>
+        <item>it.imwatch.instagram</item>
+        <item>it.kynetics.imwatch.imarket</item>
+    </array>
+</resources>

@@ -1,0 +1,71 @@
+Starting recovery on Sun Jul 27 06:50:41 2014
+I:Update file available
+System Recovery v1.0_130131_1245_
+I:Processing arguments.
+I:Checking arguments.
+I:device_recovery_start()
+Command: "/recovery/recovery"
+
+ro.secure=1
+ro.allow.mock.location=1
+ro.debuggable=0
+persist.service.adb.enable=0
+ro.factorytest=0
+ro.serialno=
+ro.bootmode=unknown
+ro.baseband=unknown
+ro.carrier=unknown
+ro.bootloader=unknown
+ro.hardware=imwatch
+ro.revision=0
+media.storage.path=/imdata
+init.svc.recovery=running
+
+I:Update location: /imdata/updates/update_r2.2.2_release_adb.upd
+I:1 key(s) loaded from /recovery/keys
+Verifying update package...
+I:comment is 1390 bytes; signature 1372 bytes from end
+I:whole-file signature verified
+I:verify_file returned 0
+Installing update...
+i'm Watch Update Packagemke2fs 1.40.8 (13-Mar-2008)
+Filesystem label=
+OS type: Linux
+Block size=1024 (log=0)
+Fragment size=1024 (log=0)
+76912 inodes, 307200 blocks
+15360 blocks (5.00%) reserved for the super user
+First data block=1
+Maximum filesystem blocks=67633152
+38 block groups
+8192 blocks per group, 8192 fragments per group
+2024 inodes per group
+Superblock backups stored on blocks: 
+	8193, 24577, 40961, 57345, 73729, 204801, 221185
+
+Writing inode tables:  0/38 1/38
+ 2/38 3/38 4/38 5/38 6/38Update to r2.2.2_release_adb 7/38 8/38 9/3810/3811/3812/3813/38
+14/3815/3816/3817/3818/38
+19/3820/3821/3822/3823/38Developer version24/3825/3826/3827/3828/38
+29/3830/3831/3832/3833/38-----------------34/3835/3836/3837/38done                            
+
+Creating journal (8192 blocks):   Erasing device cache...
+done
+Writing superblocks and filesystem accounting information: done
+
+This filesystem will be automatically checked every 30 mounts or
+180 days, whichever comes first.  Use tune2fs -c or -i to override.
+tune2fs 1.41.6 (30-May-2009)
+Setting current mount count to 1
+e2fsck 1.41.6 (30-May-2009)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/dev/block/mmcblk0p6: 11/76912 files (0.0% non-contiguous), 20003/307200 blocks
+  Extracting system...
+  Extracting data...
+  Extracting kernel...
+Update completed successfully.script result was [1.000000]
+

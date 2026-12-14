@@ -1,0 +1,25 @@
+/proc/sys/vm/block_dump: 0
+/proc/sys/vm/dirty_background_bytes: 0
+/proc/sys/vm/dirty_background_ratio: 10
+/proc/sys/vm/dirty_bytes: 0
+/proc/sys/vm/dirty_expire_centisecs: 3000
+/proc/sys/vm/dirty_ratio: 20
+/proc/sys/vm/dirty_writeback_centisecs: 500
+/proc/sys/vm/drop_caches: 0
+/proc/sys/vm/laptop_mode: 0
+/proc/sys/vm/lowmem_reserve_ratio: 256	32
+/proc/sys/vm/max_map_count: 65530
+/proc/sys/vm/min_free_kbytes: 1442
+/proc/sys/vm/min_free_order_shift: 4
+/proc/sys/vm/mmap_min_addr: 4096
+/proc/sys/vm/nr_pdflush_threads: 0
+/proc/sys/vm/oom_dump_tasks: 0
+/proc/sys/vm/oom_kill_allocating_task: 0
+/proc/sys/vm/overcommit_memory: 1
+/proc/sys/vm/overcommit_ratio: 50
+/proc/sys/vm/page-cluster: 3
+/proc/sys/vm/panic_on_oom: 0
+/proc/sys/vm/percpu_pagelist_fraction: 0
+/proc/sys/vm/scan_unevictable_pages: 0
+/proc/sys/vm/swappiness: 60
+/proc/sys/vm/vfs_cache_pressure: 100

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">App configuratie</string>
+    <string name="application_configuration_dialog_message">App configuratie gemist. Check i\'m Cloud</string>
+    <string name="application_connection_dialog_title">App verbinding</string>
+    <string name="application_connection_dialog_message">Geen internet verbinding</string>
+    <string name="service_disconnected">Bellen is nu niet mogelijk. Probeer het straks nog eens</string>
+    <string name="emergency_call_dialog_number_for_display">Alarmnummer</string>
+    <string name="no_preferred_phone">Geen telefoon als favoriet geconfigureerd</string>
+    <string name="no_preferred_phone_connected">Geen telefoon aangesloten</string>
+    <string name="device_disconnected">Bluetooth-profiel niet aangesloten. Probeer opnieuw.</string>
+    <string name="hfp_disconnected">Het Bluetooth-belprofiel is niet geactiveerd. Activeer het en probeer opnieuw</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth uit</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth is uitgeschakeld. Wil je het inschakelen en doorgaan?</string>
+    <string name="contact_service_disconnected">De contacten downloaden is nu niet mogelijk. Probeer het straks nog eens</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">Update Firmware</string>
+    <string name="notification_text_new_firmware">Nieuwe firmware beschikbaar!</string>
+    <string name="notification_title_offline">Offline</string>
+    <string name="message_new_firmware">Er is nieuwe firmware beschikbaar. Bezoek de i\'m Cloud website om deze te downloaden en je toestel bij te werken.</string>
+    <string name="notification_text_offline">Toestel is offline</string>
+    <string name="notification_title_update_error">i\'m Cloud Fout</string>
+    <string name="notification_text_update_error">Fout bij contact met i\'m Cloud</string>
+    <string name="notification_title_confirmation">Toestel registreren</string>
+    <string name="notification_text_confirmation">Klik hier om te bevestigen.</string>
+    <string name="message_confirmation">Bevestig dat je dit toestel wilt registreren voor de onderstaande gebruiker. Als je denkt dat dit een fout is, weiger dan de registratie.</string>
+    <string name="confirm">Bevestigen</string>
+    <string name="deny">Weigeren</string>
+    <string name="notification_title_new_terms">Algemene voorwaarden</string>
+    <string name="notification_text_new_terms">De nieuwe algemene voorwaarden accepteren</string>
+    <string name="message_new_terms">Bezoek de i\'m Cloud website en accepteer de nieuwe Algemene voorwaarden in het gedeelte \'Persoonlijke Info\'.</string>
+    <string name="message_register_device">Ga naar de site i\'m Cloud om je toestel te registreren.</string>
+    <string name="message_remove_device">Iets is verkeerd met de registratie van je toestel. Ga naar site i\'m Cloud, verwijder je toestel en herhaal de registratie, Indien het probleem aanhoudt, de assistentie contacteren.</string>
+    <string name="sync_status_notif_title">Niet gesynchroniseerd</string>
+    <string name="sync_status_notif_summary">Klik om te synchroniseren</string>
+    <string name="fake_data_message">De gegevens die in sommige apps worden weergegeven, zijn voorbeeldgegevens. Configureer je apps op i\'m Cloud.</string>
+</resources>

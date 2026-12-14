@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">App configuratie</string>
+    <string name="application_configuration_dialog_message">App configuratie gemist. Check i\'m Cloud</string>
+    <string name="application_connection_dialog_title">App verbinding</string>
+    <string name="application_connection_dialog_message">Geen internet verbinding</string>
+    <string name="service_disconnected">Bellen is nu niet mogelijk. Probeer het straks nog eens</string>
+    <string name="emergency_call_dialog_number_for_display">Alarmnummer</string>
+    <string name="no_preferred_phone">Geen telefoon als favoriet geconfigureerd</string>
+    <string name="no_preferred_phone_connected">Geen telefoon aangesloten</string>
+    <string name="device_disconnected">Bluetooth-profiel niet aangesloten. Probeer opnieuw.</string>
+    <string name="hfp_disconnected">Het Bluetooth-belprofiel is niet geactiveerd. Activeer het en probeer opnieuw</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth uit</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth is uitgeschakeld. Wil je het inschakelen en doorgaan?</string>
+    <string name="contact_service_disconnected">De contacten downloaden is nu niet mogelijk. Probeer het straks nog eens</string>
+    <string name="app_name">Weer</string>
+    <string name="today">Vandaag</string>
+    <string name="sunny">Zonnig</string>
+    <string name="chance_of_snow">Kans op sneeuw</string>
+    <string name="chance_of_storm">Kans op storm</string>
+    <string name="cloudy">Bewolkt</string>
+    <string name="dust">Stof</string>
+    <string name="flurries">Vlagen</string>
+    <string name="fog">Mist</string>
+    <string name="icy">Ijzig</string>
+    <string name="mist">Mist</string>
+    <string name="mostly_cloudy">Overwegend bewolkt</string>
+    <string name="partly_cloudy">Gedeeltelijk bewolkt</string>
+    <string name="rain">Regen</string>
+    <string name="rain_snow">Regen sneeuw</string>
+    <string name="showers">Regenbuien</string>
+    <string name="smoke">Rook</string>
+    <string name="snow">Sneeuw</string>
+    <string name="storm">Storm</string>
+    <string name="chance_of_rain">Kans op regen</string>
+    <string name="thunderstorm">Onweer</string>
+    <string name="haze">Nevel</string>
+    <string name="sleet">Natte sneeuw</string>
+    <string name="error_wrong_location">Sommige van de gekozen plaatsen werden niet gevonden. Ga naar de site i\'m Cloud en verifieer je configuratie.</string>
+    <string name="error_wrong_home_location">De gekozen thuislocatie kan niet gevonden worden. Ga naar de site i\'m Cloud en verifieer je configuratie.</string>
+</resources>

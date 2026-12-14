@@ -1,0 +1,23 @@
+40000000-47ffffff : System RAM
+  40037000-4040cfff : Kernel text
+  4042a000-40541f7f : Kernel data
+80004000-80005fff : mxs-dma-apbh.0
+80010000-80011fff : mxs-spi.0
+  80010000-80011fff : mxs-spi.0
+8001c000-8001cfff : mxs_viim.0
+80024000-80025fff : mxs-dma-apbx.0
+80028000-80029fff : dcp.0
+8002c000-8002cfff : mxs_viim.0
+80030000-80031fff : mxs-fb.0
+80034000-80035fff : mxs-mmc.1
+80050000-80051fff : mxs-ts.0
+  80050000-80051fff : mxs-lradc.0
+80058000-80059fff : mxs-i2c.0
+8005c000-8005dfff : mxs-persistent.0
+  8005c000-8005dfff : mxs-rtc.0
+    8005c000-8005dfff : mxs-wdt.0
+8006c000-8006cfff : mxs-auart.1
+80070000-80070fff : mxs-duart.0
+  80070000-80070fff : DebugUART
+80080000-800801ff : fsl-usb2-udc
+  80080000-800801ff : fsl-usb2-udc

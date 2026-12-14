@@ -1,0 +1,6 @@
+#!/system/bin/sh
+# Envoltorio de /system/bin/rild (servicio ril-daemon de init.rc, corre como root al arrancar).
+# Lanza en segundo plano la carga de muneca.ko y sigue con el rild original (rild.orig).
+# Quitar: mv /system/bin/rild.orig /system/bin/rild
+/sbin/busybox setsid /sbin/busybox sh /system/etc/muneca/cargar.sh </dev/null >/dev/null 2>&1 &	# setsid: fuera del grupo de procesos del servicio
+exec /system/bin/rild.orig "$@"

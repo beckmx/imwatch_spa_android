@@ -1,0 +1,28 @@
+16:40:52.254 cargado en emulator pid=80174 itimer_us=0 alrm_hilo=1 mascara_inicial=0x00002000
+16:40:52.259 sigprocmask como=1 set=0x00080000 (filtrada) hilo=principal
+16:40:52.338 sigprocmask como=3 set=0x00002000 (filtrada) hilo=principal
+16:40:52.723 cargado en emulator64-arm pid=80174 itimer_us=0 alrm_hilo=1 mascara_inicial=0x00002000
+16:40:52.836 sigaction int(2) SIG_DFL flags=0x2 mascara=0x00000000 hilo=principal
+16:40:52.836 sigaction quit(3) SIG_DFL flags=0x2 mascara=0x00000000 hilo=principal
+16:40:53.254 sigprocmask como=3 set=0x00002000 (filtrada) hilo=principal
+16:40:53.256 sigprocmask como=3 set=0x00002000 (filtrada) hilo=principal
+16:40:53.257 sigprocmask como=3 set=0x00002000 (filtrada) hilo=principal
+16:40:53.257 sigprocmask como=3 set=0x00002000 (filtrada) hilo=principal
+16:40:53.258 sigprocmask como=3 set=0x00002000 (filtrada) hilo=principal
+16:40:53.258 sigprocmask como=3 set=0x00002000 (filtrada) hilo=principal
+16:40:53.306 sigaction pipe(13) SIG_IGN flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+16:40:53.640 sigaction alrm(14) manejador flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+16:40:53.640 hilo del timer: MainLoopThread
+16:40:53.640 setitimer(0) intervalo=0.000999 valor=0.010000 hilo=MainLoopThread
+16:40:53.690 sigaction usr1(30) manejador flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+16:40:53.691 sigaction usr2(31) manejador flags=0x0 mascara=0xffffffff hilo=MainLoopThread
+16:40:53.692 sigaction int(2) manejador flags=0x0 mascara=0x00000000 hilo=MainLoopThread
+16:40:53.692 sigaction hup(1) manejador flags=0x0 mascara=0x00000000 hilo=MainLoopThread
+16:40:53.692 sigaction term(15) manejador flags=0x0 mascara=0x00000000 hilo=MainLoopThread
+16:40:53.692 sigaction chld(20) SIG_DFL flags=0x8 mascara=0x00000000 hilo=MainLoopThread
+16:40:57.725 5s: alrm[p3835 t243 o1] setitimer=1
+16:41:02.734 5s: alrm[p5010 t0 o3]
+16:41:07.726 5s: alrm[p4995 t0 o0]
+16:41:12.734 5s: alrm[p5007 t0 o3]
+16:41:17.734 5s: alrm[p5002 t0 o0]
+16:41:22.726 5s: alrm[p4994 t0 o2]

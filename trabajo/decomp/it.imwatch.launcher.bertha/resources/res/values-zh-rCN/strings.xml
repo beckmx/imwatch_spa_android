@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">程序配置</string>
+    <string name="application_configuration_dialog_message">程序配置丢失。检查 i\'m Cloud</string>
+    <string name="application_connection_dialog_title">程序连接</string>
+    <string name="application_connection_dialog_message">无网络连接</string>
+    <string name="service_disconnected">现在无法呼叫。 请稍候再试</string>
+    <string name="emergency_call_dialog_number_for_display">急救或报警电话</string>
+    <string name="no_preferred_phone">无电话设为最喜爱</string>
+    <string name="no_preferred_phone_connected">无电话连接</string>
+    <string name="device_disconnected">藍牙无法配对.请重试.</string>
+    <string name="hfp_disconnected">蓝牙通话预置文件未被启用。 启用并重试</string>
+    <string name="dialog_bluetooth_power_title">蓝亚禁用</string>
+    <string name="dialog_bluetooth_power_message">蓝亚在禁用状态。 要启用并继续吗?</string>
+    <string name="contact_service_disconnected">现在无法下载联系人。 请稍候再试</string>
+    <string name="application_name">i\'m Watch发射器</string>
+    <string name="activity_not_found">应用程序未安装在你的i\'m Watch上。</string>
+    <string name="choose_application_dialog">选择快速应用程序</string>
+    <string name="empty_apps_message">无可显示应用程序</string>
+    <string name="call_log_details_error">从呼叫记录条目中无法获得资料。</string>
+    <string name="error_service_disconnected">连接到 i\'m Watch 服务丢失。</string>
+    <string name="notif_missedCallTitle">未接来电</string>
+    <string name="notif_missedCallsTitle">未接来电</string>
+    <string name="notif_missedCallsMsg">%s 未接来电</string>
+    <string name="notif_missedCallTicker">自 %s 的未接来电</string>
+    <string name="clear_log_confirm">你确定要删除呼叫记录吗?</string>
+    <string name="ack_all_log_confirm">你确定要把所有呼叫记录条目标记为已读吗?</string>
+    <string name="call_log_entry_mark_read">标记为已读</string>
+    <string name="call_log_entry_call">呼叫</string>
+    <string name="call_log_entry_remove">从记录中删除</string>
+    <string name="unknown">未知来电</string>
+    <string name="private_num">私人号码</string>
+    <string name="call_error">无法启动呼叫。</string>
+    <string name="empty_message">通话记录空白</string>
+</resources>

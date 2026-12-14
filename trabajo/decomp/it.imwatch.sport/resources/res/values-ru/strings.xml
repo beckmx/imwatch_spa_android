@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Конфиг. приложения</string>
+    <string name="application_configuration_dialog_message">Приложение не сконфиг. Проверьте i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Связь приложений</string>
+    <string name="application_connection_dialog_message">Нет связи с Интернетом</string>
+    <string name="service_disconnected">В данный момент невозможно позвонить. Повтори попытку позже</string>
+    <string name="emergency_call_dialog_number_for_display">Экстренная служба</string>
+    <string name="no_preferred_phone">Ни один телефон не выбран в качестве избранного</string>
+    <string name="no_preferred_phone_connected">Ни один телефон не подключен</string>
+    <string name="device_disconnected">Профиль Bluetooth не подкл. Повторите попытку.</string>
+    <string name="hfp_disconnected">Профиль звонков Bluetooth не активизирован. Активизируй его и повтори попытку</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth выключен</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth выключен. Включить его и продолжить?</string>
+    <string name="contact_service_disconnected">В данный момент невозможно загрузить контакты. Повтори попытку позже</string>
+    <string name="menu_settings">Установки</string>
+    <string name="error_binding">Не удалось связаться со службой Bluetooth</string>
+    <string name="ask_turn_on_bt">Bluetooth выключен. Включи его прежде чем продолжить</string>
+    <string name="no_devices">Устройств нет. Искать новые устройства</string>
+    <string name="loading">Загрузка</string>
+    <string name="bluetooth_start_discovery">Искать новые устройства…</string>
+    <string name="not_compatible">Это устройство не совместимо с приложением</string>
+    <string name="connecting">Соединение…</string>
+    <string name="error">Ошибка</string>
+    <string name="connection_error">Ошибка связи. Повтори попытку.</string>
+    <string name="chronometer">Секундомер</string>
+    <string name="chart">График</string>
+    <string name="stop_label">ОСТАНОВИТЬ</string>
+    <string name="start_label">СТАРТ</string>
+    <string name="list_of_devices">Список устройств</string>
+    <string name="searching">Идет поиск…</string>
+    <string name="dialog_stop_button">Остановить</string>
+    <string name="dialog_continue_button">Продолжить</string>
+    <string name="dialog_stop_text">Хочешь завершить тренировку?</string>
+    <string name="time_">Время:</string>
+    <string name="lap">Круг</string>
+    <string name="max">Макс.</string>
+    <string name="skip_label">Пропустить</string>
+</resources>

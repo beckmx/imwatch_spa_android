@@ -1,0 +1,184 @@
+4/0xf0) from [<c0088ff0>] (handle_level_irq+0xc8/0x160)
+[44918.320000] [<c0088ff0>] (handle_level_irq+0xc8/0x160) from [<c0037068>] (asm_do_IRQ+0x68/0x88)
+[44918.320000] [<c0037068>] (asm_do_IRQ+0x68/0x88) from [<c0308424>] (__irq_svc+0x44/0x8c)
+[44918.320000] Exception stack(0xc042bf88 to 0xc042bfd0)
+[44918.320000] bf80:                   00000001 c0435750 00001000 60000013 c0482a20 00000000
+[44918.320000] bfa0: c06480a0 c042ea38 40024114 41069265 400240e0 00000000 c045f061 c042bfd0
+[44918.320000] bfc0: c0038ce8 c00443fc 60000013 ffffffff
+[44918.320000] [<c0308424>] (__irq_svc+0x44/0x8c) from [<c00443fc>] (mx23_pm_idle+0x74/0x178)
+[44918.320000] [<c00443fc>] (mx23_pm_idle+0x74/0x178) from [<c0038ce8>] (cpu_idle+0x54/0xb8)
+[44918.320000] [<c0038ce8>] (cpu_idle+0x54/0xb8) from [<c00088d0>] (start_kernel+0x288/0x2e4)
+[44918.320000] [<c00088d0>] (start_kernel+0x288/0x2e4) from [<40008034>] (0x40008034)
+[44918.320000] Mem-info:
+[44918.320000] DMA per-cpu:
+[44918.320000] CPU    0: hi:    0, btch:   1 usd:   0
+[44918.320000] Normal per-cpu:
+[44918.320000] CPU    0: hi:   42, btch:   7 usd:  43
+[44918.320000] active_anon:9781 inactive_anon:9920 isolated_anon:0
+[44918.320000]  active_file:2670 inactive_file:2961 isolated_file:0
+[44918.320000]  unevictable:990 dirty:0 writeback:0 unstable:0
+[44918.320000]  free:242 slab_reclaimable:325 slab_unreclaimable:1272
+[44918.320000]  mapped:2948 shmem:159 pagetables:1877 bounce:0
+[44918.320000] DMA free:516kB min:180kB low:224kB high:268kB active_anon:3332kB inactive_anon:3696kB active_file:188kB inactive_file:872kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:16256kB mlocked:0kB dirty:0kB writeback:0kB mapped:236kB shmem:12kB slab_reclaimable:8kB slab_unreclaimable:240kB kernel_stack:152kB pagetables:736kB unstable:0kB bounce:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? no
+[44918.320000] lowmem_reserve[]: 0 111 111
+[44918.320000] Normal free:452kB min:1260kB low:1572kB high:1888kB active_anon:35792kB inactive_anon:35984kB active_file:10492kB inactive_file:10972kB unevictable:3960kB isolated(anon):0kB isolated(file):0kB present:113792kB mlocked:0kB dirty:0kB writeback:0kB mapped:11556kB shmem:624kB slab_reclaimable:1292kB slab_unreclaimable:4848kB kernel_stack:2384kB pagetables:6772kB unstable:0kB bounce:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? no
+[44918.320000] lowmem_reserve[]: 0 0 0
+[44918.320000] DMA: 27*4kB 35*8kB 8*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 516kB
+[44918.320000] Normal: 101*4kB 6*8kB 0*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 452kB
+[44918.320000] 6780 total pagecache pages
+[44918.320000] 32768 pages of RAM
+[44918.320000] 722 free pages
+[44918.320000] 1582 reserved pages
+[44918.320000] 1230 slab pages
+[44918.320000] 82505 pages shared
+[44918.320000] 0 pages swap cached
+[44918.320000] SLUB: Unable to allocate memory on node -1 (gfp=0x20)
+[44918.320000]   cache: kmalloc-2048, object size: 2048, buffer size: 2048, default order: 2, min order: 0
+[44918.320000]   node 0: slabs: 173, objs: 814, free: 0
+[44918.320000] swapper: page allocation failure. order:0, mode:0x4020
+[44918.320000] [<c003d33c>] (unwind_backtrace+0x0/0xe0) from [<c009d294>] (__alloc_pages_nodemask+0x4e0/0x544)
+[44918.320000] [<c009d294>] (__alloc_pages_nodemask+0x4e0/0x544) from [<c00baf10>] (__slab_alloc+0x1d0/0x57c)
+[44918.320000] [<c00baf10>] (__slab_alloc+0x1d0/0x57c) from [<c00bcc10>] (__kmalloc_track_caller+0x98/0xe4)
+[44918.320000] [<c00bcc10>] (__kmalloc_track_caller+0x98/0xe4) from [<c026b0d0>] (__alloc_skb+0x50/0xe4)
+[44918.320000] [<c026b0d0>] (__alloc_skb+0x50/0xe4) from [<c020d560>] (rx_submit+0xa4/0x190)
+[44918.320000] [<c020d560>] (rx_submit+0xa4/0x190) from [<c0209bf0>] (done+0x160/0x17c)
+[44918.320000] [<c0209bf0>] (done+0x160/0x17c) from [<c020bb08>] (fsl_udc_irq+0x7c4/0xa0c)
+[44918.320000] [<c020bb08>] (fsl_udc_irq+0x7c4/0xa0c) from [<c0087500>] (handle_IRQ_event+0x24/0xf0)
+[44918.320000] [<c0087500>] (handle_IRQ_event+0x24/0xf0) from [<c0088ff0>] (handle_level_irq+0xc8/0x160)
+[44918.320000] [<c0088ff0>] (handle_level_irq+0xc8/0x160) from [<c0037068>] (asm_do_IRQ+0x68/0x88)
+[44918.320000] [<c0037068>] (asm_do_IRQ+0x68/0x88) from [<c0308424>] (__irq_svc+0x44/0x8c)
+[44918.320000] Exception stack(0xc042bf88 to 0xc042bfd0)
+[44918.320000] bf80:                   00000001 c0435750 00001000 60000013 c0482a20 00000000
+[44918.320000] bfa0: c06480a0 c042ea38 40024114 41069265 400240e0 00000000 c045f061 c042bfd0
+[44918.320000] bfc0: c0038ce8 c00443fc 60000013 ffffffff
+[44918.320000] [<c0308424>] (__irq_svc+0x44/0x8c) from [<c00443fc>] (mx23_pm_idle+0x74/0x178)
+[44918.320000] [<c00443fc>] (mx23_pm_idle+0x74/0x178) from [<c0038ce8>] (cpu_idle+0x54/0xb8)
+[44918.320000] [<c0038ce8>] (cpu_idle+0x54/0xb8) from [<c00088d0>] (start_kernel+0x288/0x2e4)
+[44918.320000] [<c00088d0>] (start_kernel+0x288/0x2e4) from [<40008034>] (0x40008034)
+[44918.320000] Mem-info:
+[44918.320000] DMA per-cpu:
+[44918.320000] CPU    0: hi:    0, btch:   1 usd:   0
+[44918.320000] Normal per-cpu:
+[44918.320000] CPU    0: hi:   42, btch:   7 usd:  43
+[44918.320000] active_anon:9781 inactive_anon:9920 isolated_anon:0
+[44918.320000]  active_file:2670 inactive_file:2961 isolated_file:0
+[44918.320000]  unevictable:990 dirty:0 writeback:0 unstable:0
+[44918.320000]  free:242 slab_reclaimable:325 slab_unreclaimable:1272
+[44918.320000]  mapped:2948 shmem:159 pagetables:1877 bounce:0
+[44918.320000] DMA free:516kB min:180kB low:224kB high:268kB active_anon:3332kB inactive_anon:3696kB active_file:188kB inactive_file:872kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:16256kB mlocked:0kB dirty:0kB writeback:0kB mapped:236kB shmem:12kB slab_reclaimable:8kB slab_unreclaimable:240kB kernel_stack:152kB pagetables:736kB unstable:0kB bounce:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? no
+[44918.320000] lowmem_reserve[]: 0 111 111
+[44918.320000] Normal free:452kB min:1260kB low:1572kB high:1888kB active_anon:35792kB inactive_anon:35984kB active_file:10492kB inactive_file:10972kB unevictable:3960kB isolated(anon):0kB isolated(file):0kB present:113792kB mlocked:0kB dirty:0kB writeback:0kB mapped:11556kB shmem:624kB slab_reclaimable:1292kB slab_unreclaimable:4848kB kernel_stack:2384kB pagetables:6772kB unstable:0kB bounce:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? no
+[44918.320000] lowmem_reserve[]: 0 0 0
+[44918.320000] DMA: 27*4kB 35*8kB 8*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 516kB
+[44918.320000] Normal: 101*4kB 6*8kB 0*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 452kB
+[44918.320000] 6780 total pagecache pages
+[44918.320000] 32768 pages of RAM
+[44918.320000] 722 free pages
+[44918.320000] 1582 reserved pages
+[44918.320000] 1230 slab pages
+[44918.320000] 82505 pages shared
+[44918.320000] 0 pages swap cached
+[44918.320000] SLUB: Unable to allocate memory on node -1 (gfp=0x20)
+[44918.320000]   cache: kmalloc-2048, object size: 2048, buffer size: 2048, default order: 2, min order: 0
+[44918.320000]   node 0: slabs: 173, objs: 814, free: 0
+[44918.320000] swapper: page allocation failure. order:0, mode:0x4020
+[44918.320000] [<c003d33c>] (unwind_backtrace+0x0/0xe0) from [<c009d294>] (__alloc_pages_nodemask+0x4e0/0x544)
+[44918.320000] [<c009d294>] (__alloc_pages_nodemask+0x4e0/0x544) from [<c00baf10>] (__slab_alloc+0x1d0/0x57c)
+[44918.320000] [<c00baf10>] (__slab_alloc+0x1d0/0x57c) from [<c00bcc10>] (__kmalloc_track_caller+0x98/0xe4)
+[44918.320000] [<c00bcc10>] (__kmalloc_track_caller+0x98/0xe4) from [<c026b0d0>] (__alloc_skb+0x50/0xe4)
+[44918.320000] [<c026b0d0>] (__alloc_skb+0x50/0xe4) from [<c020d560>] (rx_submit+0xa4/0x190)
+[44918.320000] [<c020d560>] (rx_submit+0xa4/0x190) from [<c0209bf0>] (done+0x160/0x17c)
+[44918.320000] [<c0209bf0>] (done+0x160/0x17c) from [<c020bb08>] (fsl_udc_irq+0x7c4/0xa0c)
+[44918.320000] [<c020bb08>] (fsl_udc_irq+0x7c4/0xa0c) from [<c0087500>] (handle_IRQ_event+0x24/0xf0)
+[44918.320000] [<c0087500>] (handle_IRQ_event+0x24/0xf0) from [<c0088ff0>] (handle_level_irq+0xc8/0x160)
+[44918.320000] [<c0088ff0>] (handle_level_irq+0xc8/0x160) from [<c0037068>] (asm_do_IRQ+0x68/0x88)
+[44918.320000] [<c0037068>] (asm_do_IRQ+0x68/0x88) from [<c0308424>] (__irq_svc+0x44/0x8c)
+[44918.320000] Exception stack(0xc042bf88 to 0xc042bfd0)
+[44918.320000] bf80:                   00000001 c0435750 00001000 60000013 c0482a20 00000000
+[44918.320000] bfa0: c06480a0 c042ea38 40024114 41069265 400240e0 00000000 c045f061 c042bfd0
+[44918.320000] bfc0: c0038ce8 c00443fc 60000013 ffffffff
+[44918.320000] [<c0308424>] (__irq_svc+0x44/0x8c) from [<c00443fc>] (mx23_pm_idle+0x74/0x178)
+[44918.320000] [<c00443fc>] (mx23_pm_idle+0x74/0x178) from [<c0038ce8>] (cpu_idle+0x54/0xb8)
+[44918.320000] [<c0038ce8>] (cpu_idle+0x54/0xb8) from [<c00088d0>] (start_kernel+0x288/0x2e4)
+[44918.320000] [<c00088d0>] (start_kernel+0x288/0x2e4) from [<40008034>] (0x40008034)
+[44918.320000] Mem-info:
+[44918.320000] DMA per-cpu:
+[44918.320000] CPU    0: hi:    0, btch:   1 usd:   0
+[44918.320000] Normal per-cpu:
+[44918.320000] CPU    0: hi:   42, btch:   7 usd:  43
+[44918.320000] active_anon:9781 inactive_anon:9920 isolated_anon:0
+[44918.320000]  active_file:2670 inactive_file:2961 isolated_file:0
+[44918.320000]  unevictable:990 dirty:0 writeback:0 unstable:0
+[44918.320000]  free:242 slab_reclaimable:325 slab_unreclaimable:1272
+[44918.320000]  mapped:2948 shmem:159 pagetables:1877 bounce:0
+[44918.320000] DMA free:516kB min:180kB low:224kB high:268kB active_anon:3332kB inactive_anon:3696kB active_file:188kB inactive_file:872kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:16256kB mlocked:0kB dirty:0kB writeback:0kB mapped:236kB shmem:12kB slab_reclaimable:8kB slab_unreclaimable:240kB kernel_stack:152kB pagetables:736kB unstable:0kB bounce:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? no
+[44918.320000] lowmem_reserve[]: 0 111 111
+[44918.320000] Normal free:452kB min:1260kB low:1572kB high:1888kB active_anon:35792kB inactive_anon:35984kB active_file:10492kB inactive_file:10972kB unevictable:3960kB isolated(anon):0kB isolated(file):0kB present:113792kB mlocked:0kB dirty:0kB writeback:0kB mapped:11556kB shmem:624kB slab_reclaimable:1292kB slab_unreclaimable:4848kB kernel_stack:2384kB pagetables:6772kB unstable:0kB bounce:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? no
+[44918.320000] lowmem_reserve[]: 0 0 0
+[44918.320000] DMA: 27*4kB 35*8kB 8*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 516kB
+[44918.320000] Normal: 101*4kB 6*8kB 0*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 452kB
+[44918.320000] 6780 total pagecache pages
+[44918.320000] 32768 pages of RAM
+[44918.320000] 722 free pages
+[44918.320000] 1582 reserved pages
+[44918.320000] 1230 slab pages
+[44918.320000] 82505 pages shared
+[44918.320000] 0 pages swap cached
+[44918.320000] SLUB: Unable to allocate memory on node -1 (gfp=0x20)
+[44918.320000]   cache: kmalloc-2048, object size: 2048, buffer size: 2048, default order: 2, min order: 0
+[44918.320000]   node 0: slabs: 173, objs: 814, free: 0
+[44918.320000] swapper: page allocation failure. order:0, mode:0x4020
+[44918.320000] [<c003d33c>] (unwind_backtrace+0x0/0xe0) from [<c009d294>] (__alloc_pages_nodemask+0x4e0/0x544)
+[44918.320000] [<c009d294>] (__alloc_pages_nodemask+0x4e0/0x544) from [<c00baf10>] (__slab_alloc+0x1d0/0x57c)
+[44918.320000] [<c00baf10>] (__slab_alloc+0x1d0/0x57c) from [<c00bcc10>] (__kmalloc_track_caller+0x98/0xe4)
+[44918.320000] [<c00bcc10>] (__kmalloc_track_caller+0x98/0xe4) from [<c026b0d0>] (__alloc_skb+0x50/0xe4)
+[44918.320000] [<c026b0d0>] (__alloc_skb+0x50/0xe4) from [<c020d560>] (rx_submit+0xa4/0x190)
+[44918.320000] [<c020d560>] (rx_submit+0xa4/0x190) from [<c0209bf0>] (done+0x160/0x17c)
+[44918.320000] [<c0209bf0>] (done+0x160/0x17c) from [<c020bb08>] (fsl_udc_irq+0x7c4/0xa0c)
+[44918.320000] [<c020bb08>] (fsl_udc_irq+0x7c4/0xa0c) from [<c0087500>] (handle_IRQ_event+0x24/0xf0)
+[44918.320000] [<c0087500>] (handle_IRQ_event+0x24/0xf0) from [<c0088ff0>] (handle_level_irq+0xc8/0x160)
+[44918.320000] [<c0088ff0>] (handle_level_irq+0xc8/0x160) from [<c0037068>] (asm_do_IRQ+0x68/0x88)
+[44918.320000] [<c0037068>] (asm_do_IRQ+0x68/0x88) from [<c0308424>] (__irq_svc+0x44/0x8c)
+[44918.320000] Exception stack(0xc042bf88 to 0xc042bfd0)
+[44918.320000] bf80:                   00000001 c0435750 00001000 60000013 c0482a20 00000000
+[44918.320000] bfa0: c06480a0 c042ea38 40024114 41069265 400240e0 00000000 c045f061 c042bfd0
+[44918.320000] bfc0: c0038ce8 c00443fc 60000013 ffffffff
+[44918.320000] [<c0308424>] (__irq_svc+0x44/0x8c) from [<c00443fc>] (mx23_pm_idle+0x74/0x178)
+[44918.320000] [<c00443fc>] (mx23_pm_idle+0x74/0x178) from [<c0038ce8>] (cpu_idle+0x54/0xb8)
+[44918.320000] [<c0038ce8>] (cpu_idle+0x54/0xb8) from [<c00088d0>] (start_kernel+0x288/0x2e4)
+[44918.320000] [<c00088d0>] (start_kernel+0x288/0x2e4) from [<40008034>] (0x40008034)
+[44918.320000] Mem-info:
+[44918.320000] DMA per-cpu:
+[44918.320000] CPU    0: hi:    0, btch:   1 usd:   0
+[44918.320000] Normal per-cpu:
+[44918.320000] CPU    0: hi:   42, btch:   7 usd:  43
+[44918.320000] active_anon:9781 inactive_anon:9920 isolated_anon:0
+[44918.320000]  active_file:2670 inactive_file:2961 isolated_file:0
+[44918.320000]  unevictable:990 dirty:0 writeback:0 unstable:0
+[44918.320000]  free:242 slab_reclaimable:325 slab_unreclaimable:1272
+[44918.320000]  mapped:2948 shmem:159 pagetables:1877 bounce:0
+[44918.320000] DMA free:516kB min:180kB low:224kB high:268kB active_anon:3332kB inactive_anon:3696kB active_file:188kB inactive_file:872kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:16256kB mlocked:0kB dirty:0kB writeback:0kB mapped:236kB shmem:12kB slab_reclaimable:8kB slab_unreclaimable:240kB kernel_stack:152kB pagetables:736kB unstable:0kB bounce:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? no
+[44918.320000] lowmem_reserve[]: 0 111 111
+[44918.320000] Normal free:452kB min:1260kB low:1572kB high:1888kB active_anon:35792kB inactive_anon:35984kB active_file:10492kB inactive_file:10972kB unevictable:3960kB isolated(anon):0kB isolated(file):0kB present:113792kB mlocked:0kB dirty:0kB writeback:0kB mapped:11556kB shmem:624kB slab_reclaimable:1292kB slab_unreclaimable:4848kB kernel_stack:2384kB pagetables:6772kB unstable:0kB bounce:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? no
+[44918.320000] lowmem_reserve[]: 0 0 0
+[44918.320000] DMA: 27*4kB 35*8kB 8*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 516kB
+[44918.320000] Normal: 101*4kB 6*8kB 0*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 452kB
+[44918.320000] 6780 total pagecache pages
+[44918.320000] 32768 pages of RAM
+[44918.320000] 722 free pages
+[44918.320000] 1582 reserved pages
+[44918.320000] 1230 slab pages
+[44918.320000] 82505 pages shared
+[44918.320000] 0 pages swap cached
+[44918.320000] SLUB: Unable to allocate memory on node -1 (gfp=0x20)
+[44918.320000]   cache: kmalloc-2048, object size: 2048, buffer size: 2048, default order: 2, min order: 0
+[44918.320000]   node 0: slabs: 173, objs: 814, free: 0
+[49905.330000] select 1997 (app_process), adj 15, size 3001, to kill
+[49905.340000] select 2314 (app_process), adj 15, size 3276, to kill
+[49905.340000] select 2634 (app_process), adj 15, size 3880, to kill
+[49905.350000] send sigkill to 2634 (app_process), adj 15, size 3880
+[53172.180000] select 1890 (app_process), adj 14, size 3266, to kill
+[53172.190000] select 1997 (app_process), adj 15, size 2815, to kill
+[53172.200000] select 2314 (app_process), adj 15, size 3065, to kill
+[53172.200000] select 6232 (app_process), adj 15, size 3471, to kill
+[53172.210000] send sigkill to 6232 (app_process), adj 15, size 3471

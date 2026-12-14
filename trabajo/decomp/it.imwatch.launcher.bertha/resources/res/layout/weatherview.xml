@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:id="@+id/txt_temperature"
+        android:layout_marginRight="@dimen/weather_element_spacing"
+        style="@style/WeatherText"/>
+    <ImageView
+        android:id="@+id/img_condition"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/weather_element_spacing"
+        android:scaleType="center"
+        android:adjustViewBounds="true"/>
+    <TextView
+        android:id="@+id/txt_location"
+        style="@style/WeatherText"/>
+</merge>

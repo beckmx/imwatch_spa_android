@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:title="@string/bluetooth"
+    android:key="bluetooth">
+    <CheckBoxPreference
+        android:title="@string/bluetooth"
+        android:key="@string/bt_enabled"
+        android:summary="@string/bluetooth_summary"
+        android:defaultValue="true"/>
+    <Preference
+        android:enabled="false"
+        android:title="@string/imwatch_name"
+        android:key="@string/bt_name"/>
+    <PreferenceCategory
+        android:title="@string/bluetooth_device_status_preferred"
+        android:key="@string/bt_device_list"/>
+    <Preference
+        android:title="@string/bluetooth_change_device_title"
+        android:key="@string/bt_change_device"
+        android:summary="@string/bluetooth_change_device_summary"/>
+    <PreferenceCategory android:title="@string/bluetooth_advanced_preferences_title">
+        <Preference
+            android:title="@string/bluetooth_advanced_preferences_title"
+            android:key="@string/bt_advanced_preferences"
+            android:summary="@string/bluetooth_advanced_preferences_summary"/>
+    </PreferenceCategory>
+</PreferenceScreen>

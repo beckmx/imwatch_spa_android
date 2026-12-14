@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Configuración app</string>
+    <string name="application_configuration_dialog_message">Falta configuración app. Comprobar i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Conexión app</string>
+    <string name="application_connection_dialog_message">Sin conexión a internet</string>
+    <string name="service_disconnected">Imposible efectuar una llamada ahora. Inténtalo de nuevo en unos momentos.</string>
+    <string name="emergency_call_dialog_number_for_display">Número de emergencia</string>
+    <string name="no_preferred_phone">Ningún teléfono configurado como favorito</string>
+    <string name="no_preferred_phone_connected">Ningún teléfono conectado</string>
+    <string name="device_disconnected">Perfil Bluetooth no conectado. Inténtelo de nuevo.</string>
+    <string name="hfp_disconnected">El perfil de llamadas Bluetooth no está habilitado. Habilítalo e inténtalo de nuevo</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth apagado</string>
+    <string name="dialog_bluetooth_power_message">La conexión Bluetooth está apagada. ¿Deseas encenderla y continuar?</string>
+    <string name="contact_service_disconnected">Imposible descargar los contactos ahora. Inténtalo de nuevo en unos momentos.</string>
+    <string name="app_name">Meteo</string>
+    <string name="today">Hoy</string>
+    <string name="sunny">Soleado</string>
+    <string name="chance_of_snow">Posibilidad de nieve</string>
+    <string name="chance_of_storm">Posibilidad de tormentas</string>
+    <string name="cloudy">Nublado</string>
+    <string name="dust">Polvo</string>
+    <string name="flurries">Chaparrones</string>
+    <string name="fog">Niebla</string>
+    <string name="icy">Hielo</string>
+    <string name="mist">Neblina</string>
+    <string name="mostly_cloudy">Nublado</string>
+    <string name="partly_cloudy">Parcialmente nublado</string>
+    <string name="rain">Lluvia</string>
+    <string name="rain_snow">Lluvia con nieve</string>
+    <string name="showers">Chubascos</string>
+    <string name="smoke">Humo</string>
+    <string name="snow">Nieve</string>
+    <string name="storm">Tormenta</string>
+    <string name="chance_of_rain">Posibilidad de lluvia</string>
+    <string name="thunderstorm">Tormenta eléctrica</string>
+    <string name="haze">Bruma</string>
+    <string name="sleet">Aguanieve</string>
+    <string name="error_wrong_location">No se han encontrado algunas de las localidades elegidas. Ve al sitio i\'m Cloud y comprueba su configuración.</string>
+    <string name="error_wrong_home_location">No puede encontrarse la posición elegida. Ve al sitio i\'m Cloud y comprueba tu configuración.</string>
+</resources>

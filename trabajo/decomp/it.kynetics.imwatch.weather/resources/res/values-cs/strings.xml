@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Konfigurace apl.</string>
+    <string name="application_configuration_dialog_message">Chybějící konfigurace apl. Zkontrolujte i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Spojení s apl.</string>
+    <string name="application_connection_dialog_message">Chybí připojení na internet</string>
+    <string name="service_disconnected">Nyní není možné provést hovor. Zkuste znovu za chvíli</string>
+    <string name="emergency_call_dialog_number_for_display">Číslo tísňové linky</string>
+    <string name="no_preferred_phone">Žádný telefon není nastaven jako oblíbený</string>
+    <string name="no_preferred_phone_connected">Žádný telefon není připojen</string>
+    <string name="device_disconnected">Profil Bluetooth není připojený. Zkuste znovu.</string>
+    <string name="hfp_disconnected">Profil hovorů Bluetooth není aktivován. Aktivujte jej a zkuste znovu</string>
+    <string name="dialog_bluetooth_power_title">Vypnutý Bluetooth</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth je vypnutý. Přejete si jej zapnout a pokračovat?</string>
+    <string name="contact_service_disconnected">Nyní není možné stáhnout kontakty. Zkuste znovu za chvíli</string>
+    <string name="app_name">Počasí</string>
+    <string name="today">Dnes</string>
+    <string name="sunny">Slunečno</string>
+    <string name="chance_of_snow">Možnost sněžení</string>
+    <string name="chance_of_storm">Možnost bouřky</string>
+    <string name="cloudy">Oblačno</string>
+    <string name="dust">Prach</string>
+    <string name="flurries">Vánice</string>
+    <string name="fog">Mlha</string>
+    <string name="icy">Mrazivo</string>
+    <string name="mist">Opar</string>
+    <string name="mostly_cloudy">Převážně oblačno</string>
+    <string name="partly_cloudy">Částečně oblačno</string>
+    <string name="rain">Déšť</string>
+    <string name="rain_snow">Déšť se sněhem</string>
+    <string name="showers">Liják</string>
+    <string name="smoke">Kouř</string>
+    <string name="snow">Sníh</string>
+    <string name="storm">Bouřka</string>
+    <string name="chance_of_rain">Možnost deště</string>
+    <string name="thunderstorm">Hromobití</string>
+    <string name="haze">Mírná mlha</string>
+    <string name="sleet">Sníh s deštěm</string>
+    <string name="error_wrong_location">Některé zvolené lokality nebyly nalezeny. Běžte na internetovou stránku i\'m Cloud a zkontrolujte vaši konfiguraci.</string>
+    <string name="error_wrong_home_location">Zvolenou místní polohu nelze najít. Běžte na internetovou stránku i\'m Cloud a zkontrolujte vaši konfiguraci.</string>
+</resources>

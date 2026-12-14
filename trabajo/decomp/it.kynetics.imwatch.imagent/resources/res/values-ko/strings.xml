@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">앱 구성</string>
+    <string name="application_configuration_dialog_message">사라진 앱 구성. i\'m Cloud 확인하기</string>
+    <string name="application_connection_dialog_title">앱 연결</string>
+    <string name="application_connection_dialog_message">인터넷이 연결되어 있지 않음</string>
+    <string name="service_disconnected">지금 통화를 할 수 없습니다. 잠시 후 다시 시도해 주십시오.</string>
+    <string name="emergency_call_dialog_number_for_display">비상 전화번호</string>
+    <string name="no_preferred_phone">선호되는 전화가 구성되지 않았습니다.</string>
+    <string name="no_preferred_phone_connected">전화가 연결되지 않았습니다.</string>
+    <string name="device_disconnected">Bluetooth 프로파일이 연결되지 않았습니다. 다시 시도하십시오.</string>
+    <string name="hfp_disconnected">Bluetooth 통화 프로파일이 연결되지 않았습니다. Bluetooth를 켜고 다시 시도해 주십시오.</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth가 꺼졌습니다</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth가 취소되었습니다. Bluetooth를 켜고 계속하시겠습니까?</string>
+    <string name="contact_service_disconnected">지금 연락처를 다운로드할 수 없습니다. 잠시 후 다시 시도해 주십시오.</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">펌웨어 업데이트</string>
+    <string name="notification_text_new_firmware">새 펌웨어 출시!</string>
+    <string name="notification_title_offline">오프라인</string>
+    <string name="message_new_firmware">새 펌웨어가 출시되었습니다. i\'m Cloud 웹사이트를 방문하여 새 펌웨어를 다운로드 하고 장치를 업데이트 하십시오.</string>
+    <string name="notification_text_offline">장치가 오프라인 상태임</string>
+    <string name="notification_title_update_error">i\'m Cloud 오류</string>
+    <string name="notification_text_update_error">i\'m Cloud 접속 중 오류 발생</string>
+    <string name="notification_title_confirmation">장치 등록</string>
+    <string name="notification_text_confirmation">확인하려면 여기를 클릭</string>
+    <string name="message_confirmation">아래에 표시된 사용자에 이 장치를 등록하려는 것인지 확인하십시오. 그렇지 않은 경우 등록을 거부하십시오.</string>
+    <string name="confirm">확인</string>
+    <string name="deny">거부</string>
+    <string name="notification_title_new_terms">사용 약관</string>
+    <string name="notification_text_new_terms">새 사용 약관을 수락하십시오</string>
+    <string name="message_new_terms">i\'m Cloud 웹사이트를 방문하여 \'개인 정보\' 섹션으로 가서 새 사용 약관을 수락하십시오.</string>
+    <string name="message_register_device">i\'m Cloud 웹사이트를 방문하여 장치를 등록하십시오.</string>
+    <string name="message_remove_device">장치 등록 중 문제가 발생하였습니다. i\'m Cloud 웹사이트를 방문하여 장치를 제거한 후 다시 등록하십시오. 문제가 지속되면 지원팀에 문의하십시오.</string>
+    <string name="sync_status_notif_title">동기화하지 않음</string>
+    <string name="sync_status_notif_summary">눌러서 데이터 동기화</string>
+    <string name="fake_data_message">일부 앱에 표시된 데이터는 견본 데이터입니다. i\'m Cloud에서 앱을 구성하십시오.</string>
+</resources>

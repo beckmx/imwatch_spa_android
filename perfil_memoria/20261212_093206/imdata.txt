@@ -1,0 +1,55 @@
+lrwxrwxrwx    1 0        0               7 Jan  1  1970 [1;36m/sdcard[0m -> [1;34m/imdata[0m
+
+/:
+drwxr-xr-x   14 1000     1000            0 Jan  1  1970 [1;34m.[0m
+drwxr-xr-x   14 1000     1000            0 Jan  1  1970 [1;34m..[0m
+drwxrwx---    2 1000     2001         1024 Jul 27  2014 [1;34mcache[0m
+drwxrwx--x   14 1000     1000         1024 Dec 12 01:50 [1;34mdata[0m
+-rw-r--r--    1 1000     1000          118 May  3  2012 [0;0mdefault.prop[0m
+drwxr-xr-x   10 0        0           12520 Jan  1  1970 [1;34mdev[0m
+lrwxrwxrwx    1 1000     1000           11 May 29  2013 [1;36metc[0m -> [1;34m/system/etc[0m
+d---------    2 1000     1000            0 Jan  1  1970 [1;34mimdata[0m
+-rwxr-xr-x    1 1000     1000       106728 Apr 19  2012 [1;32minit[0m
+-rw-r--r--    1 1000     1000         1677 Apr 17  2012 [0;0minit.goldfish.rc[0m
+-rw-r--r--    1 1000     1000        12096 Feb 13  2013 [0;0minit.rc[0m
+dr-xr-xr-x   85 0        0               0 Jan  1  1970 [1;34mproc[0m
+drwx------    2 0        0               0 May 29  2013 [1;34mroot[0m
+drwxr-xr-x    5 0        0            1024 Jul 27  2014 [1;34mrw[0m
+drwxr-xr-x    2 1000     1000            0 Apr  2  2013 [1;34msbin[0m
+lrwxrwxrwx    1 0        0               7 Jan  1  1970 [1;36msdcard[0m -> [1;34m/imdata[0m
+drwxrwxrwt    2 0        0              40 Jan  1  1970 [1;34msqlite_stmt_journals[0m
+drwxr-xr-x   13 0        0               0 Jan  1  1970 [1;34msys[0m
+drwxr-xr-x   11 1000     1000         1024 Mar  7  2014 [1;34msystem[0m
+drwxrwxrwx    2 1000     1000            0 Apr 27  2012 [1;34mtemp[0m
+
+/imdata:
+d---------    2 1000     1000            0 Jan  1  1970 [1;34m.[0m
+drwxr-xr-x   14 1000     1000            0 Jan  1  1970 [1;34m..[0m
+/dev/block:
+brw-------    1 0        0          7,   0 Jan  1  1970 [1;35mloop0[0m
+brw-------    1 0        0          7,   1 Jan  1  1970 [1;35mloop1[0m
+brw-------    1 0        0          7,   2 Jan  1  1970 [1;35mloop2[0m
+brw-------    1 0        0          7,   3 Jan  1  1970 [1;35mloop3[0m
+brw-------    1 0        0          7,   4 Jan  1  1970 [1;35mloop4[0m
+brw-------    1 0        0          7,   5 Jan  1  1970 [1;35mloop5[0m
+brw-------    1 0        0          7,   6 Jan  1  1970 [1;35mloop6[0m
+brw-------    1 0        0          7,   7 Jan  1  1970 [1;35mloop7[0m
+brw-------    1 0        0        179,   0 Jan  1  1970 [1;35mmmcblk0[0m
+brw-------    1 0        0        179,   1 Jan  1  1970 [1;35mmmcblk0p1[0m
+brw-------    1 0        0        179,   2 Jan  1  1970 [1;35mmmcblk0p2[0m
+brw-------    1 0        0        179,   3 Jan  1  1970 [1;35mmmcblk0p3[0m
+brw-------    1 0        0        179,   4 Jan  1  1970 [1;35mmmcblk0p4[0m
+brw-------    1 0        0        179,   5 Jan  1  1970 [1;35mmmcblk0p5[0m
+brw-------    1 0        0        179,   6 Jan  1  1970 [1;35mmmcblk0p6[0m
+brw-------    1 0        0          1,   0 Jan  1  1970 [1;35mram0[0m
+brw-------    1 0        0          1,   1 Jan  1  1970 [1;35mram1[0m
+brw-------    1 0        0          1,   2 Jan  1  1970 [1;35mram2[0m
+brw-------    1 0        0          1,   3 Jan  1  1970 [1;35mram3[0m
+drwxr-xr-x    2 0        0             140 Jan  1  1970 [1;34mvold[0m
+
+/dev/block/vold:
+brw-rw----    1 0        0        179,   0 Jan  1  1970 [1;35m179:0[0m
+brw-rw----    1 0        0        179,   1 Jan  1  1970 [1;35m179:1[0m
+brw-rw----    1 0        0        179,   2 Jan  1  1970 [1;35m179:2[0m
+brw-rw----    1 0        0        179,   3 Jan  1  1970 [1;35m179:3[0m
+brw-rw----    1 0        0        179,   4 Jan  1  1970 [1;35m179:4[0m

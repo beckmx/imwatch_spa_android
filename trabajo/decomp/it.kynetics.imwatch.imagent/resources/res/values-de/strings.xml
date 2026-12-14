@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">App-Konfiguration</string>
+    <string name="application_configuration_dialog_message">Fehlende App-Konfiguration. i\'m Cloud überprüfen</string>
+    <string name="application_connection_dialog_title">App-Verbindung</string>
+    <string name="application_connection_dialog_message">Keine Internetverbindung</string>
+    <string name="service_disconnected">Es kann kein Anruf durchgeführt werden. Versuchen Sie es gleich noch mal</string>
+    <string name="emergency_call_dialog_number_for_display">Notrufnummer</string>
+    <string name="no_preferred_phone">Kein Telefon als bevorzugt eingestellt</string>
+    <string name="no_preferred_phone_connected">Kein Telefon verbunden</string>
+    <string name="device_disconnected">Bluetooth-Profil nicht verbunden. Wiederholen.</string>
+    <string name="hfp_disconnected">Das Profil Anrufe Bluetooth ist nicht aktiviert. Aktivieren und nochmals versuchen</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth deaktiviert</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth ist deaktiviert. Bluetooth aktivieren und fortfahren?</string>
+    <string name="contact_service_disconnected">Die Kontakte können jetzt nicht heruntergeladen werden. Versuchen Sie es gleich noch mal</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">Firmware-Update</string>
+    <string name="notification_text_new_firmware">Neue Firmware erhältlich!</string>
+    <string name="notification_title_offline">Offline</string>
+    <string name="message_new_firmware">Neue Firmware verfügbar. Auf der i\'m-Cloud-Website können Sie sie herunterladen und Ihr Gerät updaten.</string>
+    <string name="notification_text_offline">Gerät offline</string>
+    <string name="notification_title_update_error">Fehler i\'m Cloud</string>
+    <string name="notification_text_update_error">Fehler bei Kontaktaufnahme mit i\'m Cloud</string>
+    <string name="notification_title_confirmation">Gerät registrieren</string>
+    <string name="notification_text_confirmation">Zum Bestätigen hier klicken</string>
+    <string name="message_confirmation">Bestätigen Sie bitte, dass Sie das Gerät auf den unten angegebenen Anwender registrieren wollen. Sollte es sich hierbei um einen Fehler handeln, brechen Sie die Registrierung ab.</string>
+    <string name="confirm">Bestätigen</string>
+    <string name="deny">Abbrechen</string>
+    <string name="notification_title_new_terms">AGB</string>
+    <string name="notification_text_new_terms">Neue AGB akzeptieren</string>
+    <string name="message_new_terms">Gehen Sie bitte zur i\'m-Cloud-Website und akzeptieren Sie die neuen AGB unter \'Mein Bereich\'.</string>
+    <string name="message_register_device">Gehen Sie zum Registrieren Ihres Geräts auf die i\'m-Cloud-Website.</string>
+    <string name="message_remove_device">Es ist ein Problem bei der Registrierung Ihres Gerätes aufgetreten. Gehen Sie auf die i\'m-Cloud-Website, entfernen Sie Ihr Gerät und registrieren Sie sich nochmals. Sollte das Problem bestehen bleiben, kontaktieren Sie den Support.</string>
+    <string name="sync_status_notif_title">Nicht synchronisiert</string>
+    <string name="sync_status_notif_summary">Zum Synchroniseren anklicken</string>
+    <string name="fake_data_message">Die in einigen Apps eingegebenen Daten dienen nur als Beispiel. Persönliche Apps auf i\'m Cloud konfigurieren.</string>
+</resources>

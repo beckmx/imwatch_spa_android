@@ -1,0 +1,119 @@
+USER     PID   PPID  VSIZE RSS   WCHAN    PC         NAME
+root     1     0     352   212   c00cd3a0 0000c98c S /init
+root     2     0     0     0     c0068984 00000000 S kthreadd
+root     3     2     0     0     c0058690 00000000 S ksoftirqd/0
+root     4     2     0     0     c0086b8c 00000000 S watchdog/0
+root     5     2     0     0     c0065228 00000000 S events/0
+root     6     2     0     0     c0065228 00000000 S khelper
+root     9     2     0     0     c006edd4 00000000 S async/mgr
+root     10    2     0     0     c0065228 00000000 S pm
+root     13    2     0     0     c0065228 00000000 S suspend
+root     160   2     0     0     c00a85a0 00000000 S sync_supers
+root     162   2     0     0     c00a8f00 00000000 S bdi-default
+root     164   2     0     0     c0065228 00000000 S kblockd/0
+root     175   2     0     0     c01f6328 00000000 S khubd
+root     178   2     0     0     c0212050 00000000 S kseriod
+root     184   2     0     0     c0065228 00000000 S kmmcd
+root     280   2     0     0     c0065228 00000000 S rpciod/0
+root     302   2     0     0     c0065228 00000000 S mxs-spi.0
+root     321   2     0     0     c0086df0 00000000 S khungtaskd
+root     324   2     0     0     c00a32d0 00000000 S kswapd0
+root     374   2     0     0     c0065228 00000000 S aio/0
+root     383   2     0     0     c0065228 00000000 S nfsiod
+root     388   2     0     0     c0065228 00000000 S crypto/0
+root     982   2     0     0     c0065228 00000000 S kondemand/0
+root     983   2     0     0     c0065228 00000000 S kconservative/0
+root     1000  2     0     0     c0065228 00000000 S binder
+root     1020  2     0     0     c0233b38 00000000 S mmcqd
+root     1031  2     0     0     c0065228 00000000 S l2cap
+root     1035  2     0     0     c02e4b10 00000000 S krfcommd
+root     1777  2     0     0     c00dc988 00000000 S flush-179:0
+root     1781  2     0     0     c012da0c 00000000 S kjournald
+root     1783  2     0     0     c012da0c 00000000 S kjournald
+root     1784  1     792   292   c01bcc5c afe0c27c S /system/bin/sh
+system   1785  1     860   240   c024336c afe0c51c S /system/bin/servicemanager
+root     1786  1     904   376   c00cd3a0 afe0c644 S /system/bin/vold
+root     1787  1     724   244   c026e510 afe0ceac S /system/bin/debuggerd
+root     1788  1     1336  540   c006ce40 afe0cb8c S /system/bin/rild
+root     1789  1     75312 21692 c00cd3a0 afe0c644 S zygote
+media    1790  1     19696 3784  ffffffff afe0c51c S /system/bin/mediaserver
+root     1792  1     852   276   c02cdc58 afe0c27c S /system/bin/installd
+keystore 1793  1     1760  448   c026e510 afe0ceac S /system/bin/keystore
+root     1794  1     3020  528   ffffffff afe0d4a4 S /system/bin/SS1BTPM
+root     1795  1     3420  172   ffffffff 0000eb14 S /sbin/adbd
+media    1796  1     10232 652   ffffffff afe0d4a4 S /system/bin/audioserver
+system   1832  1789  171996 25380 ffffffff afe0c51c S system_server
+app_28   1878  1789  122184 23756 ffffffff afe0d4a4 S android.process.acore
+app_11   1887  1789  97372 16724 ffffffff afe0d4a4 S android.process.media
+system   1898  1789  104688 18268 ffffffff afe0d4a4 S it.kynetics.imwatch.iws
+app_18   1907  1789  99632 16284 ffffffff afe0d4a4 S it.kynetics.imwatch.weather
+app_2    1924  1789  134936 26996 ffffffff afe0d4a4 S android.process.acore
+app_2    1943  1789  98332 16236 ffffffff afe0d4a4 S com.android.inputmethod.latin
+app_12   1955  1789  96388 16120 ffffffff afe0d4a4 S it.imwatch.alarmclock
+app_19   1968  1789  98404 16648 ffffffff afe0d4a4 S com.android.calendar
+app_22   1979  1789  97356 16540 ffffffff afe0d4a4 S it.kynetics.imwatch.appointments
+system   1989  1789  97528 15984 ffffffff afe0d4a4 S it.kynetics.imwatch.imagent
+system   1996  1789  99624 16264 ffffffff afe0d4a4 S it.imwatch.bluetooth.api
+root     2003  1     732   324   c0244654 afe0c27c S /system/bin/logcat
+root     2726  1795  792   300   c0055f00 afe0d14c S /system/bin/sh
+root     2727  2726  936   308   00000000 afe0c27c R /system/bin/ps
+
+USER     PID   PPID  VSIZE RSS   PRIO  NICE  RTPRI SCHED WCHAN    PC         NAME
+root     1     0     352   212   20    0     0     0     c00cd3a0 0000c98c S /init
+root     2     0     0     0     20    0     0     0     c0068984 00000000 S kthreadd
+root     3     2     0     0     20    0     0     0     c0058690 00000000 S ksoftirqd/0
+root     4     2     0     0     -100  0     99    1     c0086b8c 00000000 S watchdog/0
+root     5     2     0     0     20    0     0     0     c0065228 00000000 S events/0
+root     6     2     0     0     20    0     0     0     c0065228 00000000 S khelper
+root     9     2     0     0     20    0     0     0     c006edd4 00000000 S async/mgr
+root     10    2     0     0     20    0     0     0     c0065228 00000000 S pm
+root     13    2     0     0     20    0     0     0     c0065228 00000000 S suspend
+root     160   2     0     0     20    0     0     0     c00a85a0 00000000 S sync_supers
+root     162   2     0     0     20    0     0     0     c00a8f00 00000000 S bdi-default
+root     164   2     0     0     20    0     0     0     c0065228 00000000 S kblockd/0
+root     175   2     0     0     20    0     0     0     c01f6328 00000000 S khubd
+root     178   2     0     0     20    0     0     0     c0212050 00000000 S kseriod
+root     184   2     0     0     20    0     0     0     c0065228 00000000 S kmmcd
+root     280   2     0     0     20    0     0     0     c0065228 00000000 S rpciod/0
+root     302   2     0     0     20    0     0     0     c0065228 00000000 S mxs-spi.0
+root     321   2     0     0     20    0     0     0     c0086df0 00000000 S khungtaskd
+root     324   2     0     0     20    0     0     0     c00a32d0 00000000 S kswapd0
+root     374   2     0     0     20    0     0     0     c0065228 00000000 S aio/0
+root     383   2     0     0     20    0     0     0     c0065228 00000000 S nfsiod
+root     388   2     0     0     20    0     0     0     c0065228 00000000 S crypto/0
+root     982   2     0     0     20    0     0     0     c0065228 00000000 S kondemand/0
+root     983   2     0     0     20    0     0     0     c0065228 00000000 S kconservative/0
+root     1000  2     0     0     20    0     0     0     c0065228 00000000 S binder
+root     1020  2     0     0     20    0     0     0     c0233b38 00000000 S mmcqd
+root     1031  2     0     0     20    0     0     0     c0065228 00000000 S l2cap
+root     1035  2     0     0     10    -10   0     0     c02e4b10 00000000 S krfcommd
+root     1777  2     0     0     20    0     0     0     c00dc988 00000000 S flush-179:0
+root     1781  2     0     0     20    0     0     0     c012da0c 00000000 S kjournald
+root     1783  2     0     0     20    0     0     0     c012da0c 00000000 S kjournald
+root     1784  1     792   292   20    0     0     0     c01bcc5c afe0c27c S /system/bin/sh
+system   1785  1     860   240   20    0     0     0     c024336c afe0c51c S /system/bin/servicemanager
+root     1786  1     904   376   20    0     0     0     c00cd3a0 afe0c644 S /system/bin/vold
+root     1787  1     724   244   20    0     0     0     c026e510 afe0ceac S /system/bin/debuggerd
+root     1788  1     1336  540   20    0     0     0     c006ce40 afe0cb8c S /system/bin/rild
+root     1789  1     75312 21692 20    0     0     0     c00cd3a0 afe0c644 S zygote
+media    1790  1     19696 3784  20    0     0     0     ffffffff afe0c51c S /system/bin/mediaserver
+root     1792  1     852   276   20    0     0     0     c02cdc58 afe0c27c S /system/bin/installd
+keystore 1793  1     1760  448   20    0     0     0     c026e510 afe0ceac S /system/bin/keystore
+root     1794  1     3020  528   20    0     0     0     ffffffff afe0d4a4 S /system/bin/SS1BTPM
+root     1795  1     3420  172   20    0     0     0     ffffffff 0000eb14 S /sbin/adbd
+media    1796  1     10232 652   20    0     0     0     ffffffff afe0d4a4 S /system/bin/audioserver
+system   1832  1789  171996 25380 20    0     0     0     ffffffff afe0c51c S system_server
+app_28   1878  1789  122184 23756 20    0     0     0     ffffffff afe0d4a4 S android.process.acore
+app_11   1887  1789  97372 16724 20    0     0     0     ffffffff afe0d4a4 S android.process.media
+system   1898  1789  104688 18268 20    0     0     0     ffffffff afe0d4a4 S it.kynetics.imwatch.iws
+app_18   1907  1789  99632 16284 20    0     0     0     ffffffff afe0d4a4 S it.kynetics.imwatch.weather
+app_2    1924  1789  134936 26996 20    0     0     0     ffffffff afe0d4a4 S android.process.acore
+app_2    1943  1789  98332 16236 20    0     0     0     ffffffff afe0d4a4 S com.android.inputmethod.latin
+app_12   1955  1789  96388 16120 20    0     0     0     ffffffff afe0d4a4 S it.imwatch.alarmclock
+app_19   1968  1789  98404 16648 20    0     0     0     ffffffff afe0d4a4 S com.android.calendar
+app_22   1979  1789  97356 16540 20    0     0     0     ffffffff afe0d4a4 S it.kynetics.imwatch.appointments
+system   1989  1789  97528 15984 20    0     0     0     ffffffff afe0d4a4 S it.kynetics.imwatch.imagent
+system   1996  1789  99624 16264 20    0     0     0     ffffffff afe0d4a4 S it.imwatch.bluetooth.api
+root     2003  1     732   324   20    0     0     0     c0244654 afe0c27c S /system/bin/logcat
+root     2726  1795  792   304   20    0     0     0     c0055f00 afe0d14c S /system/bin/sh
+root     2728  2726  936   312   20    0     0     0     00000000 afe0c27c R /system/bin/ps

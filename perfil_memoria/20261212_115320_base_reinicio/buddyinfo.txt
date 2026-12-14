@@ -1,0 +1,21 @@
+Node 0, zone      DMA     58     47     46     44     23     16      3      0      0      0      0 
+Node 0, zone   Normal    170    896    315    101     33      9      1      0      1      0      0 
+
+Page block order: 10
+Pages per block:  1024
+
+Free pages count per migrate type at order       0      1      2      3      4      5      6      7      8      9     10 
+Node    0, zone      DMA, type    Unmovable      1      1      0      4      0      0      0      0      0      0      0 
+Node    0, zone      DMA, type  Reclaimable      0      1      1      0      0      0      0      0      0      0      0 
+Node    0, zone      DMA, type      Movable     57     45     45     40     23     16      3      0      0      0      0 
+Node    0, zone      DMA, type      Reserve      0      0      0      0      0      0      0      0      0      0      0 
+Node    0, zone      DMA, type      Isolate      0      0      0      0      0      0      0      0      0      0      0 
+Node    0, zone   Normal, type    Unmovable      0      1      2      6      0      0      0      0      0      0      0 
+Node    0, zone   Normal, type  Reclaimable     90     38      5      0      0      1      0      0      0      0      0 
+Node    0, zone   Normal, type      Movable     62    833    289     85     25      1      0      0      0      0      0 
+Node    0, zone   Normal, type      Reserve     18     23     19     10      8      7      1      0      1      0      0 
+Node    0, zone   Normal, type      Isolate      0      0      0      0      0      0      0      0      0      0      0 
+
+Number of blocks type     Unmovable  Reclaimable      Movable      Reserve      Isolate 
+Node 0, zone      DMA            0            0            4            0            0 
+Node 0, zone   Normal            3            1           23            1            0 

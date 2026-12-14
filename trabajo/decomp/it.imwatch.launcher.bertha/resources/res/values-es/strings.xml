@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Configuración app</string>
+    <string name="application_configuration_dialog_message">Falta configuración app. Comprobar i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Conexión app</string>
+    <string name="application_connection_dialog_message">Sin conexión a internet</string>
+    <string name="service_disconnected">Imposible efectuar una llamada ahora. Inténtalo de nuevo en unos momentos.</string>
+    <string name="emergency_call_dialog_number_for_display">Número de emergencia</string>
+    <string name="no_preferred_phone">Ningún teléfono configurado como favorito</string>
+    <string name="no_preferred_phone_connected">Ningún teléfono conectado</string>
+    <string name="device_disconnected">Perfil Bluetooth no conectado. Inténtelo de nuevo.</string>
+    <string name="hfp_disconnected">El perfil de llamadas Bluetooth no está habilitado. Habilítalo e inténtalo de nuevo</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth apagado</string>
+    <string name="dialog_bluetooth_power_message">La conexión Bluetooth está apagada. ¿Deseas encenderla y continuar?</string>
+    <string name="contact_service_disconnected">Imposible descargar los contactos ahora. Inténtalo de nuevo en unos momentos.</string>
+    <string name="application_name">Launcher i\'m Watch</string>
+    <string name="activity_not_found">La aplicación no está instalada en tu i\'m Watch.</string>
+    <string name="choose_application_dialog">Elige app rápida</string>
+    <string name="empty_apps_message">Ninguna app para visualizar</string>
+    <string name="call_log_details_error">Imposible obtener los detalles para la entrada del registro de llamadas.</string>
+    <string name="error_service_disconnected">Conexión a i\'m Watch Service perdida.</string>
+    <string name="notif_missedCallTitle">Llamada perdida</string>
+    <string name="notif_missedCallsTitle">Llamadas perdidas</string>
+    <string name="notif_missedCallsMsg">%s llamadas perdidas</string>
+    <string name="notif_missedCallTicker">Llamada perdida de %s</string>
+    <string name="clear_log_confirm">¿Estás seguro de que deseas borrar el registro de llamadas?</string>
+    <string name="ack_all_log_confirm">¿Estás seguro de que desear marcar todas la entradas del registro de llamadas como leídas?</string>
+    <string name="call_log_entry_mark_read">Marcar como leído</string>
+    <string name="call_log_entry_call">Llamar</string>
+    <string name="call_log_entry_remove">Eliminar del registro</string>
+    <string name="unknown">Llamada desconocida</string>
+    <string name="private_num">Número privado</string>
+    <string name="call_error">Imposible iniciar la llamada.</string>
+    <string name="empty_message">Registro de llamadas vacío</string>
+</resources>

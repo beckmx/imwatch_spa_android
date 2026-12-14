@@ -1,0 +1,308 @@
+USER     PID   PPID  VSIZE RSS   WCHAN    PC         NAME
+root     1     0     352   212   c00cd3a0 0000c98c S /init
+root     2     0     0     0     c0068984 00000000 S kthreadd
+root     3     2     0     0     c0058690 00000000 S ksoftirqd/0
+root     4     2     0     0     c0086b8c 00000000 S watchdog/0
+root     5     2     0     0     c0065228 00000000 S events/0
+root     6     2     0     0     c0065228 00000000 S khelper
+root     9     2     0     0     c006edd4 00000000 S async/mgr
+root     10    2     0     0     c0065228 00000000 S pm
+root     13    2     0     0     c0065228 00000000 S suspend
+root     160   2     0     0     c00a85a0 00000000 S sync_supers
+root     162   2     0     0     c00a8f00 00000000 S bdi-default
+root     164   2     0     0     c0065228 00000000 S kblockd/0
+root     175   2     0     0     c01f6328 00000000 S khubd
+root     178   2     0     0     c0212050 00000000 S kseriod
+root     184   2     0     0     c0065228 00000000 S kmmcd
+root     280   2     0     0     c0065228 00000000 S rpciod/0
+root     302   2     0     0     c0065228 00000000 S mxs-spi.0
+root     321   2     0     0     c0086df0 00000000 S khungtaskd
+root     323   2     0     0     c00a8624 00000000 D kswapd0
+root     373   2     0     0     c0065228 00000000 S aio/0
+root     382   2     0     0     c0065228 00000000 S nfsiod
+root     387   2     0     0     c0065228 00000000 S crypto/0
+root     981   2     0     0     c0065228 00000000 S kondemand/0
+root     982   2     0     0     c0065228 00000000 S kconservative/0
+root     999   2     0     0     c0065228 00000000 S binder
+root     1024  2     0     0     c0233b38 00000000 S mmcqd
+root     1025  2     0     0     c0065228 00000000 S l2cap
+root     1026  2     0     0     c02e4b10 00000000 S krfcommd
+root     1778  2     0     0     c012da0c 00000000 S kjournald
+root     1779  2     0     0     c012da0c 00000000 S kjournald
+root     1780  1     792   136   c01bcc5c afe0c27c S /system/bin/sh
+system   1781  1     860   128   c024336c afe0c51c S /system/bin/servicemanager
+root     1782  1     904   248   c00cd3a0 afe0c644 S /system/bin/vold
+root     1783  1     724   128   c026e510 afe0ceac S /system/bin/debuggerd
+root     1784  1     1336  252   c00614e4 ffff0520 S /system/bin/rild
+root     1785  1     75312 12580 c00cd3a0 afe0c644 S zygote
+media    1786  1     18724 1068  ffffffff afe0c51c S /system/bin/mediaserver
+media    1811  1786  18724 1068  c00766f4 afe0d4a4 S Mixer Thread fo
+media    1812  1786  18724 1068  c00766f4 afe0d4a4 S AudioRecordThre
+media    1813  1786  18724 1068  c024336c afe0c51c S Binder Thread #
+media    5753  1786  18724 1068  c024336c afe0c51c S Binder Thread #
+root     1788  1     868   192   c02cdc58 afe0c27c S /system/bin/installd
+keystore 1789  1     1760  160   c026e510 afe0ceac S /system/bin/keystore
+root     1790  1     3096  400   ffffffff afe0d4a4 S /system/bin/SS1BTPM
+root     1794  1790  3096  400   c00766f4 afe0d4a4 S SS1BTPM
+root     1796  1790  3096  400   c00cd3a0 afe0d31c S SS1BTPM
+root     1797  1790  3096  400   c00766f4 afe0d4a4 S SS1BTPM
+root     1791  1     3424  176   ffffffff 0000eb14 S /sbin/adbd
+root     1793  1791  3424  176   c02973cc 0000eccc S adbd
+root     15951 1791  3424  176   c02cdc58 0000ea4c S adbd
+root     15952 1791  3424  176   c02669a4 0000ea4c S adbd
+media    1792  1     10232 296   ffffffff afe0d4a4 S /system/bin/audioserver
+media    1798  1792  10232 296   c00766f4 afe0d4a4 S audioserver
+media    1799  1792  10232 296   c0217c14 afe0c27c S audioserver
+media    1800  1792  10232 296   c00766f4 afe0d4a4 S audioserver
+media    1801  1792  10232 296   c00766f4 afe0d4a4 S audioserver
+media    1802  1792  10232 296   c00766f4 afe0d4a4 S audioserver
+media    1803  1792  10232 296   c00cd3a0 afe0c644 S audioserver
+media    1804  1792  10232 296   c026e510 afe0cf44 S audioserver
+media    1805  1792  10232 296   c00766f4 afe0d4a4 S audioserver
+media    1806  1792  10232 296   c00cd3a0 ffff0520 S audioserver
+media    1807  1792  10232 296   c00766f4 afe0d4a4 S audioserver
+media    1808  1792  10232 296   c00766f4 afe0d4a4 S audioserver
+system   1829  1785  332860 18936 ffffffff afe0c51c S system_server
+system   1830  1829  332860 18936 c00766f4 afe0d4a4 S HeapWorker
+system   1831  1829  332860 18936 c0061b28 afe0cdcc S Signal Catcher
+system   1832  1829  332860 18936 c02cdc58 afe0d00c S JDWP
+system   1833  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   1834  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   1835  1829  332860 18936 c00766f4 afe0d4a4 S SurfaceFlinger
+system   1836  1829  332860 18936 c00766f4 afe0d4a4 S DisplayEventThr
+system   1839  1829  332860 18936 c0061b28 afe0cdcc S DisplayEventThr
+system   1841  1829  332860 18936 c00766f4 afe0d4a4 S er.ServerThread
+system   1842  1829  332860 18936 c00766f4 afe0d4a4 S ActivityManager
+system   1847  1829  332860 18936 c00766f4 afe0d4a4 S ProcessStats
+system   1848  1829  332860 18936 c00766f4 afe0d4a4 S PackageManager
+system   1850  1829  332860 18936 c00ee4e0 afe0c27c S FileObserver
+system   1856  1829  332860 18936 c00766f4 afe0d4a4 S SyncHandlerThre
+system   1857  1829  332860 18936 c00cd3a0 afe0d31c S UEventObserver
+system   1858  1829  332860 18936 c00766f4 afe0d4a4 S PowerManagerSer
+system   1862  1829  332860 18936 c021ea10 afe0c51c S AlarmManager
+system   1863  1829  332860 18936 c00766f4 afe0d4a4 S WindowManager
+system   1864  1829  332860 18936 c00cd3a0 afe0d31c S InputDeviceRead
+system   1865  1829  332860 18936 c00766f4 afe0d4a4 S WindowManagerPo
+system   1867  1829  332860 18936 c00766f4 afe0d4a4 S InputDispatcher
+system   1868  1829  332860 18936 c00766f4 afe0d4a4 S ConnectivityThr
+system   1869  1829  332860 18936 c00766f4 afe0d4a4 S WifiService
+system   1870  1829  332860 18936 c00766f4 afe0d4a4 S WifiWatchdogThr
+system   1871  1829  332860 18936 c00766f4 afe0d4a4 S LocationManager
+system   1872  1829  332860 18936 c00766f4 afe0d4a4 S AudioService
+system   1873  1829  332860 18936 c00766f4 afe0d4a4 S android:unnamed
+system   1874  1829  332860 18936 c00766f4 afe0d4a4 S android:unnamed
+system   1877  1829  332860 18936 c00766f4 afe0d4a4 S watchdog
+system   1914  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   1934  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   1935  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   1936  1829  332860 18936 c02cdc58 afe0d00c S r.MountListener
+system   5664  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   5671  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   7670  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   7674  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   7685  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   7775  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   7781  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   7884  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   7989  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   8003  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+system   8015  1829  332860 18936 c024336c afe0c51c S Binder Thread #
+app_28   1876  1785  121600 17524 ffffffff afe0d4a4 S android.process.acore
+app_28   1878  1876  121600 17524 c00766f4 afe0d4a4 S HeapWorker
+app_28   1879  1876  121600 17524 c0061b28 afe0cdcc S Signal Catcher
+app_28   1880  1876  121600 17524 c02cdc58 afe0d00c S JDWP
+app_28   1881  1876  121600 17524 c024336c afe0c51c S Binder Thread #
+app_28   1882  1876  121600 17524 c024336c afe0c51c S Binder Thread #
+app_28   1926  1876  121600 17524 c00766f4 afe0d4a4 S ModernAsyncTask
+app_28   1937  1876  121600 17524 c024336c afe0c51c S Binder Thread #
+app_28   7491  1876  121600 17524 c00766f4 afe0d4a4 S ModernAsyncTask
+app_28   7667  1876  121600 17524 c024336c afe0c51c S Binder Thread #
+system   1884  1785  119824 14792 ffffffff afe0d4a4 S it.kynetics.imwatch.iws
+system   1885  1884  119824 14792 c00766f4 afe0d4a4 S HeapWorker
+system   1886  1884  119824 14792 c0061b28 afe0cdcc S Signal Catcher
+system   1887  1884  119824 14792 c02cdc58 afe0d00c S JDWP
+system   1888  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   1889  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   1901  1884  119824 14792 c00766f4 afe0d4a4 S app_process
+system   1902  1884  119824 14792 c00cd3a0 afe0d31c S app_process
+system   1903  1884  119824 14792 c00766f4 afe0d4a4 S app_process
+system   1904  1884  119824 14792 c00766f4 afe0d4a4 S app_process
+system   1916  1884  119824 14792 c00766f4 afe0d4a4 S UiHandler
+system   1919  1884  119824 14792 c00766f4 afe0d4a4 S pool-1-thread-1
+system   1920  1884  119824 14792 c00766f4 afe0d4a4 S pool-1-thread-2
+system   1921  1884  119824 14792 c00766f4 afe0d4a4 S pool-1-thread-3
+system   2245  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   6878  1884  119824 14792 c00766f4 afe0d4a4 S pool-7-thread-1
+system   7668  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7672  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7679  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7693  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7703  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7757  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7768  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7773  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7779  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7970  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7977  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+system   7992  1884  119824 14792 c024336c afe0c51c S Binder Thread #
+app_18   1890  1785  101228 13040 ffffffff afe0d4a4 S it.kynetics.imwatch.weather
+app_18   1891  1890  101228 13040 c00766f4 afe0d4a4 S HeapWorker
+app_18   1892  1890  101228 13040 c0061b28 afe0cdcc S Signal Catcher
+app_18   1893  1890  101228 13040 c02cdc58 afe0d00c S JDWP
+app_18   1894  1890  101228 13040 c024336c afe0c51c S Binder Thread #
+app_18   1895  1890  101228 13040 c024336c afe0c51c S Binder Thread #
+app_18   1899  1890  101228 13040 c024336c afe0c51c S Binder Thread #
+app_18   1900  1890  101228 13040 c024336c afe0c51c S Binder Thread #
+app_18   7669  1890  101228 13040 c024336c afe0c51c S Binder Thread #
+app_2    1908  1785  134944 12696 ffffffff afe0d4a4 S android.process.acore
+app_2    1909  1908  134944 12696 c00766f4 afe0d4a4 S HeapWorker
+app_2    1910  1908  134944 12696 c0061b28 afe0cdcc S Signal Catcher
+app_2    1911  1908  134944 12696 c02cdc58 afe0d00c S JDWP
+app_2    1912  1908  134944 12696 c024336c afe0c51c S Binder Thread #
+app_2    1913  1908  134944 12696 c024336c afe0c51c S Binder Thread #
+app_2    1915  1908  134944 12696 c00766f4 afe0d4a4 S RefQueueWorker@
+app_2    1922  1908  134944 12696 c00766f4 afe0d4a4 S ApplicationsPro
+app_2    1925  1908  134944 12696 c024336c afe0c51c S Binder Thread #
+app_2    1927  1785  98860 13244 ffffffff afe0d4a4 S com.android.inputmethod.latin
+app_2    1928  1927  98860 13244 c00766f4 afe0d4a4 S HeapWorker
+app_2    1930  1927  98860 13244 c0061b28 afe0cdcc S Signal Catcher
+app_2    1931  1927  98860 13244 c02cdc58 afe0d00c S JDWP
+app_2    1932  1927  98860 13244 c024336c afe0c51c S Binder Thread #
+app_2    1933  1927  98860 13244 c024336c afe0c51c S Binder Thread #
+app_2    7022  1927  98860 13244 c024336c afe0c51c S Binder Thread #
+app_11   1941  1785  98376 12040 ffffffff afe0d4a4 S android.process.media
+app_11   1942  1941  98376 12040 c00766f4 afe0d4a4 S HeapWorker
+app_11   1943  1941  98376 12040 c0061b28 afe0cdcc S Signal Catcher
+app_11   1944  1941  98376 12040 c02cdc58 afe0d00c S JDWP
+app_11   1945  1941  98376 12040 c024336c afe0c51c S Binder Thread #
+app_11   1946  1941  98376 12040 c024336c afe0c51c S Binder Thread #
+app_11   1948  1941  98376 12040 c00766f4 afe0d4a4 S album thumbs
+app_11   6679  1941  98376 12040 c024336c afe0c51c S Binder Thread #
+app_12   1950  1785  96388 11552 ffffffff afe0d4a4 S it.imwatch.alarmclock
+app_12   1951  1950  96388 11552 c00766f4 afe0d4a4 S HeapWorker
+app_12   1952  1950  96388 11552 c0061b28 afe0cdcc S Signal Catcher
+app_12   1953  1950  96388 11552 c02cdc58 afe0d00c S JDWP
+app_12   1954  1950  96388 11552 c024336c afe0c51c S Binder Thread #
+app_12   1955  1950  96388 11552 c024336c afe0c51c S Binder Thread #
+app_19   1961  1785  97376 11852 ffffffff afe0d4a4 S com.android.calendar
+app_19   1962  1961  97376 11852 c00766f4 afe0d4a4 S HeapWorker
+app_19   1963  1961  97376 11852 c0061b28 afe0cdcc S Signal Catcher
+app_19   1964  1961  97376 11852 c02cdc58 afe0d00c S JDWP
+app_19   1966  1961  97376 11852 c024336c afe0c51c S Binder Thread #
+app_19   1967  1961  97376 11852 c024336c afe0c51c S Binder Thread #
+app_19   2004  1961  97376 11852 c00766f4 afe0d4a4 S RefQueueWorker@
+app_22   1987  1785  98488 12940 ffffffff afe0d4a4 S it.kynetics.imwatch.appointments
+app_22   1989  1987  98488 12940 c00766f4 afe0d4a4 S HeapWorker
+app_22   1990  1987  98488 12940 c0061b28 afe0cdcc S Signal Catcher
+app_22   1991  1987  98488 12940 c02cdc58 afe0d00c S JDWP
+app_22   1992  1987  98488 12940 c024336c afe0c51c S Binder Thread #
+app_22   1993  1987  98488 12940 c024336c afe0c51c S Binder Thread #
+app_22   7056  1987  98488 12940 c024336c afe0c51c S Binder Thread #
+system   1997  1785  97532 11236 ffffffff afe0d4a4 S it.kynetics.imwatch.imagent
+system   1998  1997  97532 11236 c00766f4 afe0d4a4 S HeapWorker
+system   1999  1997  97532 11236 c0061b28 afe0cdcc S Signal Catcher
+system   2000  1997  97532 11236 c02cdc58 afe0d00c S JDWP
+system   2001  1997  97532 11236 c024336c afe0c51c S Binder Thread #
+system   2002  1997  97532 11236 c024336c afe0c51c S Binder Thread #
+system   2005  1785  99636 11532 ffffffff afe0d4a4 S it.imwatch.bluetooth.api
+system   2006  2005  99636 11532 c00766f4 afe0d4a4 S HeapWorker
+system   2007  2005  99636 11532 c0061b28 afe0cdcc S Signal Catcher
+system   2008  2005  99636 11532 c02cdc58 afe0d00c S JDWP
+system   2009  2005  99636 11532 c024336c afe0c51c S Binder Thread #
+system   2010  2005  99636 11532 c024336c afe0c51c S Binder Thread #
+system   2015  2005  99636 11532 c00766f4 afe0d4a4 S app_process
+system   2016  2005  99636 11532 c00cd3a0 ffff0520 S app_process
+system   2017  2005  99636 11532 c00766f4 afe0d4a4 S app_process
+system   2018  2005  99636 11532 c00766f4 afe0d4a4 S app_process
+app_3    2314  1785  97216 12240 ffffffff afe0d4a4 S it.kynetics.imwatch.watch
+app_3    2315  2314  97216 12240 c00766f4 afe0d4a4 S HeapWorker
+app_3    2316  2314  97216 12240 c0061b28 afe0cdcc S Signal Catcher
+app_3    2317  2314  97216 12240 c02cdc58 afe0d00c S JDWP
+app_3    2318  2314  97216 12240 c024336c afe0c51c S Binder Thread #
+app_3    2319  2314  97216 12240 c024336c afe0c51c S Binder Thread #
+app_3    7620  2314  97216 12240 c024336c afe0c51c S Binder Thread #
+app_25   2400  1785  114560 13768 ffffffff afe0d4a4 S it.kynetics.imwatch.images
+app_25   2401  2400  114560 13768 c00766f4 afe0d4a4 S HeapWorker
+app_25   2402  2400  114560 13768 c0061b28 afe0cdcc S Signal Catcher
+app_25   2403  2400  114560 13768 c02cdc58 afe0d00c S JDWP
+app_25   2405  2400  114560 13768 c024336c afe0c51c S Binder Thread #
+app_25   2406  2400  114560 13768 c024336c afe0c51c S Binder Thread #
+app_21   6216  1785  115192 14108 ffffffff afe0d4a4 S it.kynetics.imwatch.email
+app_21   6217  6216  115192 14108 c00766f4 afe0d4a4 S HeapWorker
+app_21   6218  6216  115192 14108 c0061b28 afe0cdcc S Signal Catcher
+app_21   6219  6216  115192 14108 c02cdc58 afe0d00c S JDWP
+app_21   6220  6216  115192 14108 c024336c afe0c51c S Binder Thread #
+app_21   6221  6216  115192 14108 c024336c afe0c51c S Binder Thread #
+app_20   6658  1785  95940 12632 ffffffff afe0d4a4 S it.kynetics.imwatch.volumes
+app_20   6659  6658  95940 12632 c00766f4 afe0d4a4 S HeapWorker
+app_20   6660  6658  95940 12632 c0061b28 afe0cdcc S Signal Catcher
+app_20   6661  6658  95940 12632 c02cdc58 afe0d00c S JDWP
+app_20   6662  6658  95940 12632 c024336c afe0c51c S Binder Thread #
+app_20   6663  6658  95940 12632 c024336c afe0c51c S Binder Thread #
+app_40   7007  1785  101156 12912 ffffffff afe0d4a4 S mx.consultware.watcht
+app_40   7008  7007  101156 12912 c00766f4 afe0d4a4 S HeapWorker
+app_40   7009  7007  101156 12912 c0061b28 afe0cdcc S Signal Catcher
+app_40   7010  7007  101156 12912 c02cdc58 afe0d00c S JDWP
+app_40   7011  7007  101156 12912 c024336c afe0c51c S Binder Thread #
+app_40   7012  7007  101156 12912 c024336c afe0c51c S Binder Thread #
+app_14   7035  1785  107492 13572 ffffffff afe0d4a4 S it.imwatch.phone.tardis
+app_14   7036  7035  107492 13572 c00766f4 afe0d4a4 S HeapWorker
+app_14   7037  7035  107492 13572 c0061b28 afe0cdcc S Signal Catcher
+app_14   7038  7035  107492 13572 c02cdc58 afe0d00c S JDWP
+app_14   7039  7035  107492 13572 c024336c afe0c51c S Binder Thread #
+app_14   7040  7035  107492 13572 c024336c afe0c51c S Binder Thread #
+app_14   7043  7035  107492 13572 c024336c afe0c51c S Binder Thread #
+app_26   7065  1785  99044 13128 ffffffff afe0d4a4 S it.imwatch.compass
+app_26   7066  7065  99044 13128 c00766f4 afe0d4a4 S HeapWorker
+app_26   7067  7065  99044 13128 c0061b28 afe0cdcc S Signal Catcher
+app_26   7068  7065  99044 13128 c02cdc58 afe0d00c S JDWP
+app_26   7069  7065  99044 13128 c024336c afe0c51c S Binder Thread #
+app_26   7070  7065  99044 13128 c024336c afe0c51c S Binder Thread #
+app_26   7072  7065  99044 13128 c00766f4 afe0d4a4 S .ProcessManager
+app_26   7074  7065  99044 13128 c024336c afe0c51c S Binder Thread #
+app_33   7510  1785  101104 12908 ffffffff afe0d4a4 S it.imwatch.tuner
+app_33   7511  7510  101104 12908 c00766f4 afe0d4a4 S HeapWorker
+app_33   7512  7510  101104 12908 c0061b28 afe0cdcc S Signal Catcher
+app_33   7513  7510  101104 12908 c02cdc58 afe0d00c S JDWP
+app_33   7514  7510  101104 12908 c024336c afe0c51c S Binder Thread #
+app_33   7515  7510  101104 12908 c024336c afe0c51c S Binder Thread #
+app_33   7533  7510  101104 12908 c00766f4 afe0d4a4 S AsyncTask #1
+app_33   7541  7510  101104 12908 c00766f4 afe0d4a4 S AsyncTask #2
+app_33   7548  7510  101104 12908 c00766f4 afe0d4a4 S AsyncTask #3
+app_33   7554  7510  101104 12908 c00766f4 afe0d4a4 S AsyncTask #4
+app_37   7567  1785  97756 11964 ffffffff afe0d4a4 S it.imwatch.torch
+app_37   7568  7567  97756 11964 c00766f4 afe0d4a4 S HeapWorker
+app_37   7569  7567  97756 11964 c0061b28 afe0cdcc S Signal Catcher
+app_37   7570  7567  97756 11964 c02cdc58 afe0d00c S JDWP
+app_37   7571  7567  97756 11964 c024336c afe0c51c S Binder Thread #
+app_37   7572  7567  97756 11964 c024336c afe0c51c S Binder Thread #
+app_37   7592  7567  97756 11964 c024336c afe0c51c S Binder Thread #
+app_36   8911  1785  109616 12336 ffffffff afe0d4a4 S org.nf.sideloadmanager
+app_36   8913  8911  109616 12336 c00766f4 afe0d4a4 S HeapWorker
+app_36   8914  8911  109616 12336 c0061b28 afe0cdcc S Signal Catcher
+app_36   8915  8911  109616 12336 c02cdc58 afe0d00c S JDWP
+app_36   8916  8911  109616 12336 c024336c afe0c51c S Binder Thread #
+app_36   8917  8911  109616 12336 c024336c afe0c51c S Binder Thread #
+app_43   9028  1785  96872 12328 ffffffff afe0d4a4 S com.example.android.gestures.demo.list
+app_43   9029  9028  96872 12328 c00766f4 afe0d4a4 S HeapWorker
+app_43   9030  9028  96872 12328 c0061b28 afe0cdcc S Signal Catcher
+app_43   9031  9028  96872 12328 c02cdc58 afe0d00c S JDWP
+app_43   9032  9028  96872 12328 c024336c afe0c51c S Binder Thread #
+app_43   9033  9028  96872 12328 c024336c afe0c51c S Binder Thread #
+app_42   9046  1785  95844 12200 ffffffff afe0d4a4 S com.example.android.gestures.demo
+app_42   9047  9046  95844 12200 c00766f4 afe0d4a4 S HeapWorker
+app_42   9048  9046  95844 12200 c0061b28 afe0cdcc S Signal Catcher
+app_42   9049  9046  95844 12200 c02cdc58 afe0d00c S JDWP
+app_42   9050  9046  95844 12200 c024336c afe0c51c S Binder Thread #
+app_42   9051  9046  95844 12200 c024336c afe0c51c S Binder Thread #
+app_44   9127  1785  104700 13248 ffffffff afe0d4a4 S in.wptrafficanalyzer.viewpagerdemo
+app_44   9128  9127  104700 13248 c00766f4 afe0d4a4 S HeapWorker
+app_44   9129  9127  104700 13248 c0061b28 afe0cdcc S Signal Catcher
+app_44   9130  9127  104700 13248 c02cdc58 afe0d00c S JDWP
+app_44   9131  9127  104700 13248 c024336c afe0c51c S Binder Thread #
+app_44   9132  9127  104700 13248 c024336c afe0c51c S Binder Thread #
+app_44   9133  9127  104700 13248 c024336c afe0c51c S Binder Thread #
+root     20878 1791  792   248   c0055f00 afe0d14c S /system/bin/sh
+root     20879 20878 2096  240   00000000 000a69f4 R /sbin/busybox
+root     21410 1791  792   300   c0055f00 afe0d14c S /system/bin/sh
+root     21412 21410 940   320   00000000 afe0c27c R /system/bin/ps

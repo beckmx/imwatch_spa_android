@@ -1,0 +1,238 @@
+== netdev_max_backlog
+1000
+== softnet_stat
+00000dc1 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+== scheduler
+noop deadline [cfq] 
+== slab
+2
+== rootfs
+/root:
+     16 drwx------    2 0        0               0 May 29  2013 [1;34m.[0m
+      1 drwxr-xr-x   14 1000     1000            0 Dec 12 17:41 [1;34m..[0m
+
+/sbin:
+     41 drwxr-xr-x    2 1000     1000            0 Apr  2  2013 [1;34m.[0m
+      1 drwxr-xr-x   14 1000     1000            0 Dec 12 17:41 [1;34m..[0m
+     97 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36m[[0m -> [1;32mbusybox[0m
+    157 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36m[[[0m -> [1;32mbusybox[0m
+    103 -rwxr-xr-x    1 1000     1000       129952 Nov  9  2012 [1;32madbd[0m
+    182 -rwxr-xr-x    1 1000     1000        35276 Jun  1  2012 [1;32malsa_amixer[0m
+    114 -rwxr-xr-x    1 1000     1000        43608 Jun  1  2012 [1;32malsa_aplay[0m
+    183 -rwxr-xr-x    1 1000     1000        64116 Jun  1  2012 [1;32malsa_ctl[0m
+    156 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36marp[0m -> [1;32mbusybox[0m
+    137 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mash[0m -> [1;32mbusybox[0m
+    202 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mawk[0m -> [1;32mbusybox[0m
+    165 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mbasename[0m -> [1;32mbusybox[0m
+    138 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mbbconfig[0m -> [1;32mbusybox[0m
+     79 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mbunzip2[0m -> [1;32mbusybox[0m
+     66 -rwxr--r--    1 1000     1000      1846768 Apr  2  2013 [1;32mbusybox[0m
+     55 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mbzcat[0m -> [1;32mbusybox[0m
+     43 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mbzip2[0m -> [1;32mbusybox[0m
+     74 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mcal[0m -> [1;32mbusybox[0m
+    144 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mcat[0m -> [1;32mbusybox[0m
+    169 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mcatv[0m -> [1;32mbusybox[0m
+    121 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mchgrp[0m -> [1;32mbusybox[0m
+    167 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mchmod[0m -> [1;32mbusybox[0m
+    197 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mchown[0m -> [1;32mbusybox[0m
+    105 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mchroot[0m -> [1;32mbusybox[0m
+     42 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mcksum[0m -> [1;32mbusybox[0m
+    127 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mclear[0m -> [1;32mbusybox[0m
+    154 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mcmp[0m -> [1;32mbusybox[0m
+     68 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mcp[0m -> [1;32mbusybox[0m
+    164 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mcpio[0m -> [1;32mbusybox[0m
+    158 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mcut[0m -> [1;32mbusybox[0m
+     90 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdate[0m -> [1;32mbusybox[0m
+    123 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdc[0m -> [1;32mbusybox[0m
+     50 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdd[0m -> [1;32mbusybox[0m
+    129 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdepmod[0m -> [1;32mbusybox[0m
+    142 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdevmem[0m -> [1;32mbusybox[0m
+     91 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdf[0m -> [1;32mbusybox[0m
+    172 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdiff[0m -> [1;32mbusybox[0m
+     52 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdirname[0m -> [1;32mbusybox[0m
+    198 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdmesg[0m -> [1;32mbusybox[0m
+    176 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdos2unix[0m -> [1;32mbusybox[0m
+    139 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mdu[0m -> [1;32mbusybox[0m
+    111 -rwxr-xr-x    1 1000     1000       428664 May  3  2012 [1;32me2fsck[0m
+     81 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mecho[0m -> [1;32mbusybox[0m
+    189 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36med[0m -> [1;32mbusybox[0m
+    161 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36megrep[0m -> [1;32mbusybox[0m
+     71 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36menv[0m -> [1;32mbusybox[0m
+     93 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mexpr[0m -> [1;32mbusybox[0m
+     75 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mfalse[0m -> [1;32mbusybox[0m
+    162 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mfdisk[0m -> [1;32mbusybox[0m
+    135 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mfgrep[0m -> [1;32mbusybox[0m
+    203 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mfind[0m -> [1;32mbusybox[0m
+    174 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mfold[0m -> [1;32mbusybox[0m
+    102 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mfree[0m -> [1;32mbusybox[0m
+    118 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mfreeramdisk[0m -> [1;32mbusybox[0m
+    128 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mfuser[0m -> [1;32mbusybox[0m
+    116 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mgetopt[0m -> [1;32mbusybox[0m
+     49 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mgrep[0m -> [1;32mbusybox[0m
+     47 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mgunzip[0m -> [1;32mbusybox[0m
+     94 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mgzip[0m -> [1;32mbusybox[0m
+     62 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mhead[0m -> [1;32mbusybox[0m
+    113 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mhexdump[0m -> [1;32mbusybox[0m
+    117 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mid[0m -> [1;32mbusybox[0m
+    152 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mifconfig[0m -> [1;32mbusybox[0m
+    188 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36minsmod[0m -> [1;32mbusybox[0m
+    125 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36minstall[0m -> [1;32mbusybox[0m
+    134 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mip[0m -> [1;32mbusybox[0m
+     96 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mkill[0m -> [1;32mbusybox[0m
+    106 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mkillall[0m -> [1;32mbusybox[0m
+    108 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mkillall5[0m -> [1;32mbusybox[0m
+    100 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mlength[0m -> [1;32mbusybox[0m
+     99 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mless[0m -> [1;32mbusybox[0m
+    112 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mln[0m -> [1;32mbusybox[0m
+    143 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mlosetup[0m -> [1;32mbusybox[0m
+    132 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mls[0m -> [1;32mbusybox[0m
+    120 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mlsmod[0m -> [1;32mbusybox[0m
+     48 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mlspci[0m -> [1;32mbusybox[0m
+     54 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mlsusb[0m -> [1;32mbusybox[0m
+    195 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mlzop[0m -> [1;32mbusybox[0m
+     85 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mlzopcat[0m -> [1;32mbusybox[0m
+    184 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmd5sum[0m -> [1;32mbusybox[0m
+     57 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmkdir[0m -> [1;32mbusybox[0m
+     77 -rwxr-xr-x    1 1000     1000       161244 May  3  2012 [1;32mmke2fs[0m
+    136 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmkfifo[0m -> [1;32mbusybox[0m
+    191 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmkfs.ext2[0m -> [1;32mbusybox[0m
+     86 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmknod[0m -> [1;32mbusybox[0m
+    207 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmkswap[0m -> [1;32mbusybox[0m
+    178 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmktemp[0m -> [1;32mbusybox[0m
+    187 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmodprobe[0m -> [1;32mbusybox[0m
+    192 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmore[0m -> [1;32mbusybox[0m
+    166 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmount[0m -> [1;32mbusybox[0m
+    185 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmountpoint[0m -> [1;32mbusybox[0m
+    145 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mmv[0m -> [1;32mbusybox[0m
+     67 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mnetstat[0m -> [1;32mbusybox[0m
+    149 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mnice[0m -> [1;32mbusybox[0m
+    181 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mnohup[0m -> [1;32mbusybox[0m
+    201 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mnslookup[0m -> [1;32mbusybox[0m
+    133 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mod[0m -> [1;32mbusybox[0m
+    148 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mpatch[0m -> [1;32mbusybox[0m
+    107 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mpgrep[0m -> [1;32mbusybox[0m
+     87 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mpidof[0m -> [1;32mbusybox[0m
+     46 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mping[0m -> [1;32mbusybox[0m
+     58 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mpkill[0m -> [1;32mbusybox[0m
+     59 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mprintenv[0m -> [1;32mbusybox[0m
+    177 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mprintf[0m -> [1;32mbusybox[0m
+     88 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mps[0m -> [1;32mbusybox[0m
+    153 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mpwd[0m -> [1;32mbusybox[0m
+    168 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mrdev[0m -> [1;32mbusybox[0m
+     92 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mreadlink[0m -> [1;32mbusybox[0m
+    200 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mrealpath[0m -> [1;32mbusybox[0m
+     56 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mrenice[0m -> [1;32mbusybox[0m
+    147 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mreset[0m -> [1;32mbusybox[0m
+     64 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mrm[0m -> [1;32mbusybox[0m
+     83 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mrmdir[0m -> [1;32mbusybox[0m
+    193 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mrmmod[0m -> [1;32mbusybox[0m
+    126 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mroute[0m -> [1;32mbusybox[0m
+     82 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mrun-parts[0m -> [1;32mbusybox[0m
+    141 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msed[0m -> [1;32mbusybox[0m
+    160 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mseq[0m -> [1;32mbusybox[0m
+    150 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msetsid[0m -> [1;32mbusybox[0m
+    163 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msh[0m -> [1;32mbusybox[0m
+    204 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msha1sum[0m -> [1;32mbusybox[0m
+    173 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msha256sum[0m -> [1;32mbusybox[0m
+    151 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msha512sum[0m -> [1;32mbusybox[0m
+    170 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msleep[0m -> [1;32mbusybox[0m
+    190 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msort[0m -> [1;32mbusybox[0m
+     61 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msplit[0m -> [1;32mbusybox[0m
+    196 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mstat[0m -> [1;32mbusybox[0m
+     45 -rwxr-xr-x    1 1000     1000       153336 Jun 19  2012 [1;32mstrace[0m
+     80 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mstrings[0m -> [1;32mbusybox[0m
+    119 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mstty[0m -> [1;32mbusybox[0m
+    186 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mswapoff[0m -> [1;32mbusybox[0m
+    115 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mswapon[0m -> [1;32mbusybox[0m
+     89 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msync[0m -> [1;32mbusybox[0m
+     95 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36msysctl[0m -> [1;32mbusybox[0m
+     72 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtac[0m -> [1;32mbusybox[0m
+    122 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtail[0m -> [1;32mbusybox[0m
+     51 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtar[0m -> [1;32mbusybox[0m
+    180 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtee[0m -> [1;32mbusybox[0m
+     53 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtelnet[0m -> [1;32mbusybox[0m
+    104 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtest[0m -> [1;32mbusybox[0m
+     63 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtftp[0m -> [1;32mbusybox[0m
+    206 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtime[0m -> [1;32mbusybox[0m
+    124 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtop[0m -> [1;32mbusybox[0m
+    175 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtouch[0m -> [1;32mbusybox[0m
+     69 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtr[0m -> [1;32mbusybox[0m
+    205 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtraceroute[0m -> [1;32mbusybox[0m
+     78 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtrue[0m -> [1;32mbusybox[0m
+    131 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mtty[0m -> [1;32mbusybox[0m
+     44 -rwxr-xr-x    1 1000     1000       303212 May  3  2012 [1;32mtune2fs[0m
+    171 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mumount[0m -> [1;32mbusybox[0m
+     98 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36muname[0m -> [1;32mbusybox[0m
+     70 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36muniq[0m -> [1;32mbusybox[0m
+    101 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36munix2dos[0m -> [1;32mbusybox[0m
+     73 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36munlzop[0m -> [1;32mbusybox[0m
+     76 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36munzip[0m -> [1;32mbusybox[0m
+    140 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36muptime[0m -> [1;32mbusybox[0m
+     84 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36musleep[0m -> [1;32mbusybox[0m
+    130 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36muudecode[0m -> [1;32mbusybox[0m
+    109 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36muuencode[0m -> [1;32mbusybox[0m
+    199 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mvi[0m -> [1;32mbusybox[0m
+    110 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mwatch[0m -> [1;32mbusybox[0m
+    194 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mwc[0m -> [1;32mbusybox[0m
+    159 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mwget[0m -> [1;32mbusybox[0m
+     65 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mwhich[0m -> [1;32mbusybox[0m
+    155 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mwhoami[0m -> [1;32mbusybox[0m
+    146 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mxargs[0m -> [1;32mbusybox[0m
+     60 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36myes[0m -> [1;32mbusybox[0m
+    179 lrwxrwxrwx    1 1000     1000            7 May 29  2013 [1;36mzcat[0m -> [1;32mbusybox[0m
+
+/temp:
+     38 drwxrwxrwx    2 1000     1000            0 Apr 27  2012 [1;34m.[0m
+      1 drwxr-xr-x   14 1000     1000            0 Dec 12 17:41 [1;34m..[0m
+== fb
+240,480
+24
+== logs
+crw-rw--w-    1 0        1007      10,  56 Dec 12 17:41 [1;35mevents[0m
+crw-rw--w-    1 0        1007      10,  57 Dec 12 17:41 [1;35mmain[0m
+crw-rw--w-    1 0        1007      10,  55 Dec 12 17:41 [1;35mradio[0m
+crw-rw--w-    1 0        1007      10,  54 Dec 12 17:41 [1;35msystem[0m
+ring buffer is 256Kb (69Kb consumed), max entry is 4096b, max payload is 4076b
+ring buffer is 64Kb (0Kb consumed), max entry is 4096b, max payload is 4076b
+== ss1btpm fd
+/proc/1794
+lrwx------    1 0        1002           64 Dec 12 17:53 [1;36m0[0m -> [1;35m/dev/null[0m
+lrwx------    1 0        1002           64 Dec 12 17:53 [1;36m1[0m -> [1;35m/dev/null[0m
+lrwx------    1 0        1002           64 Dec 12 17:53 [1;36m2[0m -> [1;35m/dev/null[0m
+lr-x------    1 0        1002           64 Dec 12 17:53 [1;36m3[0m -> [0;35mpipe:[957][0m
+l-wx------    1 0        1002           64 Dec 12 17:53 [1;36m4[0m -> [0;35mpipe:[957][0m
+lrwx------    1 0        1002           64 Dec 12 17:53 [1;36m5[0m -> [1;35msocket:[958][0m
+lrwx------    1 0        1002           64 Dec 12 17:53 [1;36m6[0m -> [1;35msocket:[972][0m
+lrwx------    1 0        1002           64 Dec 12 17:53 [1;36m7[0m -> [1;35msocket:[1323][0m
+lrwx------    1 0        1002           64 Dec 12 17:53 [1;36m8[0m -> [1;35msocket:[1605][0m
+lrwx------    1 0        1002           64 Dec 12 17:53 [1;36m9[0m -> [1;35m/dev/ashmem[0m
+/proc/3007
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m0[0m -> [1;35m/dev/pts/1[0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m1[0m -> [1;35m/dev/pts/1[0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m10[0m -> [1;35msocket:[1060][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m11[0m -> [1;35msocket:[1255][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m12[0m -> [1;35msocket:[1272][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m13[0m -> [1;35msocket:[1289][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m14[0m -> [1;35msocket:[1307][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m15[0m -> [1;35msocket:[1342][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m16[0m -> [1;35msocket:[1363][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m17[0m -> [1;35msocket:[1386][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m18[0m -> [1;35msocket:[1516][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m19[0m -> [1;35msocket:[1536][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m2[0m -> [1;35m/dev/pts/1[0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m20[0m -> [1;35msocket:[1571][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m21[0m -> [1;35msocket:[1586][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m22[0m -> [1;35m/dev/pts/1[0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m6[0m -> [1;35msocket:[949][0m
+lrwx------    1 0        0              64 Dec 12 17:53 [1;36m9[0m -> [1;35m/dev/ashmem[0m
+== net
+Inter-|   Receive                                                |  Transmit
+ face |bytes    packets errs drop fifo frame compressed multicast|bytes    packets errs drop fifo colls carrier compressed
+    lo:      80       2    0    0    0     0          0         0       80       2    0    0    0     0       0          0
+ss1vnet0:       0       0    0    0    0     0          0         0        0       0    0    0    0     0       0          0
+  usb0:  271669    3635    0    0    0     0          0         0  1660859    2543    0    0    0     0       0          0
+== bt
+[net.bt.name]: [Android]
+== power
+Charging
+100

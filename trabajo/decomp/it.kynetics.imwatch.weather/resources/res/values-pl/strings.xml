@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Konfiguracja apl.</string>
+    <string name="application_configuration_dialog_message">Brak.konf. apl. Sprawdź i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Poł. apl.</string>
+    <string name="application_connection_dialog_message">Brak połączenia z internetem</string>
+    <string name="service_disconnected">Nawiązanie połączenia w tej chwili nie jest możliwe. Spróbuj ponownie później</string>
+    <string name="emergency_call_dialog_number_for_display">Numer alarmowy</string>
+    <string name="no_preferred_phone">Żaden telefon nie został skonfigurowany jako ulubiony</string>
+    <string name="no_preferred_phone_connected">Żaden telefon nie został połączony</string>
+    <string name="device_disconnected">Profil Bluetooth niepołączony. Spróbuj ponownie.</string>
+    <string name="hfp_disconnected">Profil połączeń Bluetooth nie został uaktywniony. Uaktywnij i spróbuj ponownie</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth wyłączony</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth jest wyłączony. Chcesz włączyć go i kontynuować?</string>
+    <string name="contact_service_disconnected">Pobranie kontaktów w tej chwili nie jest możliwe. Spróbuj ponownie później</string>
+    <string name="app_name">Pogoda</string>
+    <string name="today">Dzisiaj</string>
+    <string name="sunny">Bezchmurnie</string>
+    <string name="chance_of_snow">Możliwe op. śniegu</string>
+    <string name="chance_of_storm">Możliwe burze</string>
+    <string name="cloudy">Zachmurzenie</string>
+    <string name="dust">Brudny deszcz</string>
+    <string name="flurries">Ulewny deszcz</string>
+    <string name="fog">Mgła</string>
+    <string name="icy">Lód</string>
+    <string name="mist">Zamglenie</string>
+    <string name="mostly_cloudy">Zachmurzenie</string>
+    <string name="partly_cloudy">Umiarkowane zachmurzenie</string>
+    <string name="rain">Deszcz</string>
+    <string name="rain_snow">Śnieg z deszczem</string>
+    <string name="showers">Ulewy</string>
+    <string name="smoke">Dym</string>
+    <string name="snow">Śnieg</string>
+    <string name="storm">Burza</string>
+    <string name="chance_of_rain">Możliwe op.deszczu</string>
+    <string name="thunderstorm">Burze</string>
+    <string name="haze">Zamglenie</string>
+    <string name="sleet">Śnieg ziarnisty</string>
+    <string name="error_wrong_location">Kilka wybranych lokalizacji nie zostało znalezionych. Wejdź na str.i\'m Cloud i sprawdź konfigurację.</string>
+    <string name="error_wrong_home_location">Nie można znaleźć wybranej lokalizacji macierzystej. Wejdź na str. i\'m Cloud i sprawdź konfigurację.</string>
+</resources>

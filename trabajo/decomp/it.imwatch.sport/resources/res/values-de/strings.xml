@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">App-Konfiguration</string>
+    <string name="application_configuration_dialog_message">Fehlende App-Konfiguration. i\'m Cloud überprüfen</string>
+    <string name="application_connection_dialog_title">App-Verbindung</string>
+    <string name="application_connection_dialog_message">Keine Internetverbindung</string>
+    <string name="service_disconnected">Es kann kein Anruf durchgeführt werden. Versuchen Sie es gleich noch mal</string>
+    <string name="emergency_call_dialog_number_for_display">Notrufnummer</string>
+    <string name="no_preferred_phone">Kein Telefon als bevorzugt eingestellt</string>
+    <string name="no_preferred_phone_connected">Kein Telefon verbunden</string>
+    <string name="device_disconnected">Bluetooth-Profil nicht verbunden. Wiederholen.</string>
+    <string name="hfp_disconnected">Das Profil Anrufe Bluetooth ist nicht aktiviert. Aktivieren und nochmals versuchen</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth deaktiviert</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth ist deaktiviert. Bluetooth aktivieren und fortfahren?</string>
+    <string name="contact_service_disconnected">Die Kontakte können jetzt nicht heruntergeladen werden. Versuchen Sie es gleich noch mal</string>
+    <string name="menu_settings">Einstellungen</string>
+    <string name="error_binding">Bluetooth-Kommunikation nicht möglich</string>
+    <string name="ask_turn_on_bt">Bluetooth deaktiviert. Bluetooth aktivieren, bevor Sie fortfahren</string>
+    <string name="no_devices">Kein Gerät. Neue Geräte suchen</string>
+    <string name="loading">Laden</string>
+    <string name="bluetooth_start_discovery">Neue Geräte suchen..</string>
+    <string name="not_compatible">Dieses Gerät ist mit der Anwendung nicht kompatibel</string>
+    <string name="connecting">Verbindung…</string>
+    <string name="error">Fehler</string>
+    <string name="connection_error">Verbindungsfehler. Wiederholen.</string>
+    <string name="chronometer">Chronometer</string>
+    <string name="chart">Grafik</string>
+    <string name="stop_label">STOP</string>
+    <string name="start_label">START</string>
+    <string name="list_of_devices">Geräteliste</string>
+    <string name="searching">Suche läuft…</string>
+    <string name="dialog_stop_button">Stop</string>
+    <string name="dialog_continue_button">Weiter</string>
+    <string name="dialog_stop_text">Wollen Sie das Training beenden?</string>
+    <string name="time_">Zeit:</string>
+    <string name="lap">Runde</string>
+    <string name="max">Max.</string>
+    <string name="skip_label">Überspringen</string>
+</resources>

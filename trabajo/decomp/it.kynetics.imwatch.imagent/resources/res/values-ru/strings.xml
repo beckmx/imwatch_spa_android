@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Конфиг. приложения</string>
+    <string name="application_configuration_dialog_message">Приложение не сконфиг. Проверьте i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Связь приложений</string>
+    <string name="application_connection_dialog_message">Нет связи с Интернетом</string>
+    <string name="service_disconnected">В данный момент невозможно позвонить. Повтори попытку позже</string>
+    <string name="emergency_call_dialog_number_for_display">Экстренная служба</string>
+    <string name="no_preferred_phone">Ни один телефон не выбран в качестве избранного</string>
+    <string name="no_preferred_phone_connected">Ни один телефон не подключен</string>
+    <string name="device_disconnected">Профиль Bluetooth не подкл. Повторите попытку.</string>
+    <string name="hfp_disconnected">Профиль звонков Bluetooth не активизирован. Активизируй его и повтори попытку</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth выключен</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth выключен. Включить его и продолжить?</string>
+    <string name="contact_service_disconnected">В данный момент невозможно загрузить контакты. Повтори попытку позже</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">Обновление встроенного ПО</string>
+    <string name="notification_text_new_firmware">Выпущена новая версия встроенного ПО</string>
+    <string name="notification_title_offline">Не в сети</string>
+    <string name="message_new_firmware">Выпущена новая версия встроенного ПО. Зайди на веб-сайт i\'m Cloud, чтобы загрузить его и обновить свое устройство.</string>
+    <string name="notification_text_offline">Устройство отключено от сети</string>
+    <string name="notification_title_update_error">Ошибка i\'m Cloud</string>
+    <string name="notification_text_update_error">Ошибка при обращении к i\'m Cloud</string>
+    <string name="notification_title_confirmation">Зарегистрируй устройство</string>
+    <string name="notification_text_confirmation">Нажми здесь, чтобы подтвердить</string>
+    <string name="message_confirmation">Подтверди, что ты хочешь зарегистрировать это устройство на пользователя, указанного ниже. Если по-твоему произошла ошибка, отмени регистрацию.</string>
+    <string name="confirm">Подтвердить</string>
+    <string name="deny">Отменить</string>
+    <string name="notification_title_new_terms">Условия</string>
+    <string name="notification_text_new_terms">Подтвердить новые условия</string>
+    <string name="message_new_terms">Зайди на веб-сайт i\'m Cloud и подтверди новые условия в разделе \'Личная информация\'.</string>
+    <string name="message_register_device">Зайди на веб-сайт i\'m Cloud, чтобы зарегистрировать свое устройство.</string>
+    <string name="message_remove_device">Ошибка при регистрации устройства. Попробуй зайти на веб-сайт i\'m Cloud, удалить устройство и зарегистрировать его заново. Если проблема не разрешится, свяжись со службой поддержки.</string>
+    <string name="sync_status_notif_title">Не синхронизирован</string>
+    <string name="sync_status_notif_summary">Щелкни, чтобы синхронизировать</string>
+    <string name="fake_data_message">Отображаемые в отдельных приложениях данные приведены в качестве примера. Сконфигурируй свои приложения в i\'m Cloud.</string>
+</resources>

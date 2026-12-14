@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">アプリの設定</string>
+    <string name="application_configuration_dialog_message">アプリの設定が見つかりません。i\'m Cloudをチェックしてください</string>
+    <string name="application_connection_dialog_title">アプリの接続</string>
+    <string name="application_connection_dialog_message">インターネットに接続されていません</string>
+    <string name="service_disconnected">今、電話をすることはできません。 しばらくしてから試してください。</string>
+    <string name="emergency_call_dialog_number_for_display">緊急通報番号</string>
+    <string name="no_preferred_phone">お気に入りの電話が設定されていません</string>
+    <string name="no_preferred_phone_connected">接続されている電話が存在しません</string>
+    <string name="device_disconnected">Bluetooth プロファイルが未接続です。 再試行してください。</string>
+    <string name="hfp_disconnected">Bluetoothを使った電話のプロファイルが有効化されていません。 有効化して再試行してください。</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth OFF</string>
+    <string name="dialog_bluetooth_power_message">BluetoothがOFFになっています。 BluetoothをONにして続けますか？</string>
+    <string name="contact_service_disconnected">今、連絡先をダウンロードすることはできません。 しばらくしてから試してください。</string>
+    <string name="app_name">天気予報</string>
+    <string name="today">今日</string>
+    <string name="sunny">晴れ</string>
+    <string name="chance_of_snow">雪の可能性</string>
+    <string name="chance_of_storm">暴風雨の可能性</string>
+    <string name="cloudy">曇り</string>
+    <string name="dust">塵</string>
+    <string name="flurries">小雪</string>
+    <string name="fog">霧</string>
+    <string name="icy">凍結</string>
+    <string name="mist">もや</string>
+    <string name="mostly_cloudy">概ね曇り</string>
+    <string name="partly_cloudy">やや曇り</string>
+    <string name="rain">雨</string>
+    <string name="rain_snow">雪混じりの雨</string>
+    <string name="showers">にわか雨</string>
+    <string name="smoke">スモッグ</string>
+    <string name="snow">雪</string>
+    <string name="storm">暴風雨</string>
+    <string name="chance_of_rain">雨の可能性</string>
+    <string name="thunderstorm">雷雨</string>
+    <string name="haze">煙霧</string>
+    <string name="sleet">みぞれ</string>
+    <string name="error_wrong_location">選択されたロケーションのいくつかが見つかりません。i\'m Cloud のウェブサイトでセットアップの確認をしてください。</string>
+    <string name="error_wrong_home_location">選択されたホームのロケーションが見つかりません。i\'m Cloud のウェブサイトでセットアップの確認をしてください。</string>
+</resources>

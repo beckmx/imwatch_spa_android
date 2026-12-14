@@ -1,0 +1,276 @@
+Currently running services:
+  meminfo
+-------------------------------------------------------------------------------
+DUMP OF SERVICE meminfo:
+Applications Memory Usage (kB):
+Uptime: 697004 Realtime: 697002
+
+** MEMINFO in pid 1898 [it.kynetics.imwatch.iws] **
+                    native   dalvik    other    total
+            size:     2536     3335      N/A     5871
+       allocated:     2485     2515      N/A     5000
+            free:       46      820      N/A      866
+           (Pss):      718     2390     1476     4584
+  (shared dirty):      876     4336      832     6044
+    (priv dirty):      648      976      692     2316
+ 
+ Objects
+           Views:        0        ViewRoots:        0
+     AppContexts:        4       Activities:        0
+          Assets:        2    AssetManagers:        2
+   Local Binders:        5    Proxy Binders:       11
+Death Recipients:        1
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:        0          dbFiles:        0
+       numPagers:        0   inactivePageKB:        0
+    activePageKB:        0
+
+** MEMINFO in pid 1887 [android.process.media] **
+                    native   dalvik    other    total
+            size:     2468     2887      N/A     5355
+       allocated:     2437     2382      N/A     4819
+            free:       30      505      N/A      535
+           (Pss):      810     1400     1058     3268
+  (shared dirty):      940     4388      848     6176
+    (priv dirty):      732      588      552     1872
+ 
+ Objects
+           Views:        0        ViewRoots:        0
+     AppContexts:        7       Activities:        0
+          Assets:        4    AssetManagers:        4
+   Local Binders:        5    Proxy Binders:       12
+Death Recipients:        0
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:      125          dbFiles:        0
+       numPagers:        3   inactivePageKB:       36
+    activePageKB:        0
+
+** MEMINFO in pid 1996 [it.imwatch.bluetooth.api] **
+                    native   dalvik    other    total
+            size:     2388     2819      N/A     5207
+       allocated:     2384     2314      N/A     4698
+            free:        3      505      N/A      508
+           (Pss):      600     1367     1072     3039
+  (shared dirty):      972     4428     1024     6424
+    (priv dirty):      508      492      388     1388
+ 
+ Objects
+           Views:        0        ViewRoots:        0
+     AppContexts:        2       Activities:        0
+          Assets:        2    AssetManagers:        2
+   Local Binders:        1    Proxy Binders:        6
+Death Recipients:        0
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:        0          dbFiles:        0
+       numPagers:        0   inactivePageKB:        0
+    activePageKB:        0
+
+** MEMINFO in pid 1989 [it.kynetics.imwatch.imagent] **
+                    native   dalvik    other    total
+            size:     2272     2819      N/A     5091
+       allocated:     2271     2285      N/A     4556
+            free:        0      534      N/A      534
+           (Pss):      610     1310     1047     2967
+  (shared dirty):      956     4416      936     6308
+    (priv dirty):      524      436      444     1404
+ 
+ Objects
+           Views:        0        ViewRoots:        0
+     AppContexts:        2       Activities:        0
+          Assets:        3    AssetManagers:        3
+   Local Binders:        1    Proxy Binders:        6
+Death Recipients:        0
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:        0          dbFiles:        0
+       numPagers:        0   inactivePageKB:        0
+    activePageKB:        0
+
+** MEMINFO in pid 1979 [it.kynetics.imwatch.appointments] **
+                    native   dalvik    other    total
+            size:     2328     2887      N/A     5215
+       allocated:     2313     2345      N/A     4658
+            free:       14      542      N/A      556
+           (Pss):      601     1375     1052     3028
+  (shared dirty):     1032     4416      888     6336
+    (priv dirty):      500      504      496     1500
+ 
+ Objects
+           Views:        0        ViewRoots:        0
+     AppContexts:        1       Activities:        0
+          Assets:        2    AssetManagers:        2
+   Local Binders:        2    Proxy Binders:        5
+Death Recipients:        0
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:       17          dbFiles:        0
+       numPagers:        1   inactivePageKB:        5
+    activePageKB:        0
+
+** MEMINFO in pid 1968 [com.android.calendar] **
+                    native   dalvik    other    total
+            size:     2352     2819      N/A     5171
+       allocated:     2322     2292      N/A     4614
+            free:       29      527      N/A      556
+           (Pss):      702     1421      972     3095
+  (shared dirty):      944     4360      884     6188
+    (priv dirty):      612      516      504     1632
+ 
+ Objects
+           Views:        0        ViewRoots:        0
+     AppContexts:        1       Activities:        0
+          Assets:        2    AssetManagers:        2
+   Local Binders:        4    Proxy Binders:        9
+Death Recipients:        1
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:       53          dbFiles:        0
+       numPagers:        1   inactivePageKB:       20
+    activePageKB:        0
+
+** MEMINFO in pid 1955 [it.imwatch.alarmclock] **
+                    native   dalvik    other    total
+            size:     2260     2819      N/A     5079
+       allocated:     2249     2219      N/A     4468
+            free:       10      600      N/A      610
+           (Pss):      551     1060     1011     2622
+  (shared dirty):     1004     4408      900     6312
+    (priv dirty):      460      384      484     1328
+ 
+ Objects
+           Views:        0        ViewRoots:        0
+     AppContexts:        1       Activities:        0
+          Assets:        2    AssetManagers:        2
+   Local Binders:        2    Proxy Binders:        8
+Death Recipients:        1
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:       14          dbFiles:        0
+       numPagers:        1   inactivePageKB:        3
+    activePageKB:        0
+
+** MEMINFO in pid 1943 [com.android.inputmethod.latin] **
+                    native   dalvik    other    total
+            size:     2248     2819      N/A     5067
+       allocated:     2246     2234      N/A     4480
+            free:        1      585      N/A      586
+           (Pss):      597     1222     1049     2868
+  (shared dirty):      944     4384      928     6256
+    (priv dirty):      512      444      460     1416
+ 
+ Objects
+           Views:        7        ViewRoots:        0
+     AppContexts:        2       Activities:        0
+          Assets:        3    AssetManagers:        3
+   Local Binders:        6    Proxy Binders:       29
+Death Recipients:        1
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:        0          dbFiles:        0
+       numPagers:        0   inactivePageKB:        0
+    activePageKB:        0
+
+** MEMINFO in pid 1832 [system] **
+                    native   dalvik    other    total
+            size:     2996     4487      N/A     7483
+       allocated:     2858     3894      N/A     6752
+            free:       29      593      N/A      622
+           (Pss):     1408     5135     3616    10159
+  (shared dirty):      748     4116      812     5676
+    (priv dirty):     1344     2832     1372     5548
+ 
+ Objects
+           Views:      105        ViewRoots:        3
+     AppContexts:        7       Activities:        0
+          Assets:        3    AssetManagers:        3
+   Local Binders:       56    Proxy Binders:       53
+Death Recipients:       19
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:       45          dbFiles:        0
+       numPagers:        1   inactivePageKB:       14
+    activePageKB:        0
+
+** MEMINFO in pid 1924 [android.process.acore] **
+                    native   dalvik    other    total
+            size:     2812     3079      N/A     5891
+       allocated:     2789     2561      N/A     5350
+            free:       22      518      N/A      540
+           (Pss):     1177     1719     9297    12193
+  (shared dirty):      916     4360      860     6136
+    (priv dirty):     1100      796      580     2476
+ 
+ Objects
+           Views:        0        ViewRoots:        0
+     AppContexts:        4       Activities:        0
+          Assets:       46    AssetManagers:       46
+   Local Binders:       11    Proxy Binders:       13
+Death Recipients:        2
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:      223          dbFiles:        0
+       numPagers:        2   inactivePageKB:       22
+    activePageKB:        0
+
+** MEMINFO in pid 1907 [it.kynetics.imwatch.weather] **
+                    native   dalvik    other    total
+            size:     2284     2819      N/A     5103
+       allocated:     2273     2281      N/A     4554
+            free:       10      538      N/A      548
+           (Pss):      580     1132     1079     2791
+  (shared dirty):     1000     4420      960     6380
+    (priv dirty):      488      420      444     1352
+ 
+ Objects
+           Views:        0        ViewRoots:        0
+     AppContexts:        1       Activities:        0
+          Assets:        2    AssetManagers:        2
+   Local Binders:        2    Proxy Binders:        8
+Death Recipients:        0
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:       18          dbFiles:        0
+       numPagers:        1   inactivePageKB:        3
+    activePageKB:        0
+
+** MEMINFO in pid 1878 [android.process.acore] **
+                    native   dalvik    other    total
+            size:     4436     3271      N/A     7707
+       allocated:     4302     2590      N/A     6892
+            free:      133      681      N/A      814
+           (Pss):     2100     2823     3662     8585
+  (shared dirty):      804     4200      996     6000
+    (priv dirty):     2036     1264     1404     4704
+ 
+ Objects
+           Views:       65        ViewRoots:        1
+     AppContexts:        2       Activities:        1
+          Assets:       15    AssetManagers:       15
+   Local Binders:       29    Proxy Binders:       17
+Death Recipients:        4
+ OpenSSL Sockets:        0
+ 
+ SQL
+            heap:        0          dbFiles:        0
+       numPagers:        0   inactivePageKB:        0
+    activePageKB:        0
+ 
+ Asset Allocations
+    zip:/system/app/it.imwatch.launcher.bertha.apk:/assets/Roboto-Light.ttf: 106K
+    zip:/system/app/it.imwatch.launcher.bertha.apk:/assets/Roboto-Regular.ttf: 78K
+    zip:/system/app/it.imwatch.launcher.bertha.apk:/assets/Roboto-Regular.ttf: 78K
+    zip:/data/app/in.wptrafficanalyzer.viewpagerdemo.apk:/resources.arsc: 8K

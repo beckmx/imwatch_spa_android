@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">アプリの設定</string>
+    <string name="application_configuration_dialog_message">アプリの設定が見つかりません。i\'m Cloudをチェックしてください</string>
+    <string name="application_connection_dialog_title">アプリの接続</string>
+    <string name="application_connection_dialog_message">インターネットに接続されていません</string>
+    <string name="service_disconnected">今、電話をすることはできません。 しばらくしてから試してください。</string>
+    <string name="emergency_call_dialog_number_for_display">緊急通報番号</string>
+    <string name="no_preferred_phone">お気に入りの電話が設定されていません</string>
+    <string name="no_preferred_phone_connected">接続されている電話が存在しません</string>
+    <string name="device_disconnected">Bluetooth プロファイルが未接続です。 再試行してください。</string>
+    <string name="hfp_disconnected">Bluetoothを使った電話のプロファイルが有効化されていません。 有効化して再試行してください。</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth OFF</string>
+    <string name="dialog_bluetooth_power_message">BluetoothがOFFになっています。 BluetoothをONにして続けますか？</string>
+    <string name="contact_service_disconnected">今、連絡先をダウンロードすることはできません。 しばらくしてから試してください。</string>
+    <string name="application_name">i\'m Watchランチャー</string>
+    <string name="activity_not_found">おなたのi\'m Watchにアプリがインストールされていません。</string>
+    <string name="choose_application_dialog">アプリのクイック起動を選びます</string>
+    <string name="empty_apps_message">表示するアプリがありません</string>
+    <string name="call_log_details_error">発着信履歴のエントリーの詳細を得ることができません。</string>
+    <string name="error_service_disconnected">i\'m Watch Service への接続が切れました。</string>
+    <string name="notif_missedCallTitle">不在着信電話</string>
+    <string name="notif_missedCallsTitle">不在着信電話</string>
+    <string name="notif_missedCallsMsg">%s 不在着信電話</string>
+    <string name="notif_missedCallTicker">不在着信電話の発信者 %s</string>
+    <string name="clear_log_confirm">発着信履歴を本当にクリアしていいですか?</string>
+    <string name="ack_all_log_confirm">すべての発着信履歴を読んだものみなして本当にいいですか?</string>
+    <string name="call_log_entry_mark_read">読んだものとしてマーク</string>
+    <string name="call_log_entry_call">電話</string>
+    <string name="call_log_entry_remove">履歴から削除</string>
+    <string name="unknown">見知らぬ発信者</string>
+    <string name="private_num">私用の番号</string>
+    <string name="call_error">電話を開始することができません。</string>
+    <string name="empty_message">電話着信の記録が空です</string>
+</resources>

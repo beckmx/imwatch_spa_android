@@ -1,0 +1,18 @@
+Filesystem           1K-blocks      Used Available Use% Mounted on
+tmpfs                    62372        16     62356   0% /dev
+tmpfs                     4096         0      4096   0% /sqlite_stmt_journals
+/dev/block/mmcblk0p5     79327     64032     15295  81% /system
+/dev/block/mmcblk0p6    297485     70102    227383  24% /rw
+/dev/block/mmcblk0p6    297485     70102    227383  24% /cache
+/dev/block/mmcblk0p6    297485     70102    227383  24% /data
+
+rootfs on / type rootfs (rw)
+tmpfs on /dev type tmpfs (rw,relatime,mode=755)
+devpts on /dev/pts type devpts (rw,relatime,mode=600)
+proc on /proc type proc (rw,relatime)
+sysfs on /sys type sysfs (rw,relatime)
+tmpfs on /sqlite_stmt_journals type tmpfs (rw,relatime,size=4096k)
+/dev/block/mmcblk0p5 on /system type ext3 (rw,relatime,errors=continue,barrier=0,data=writeback)
+/dev/block/mmcblk0p6 on /rw type ext3 (rw,nosuid,nodev,relatime,errors=continue,barrier=0,data=writeback)
+/dev/block/mmcblk0p6 on /cache type ext3 (rw,nosuid,nodev,relatime,errors=continue,barrier=0,data=writeback)
+/dev/block/mmcblk0p6 on /data type ext3 (rw,nosuid,nodev,relatime,errors=continue,barrier=0,data=writeback)

@@ -1,0 +1,25 @@
+cat: can't open '/proc/swaps': No such file or directory
+
+[1;36mloop0[0m    [1;36mloop2[0m    [1;36mloop4[0m    [1;36mloop6[0m    [1;36mmmcblk0[0m  [1;36mram1[0m     [1;36mram3[0m
+[1;36mloop1[0m    [1;36mloop3[0m    [1;36mloop5[0m    [1;36mloop7[0m    [1;36mram0[0m     [1;36mram2[0m
+
+nodev	sysfs
+nodev	rootfs
+nodev	bdev
+nodev	proc
+nodev	tmpfs
+nodev	binfmt_misc
+nodev	sockfs
+nodev	pipefs
+nodev	anon_inodefs
+nodev	rpc_pipefs
+nodev	devpts
+	ext3
+	ext2
+nodev	ramfs
+	vfat
+	msdos
+nodev	nfs
+nodev	mqueue
+nodev	oprofilefs
+

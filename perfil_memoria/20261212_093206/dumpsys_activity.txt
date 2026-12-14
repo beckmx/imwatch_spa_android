@@ -1,0 +1,501 @@
+Currently running services:
+  activity
+-------------------------------------------------------------------------------
+DUMP OF SERVICE activity:
+Activities in Current Activity Manager State:
+  * TaskRecord{43a668c0 #2 A it.imwatch.launcher.bertha}
+    clearOnBackground=true numActivities=1 rootWasReset=true
+    affinity=it.imwatch.launcher.bertha
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10200000 cmp=it.imwatch.launcher.bertha/.LauncherActivity}
+    realActivity=it.imwatch.launcher.bertha/.LauncherActivity
+    lastActiveTime=74212891 (inactive for 13147s)
+    * Hist #0: HistoryRecord{439bf9e8 it.imwatch.launcher.bertha/.LauncherActivity}
+        packageName=it.imwatch.launcher.bertha processName=android.process.acore
+        launchedFromUid=0 app=ProcessRecord{43a768c8 1876:android.process.acore/10028}
+        Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000000 cmp=it.imwatch.launcher.bertha/.LauncherActivity }
+        frontOfTask=true task=TaskRecord{43a668c0 #2 A it.imwatch.launcher.bertha}
+        taskAffinity=it.imwatch.launcher.bertha
+        realActivity=it.imwatch.launcher.bertha/.LauncherActivity
+        base=/system/app/it.imwatch.launcher.bertha.apk/system/app/it.imwatch.launcher.bertha.apk data=/data/data/it.imwatch.launcher.bertha
+        labelRes=0x7f0a000f icon=0x7f020006 theme=0x7f09000e
+        stateNotNeeded=true componentSpecified=false isHomeActivity=true
+        configuration={ scale=1.0 imsi=0/0 loc=en_US touch=3 keys=1/1/2 nav=1 orien=2 layout=17}
+        launchFailed=false haveState=false icicle=null
+        state=RESUMED stopped=false delayedResume=false finishing=false
+        keysPaused=false inHistory=true persistent=false launchMode=2
+        fullscreen=true visible=true frozenBeforeDestroy=false thumbnailNeeded=false idle=true
+        waitingVisible=false nowVisible=true
+        connections=[ConnectionRecord{43a1aca8 it.kynetics.imwatch.iws/.ImWatchService:@439f5668}]
+ 
+  Running activities (most recent first):
+    TaskRecord{43a668c0 #2 A it.imwatch.launcher.bertha}
+      Run #0: HistoryRecord{439bf9e8 it.imwatch.launcher.bertha/.LauncherActivity}
+ 
+  mPausingActivity: null
+  mResumedActivity: HistoryRecord{439bf9e8 it.imwatch.launcher.bertha/.LauncherActivity}
+  mFocusedActivity: HistoryRecord{439bf9e8 it.imwatch.launcher.bertha/.LauncherActivity}
+  mLastPausedActivity: HistoryRecord{43aef258 in.wptrafficanalyzer.viewpagerdemo/.MainActivity}
+ 
+Recent tasks in Current Activity Manager State:
+  * Recent #0: TaskRecord{43afc060 #34 A in.wptrafficanalyzer.viewpagerdemo}
+    affinity=in.wptrafficanalyzer.viewpagerdemo
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=in.wptrafficanalyzer.viewpagerdemo/.MainActivity}
+    realActivity=in.wptrafficanalyzer.viewpagerdemo/.MainActivity
+    lastActiveTime=74212836 (inactive for 13147s)
+  * Recent #1: TaskRecord{43ae5060 #33 A mx.consultware.suitch}
+    affinity=mx.consultware.suitch
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=mx.consultware.suitch/.MainActivity}
+    realActivity=mx.consultware.suitch/.MainActivity
+    lastActiveTime=74187476 (inactive for 13173s)
+  * Recent #2: TaskRecord{43a34f70 #32 A com.example.android.gestures.demo}
+    affinity=com.example.android.gestures.demo
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=com.example.android.gestures.demo/.GesturesActivity}
+    realActivity=com.example.android.gestures.demo/.GesturesActivity
+    lastActiveTime=74129787 (inactive for 13230s)
+  * Recent #3: TaskRecord{43aa52f8 #31 A com.example.android.gestures.demo.list}
+    affinity=com.example.android.gestures.demo.list
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=com.example.android.gestures.demo.list/.GesturesListActivity}
+    realActivity=com.example.android.gestures.demo.list/.GesturesListActivity
+    lastActiveTime=74120868 (inactive for 13239s)
+  * Recent #4: TaskRecord{43b3d8f8 #30 A it.kynetics.imwatch.settings}
+    affinity=it.kynetics.imwatch.settings
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.kynetics.imwatch.settings/.SettingsActivity}
+    realActivity=it.kynetics.imwatch.settings/.SettingsActivity
+    lastActiveTime=74036584 (inactive for 13324s)
+  * Recent #5: TaskRecord{43ab5868 #29 A org.nf.sideloadmanager}
+    affinity=org.nf.sideloadmanager
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=org.nf.sideloadmanager/.MainActivity}
+    realActivity=org.nf.sideloadmanager/.MainActivity
+    lastActiveTime=74020660 (inactive for 13340s)
+  * Recent #6: TaskRecord{43aee328 #27 A it.kynetics.imwatch.watch}
+    affinity=it.kynetics.imwatch.watch
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.kynetics.imwatch.watch/.WatchActivity}
+    realActivity=it.kynetics.imwatch.watch/.WatchActivity
+    lastActiveTime=73819956 (inactive for 13540s)
+  * Recent #7: TaskRecord{43a74bf8 #26 A android}
+    affinity=android
+    intent={flg=0x800000 cmp=android/com.android.internal.app.UsbStorageActivity}
+    realActivity=android/com.android.internal.app.UsbStorageActivity
+    lastActiveTime=37787172 (inactive for 49573s)
+  * Recent #8: TaskRecord{43a72f00 #23 A it.kynetics.imwatch.weather}
+    affinity=it.kynetics.imwatch.weather
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.kynetics.imwatch.weather/.WeatherActivity}
+    realActivity=it.kynetics.imwatch.weather/.WeatherActivity
+    lastActiveTime=7223008 (inactive for 80137s)
+  * Recent #9: TaskRecord{43b007b0 #21 A it.imwatch.torch}
+    affinity=it.imwatch.torch
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.imwatch.torch/.TorchActivity}
+    realActivity=it.imwatch.torch/.TorchActivity
+    lastActiveTime=7202128 (inactive for 80158s)
+  * Recent #10: TaskRecord{43aad718 #20 A it.imwatch.tuner}
+    affinity=it.imwatch.tuner
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.imwatch.tuner/.TunerActivity}
+    realActivity=it.imwatch.tuner/.TunerActivity
+    lastActiveTime=7187677 (inactive for 80173s)
+  * Recent #11: TaskRecord{43ac60f0 #19 A it.imwatch.compass}
+    affinity=it.imwatch.compass
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.imwatch.compass/.CompassActivity}
+    realActivity=it.imwatch.compass/.CompassActivity
+    lastActiveTime=6870301 (inactive for 80490s)
+  * Recent #12: TaskRecord{43ae3b30 #17 A it.kynetics.imwatch.appointments}
+    affinity=it.kynetics.imwatch.appointments
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.kynetics.imwatch.appointments/.MainActivity}
+    realActivity=it.kynetics.imwatch.appointments/.MainActivity
+    lastActiveTime=6683820 (inactive for 80677s)
+  * Recent #13: TaskRecord{43a1b460 #16 A it.imwatch.phone.tardis}
+    affinity=it.imwatch.phone.tardis
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.imwatch.phone.tardis/.ContactsProxyActivity}
+    realActivity=it.imwatch.phone.tardis/.ContactsProxyActivity
+    lastActiveTime=6674902 (inactive for 80685s)
+  * Recent #14: TaskRecord{43aada58 #15 A mx.consultware.watcht}
+    affinity=mx.consultware.watcht
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=mx.consultware.watcht/mx.consultware.WatchtActivity}
+    realActivity=mx.consultware.watcht/mx.consultware.WatchtActivity
+    lastActiveTime=6660830 (inactive for 80700s)
+  * Recent #15: TaskRecord{43af40c0 #11 A it.kynetics.imwatch.email}
+    affinity=it.kynetics.imwatch.email
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.kynetics.imwatch.email/.EmailActivity}
+    realActivity=it.kynetics.imwatch.email/.EmailActivity
+    lastActiveTime=5834249 (inactive for 81526s)
+  * Recent #16: TaskRecord{43b10e08 #8 I com.android.settings/.DevelopmentSettings}
+    clearOnBackground=false numActivities=0 rootWasReset=true
+    intent={act=android.settings.APPLICATION_DEVELOPMENT_SETTINGS flg=0x10200000 cmp=com.android.settings/.DevelopmentSettings}
+    realActivity=com.android.settings/.DevelopmentSettings
+    lastActiveTime=4798616 (inactive for 82562s)
+  * Recent #17: TaskRecord{43a87ff0 #4 A it.kynetics.imwatch.images}
+    affinity=it.kynetics.imwatch.images
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x14000000 cmp=it.kynetics.imwatch.images/.ImagesActivity}
+    realActivity=it.kynetics.imwatch.images/.ImagesActivity
+    lastActiveTime=930316 (inactive for 86430s)
+  * Recent #18: TaskRecord{43a668c0 #2 A it.imwatch.launcher.bertha}
+    clearOnBackground=true numActivities=1 rootWasReset=true
+    affinity=it.imwatch.launcher.bertha
+    intent={act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10200000 cmp=it.imwatch.launcher.bertha/.LauncherActivity}
+    realActivity=it.imwatch.launcher.bertha/.LauncherActivity
+    lastActiveTime=74212891 (inactive for 13148s)
+ 
+  mCurTask: 34
+ 
+Processes in Current Activity Manager State:
+  All known processes:
+  *APP* UID 1000 ProcessRecord{43a38b28 1884:it.kynetics.imwatch.iws/1000}
+    dir=/system/app/it.kynetics.imwatch.iws.apk publicDir=/system/app/it.kynetics.imwatch.iws.apk data=/data/data/it.kynetics.imwatch.iws
+    packageList=[it.kynetics.imwatch.iws]
+    thread=android.app.ApplicationThreadProxy@439a7f38 curReceiver=null
+    pid=1884 starting=false lastPss=4505600
+    oom: max=15 hidden=7 curRaw=0 setRaw=0 cur=0 set=0
+    curSchedGroup=0 setSchedGroup=0
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    services=[ServiceRecord{43a5b440 it.kynetics.imwatch.iws/.ImWatchService}, ServiceRecord{43a8e418 it.kynetics.imwatch.iws/.wakeagent.TetheringConnectionService}, ServiceRecord{43a17f48 it.kynetics.imwatch.iws/.shutdown.AutomaticShutdownService}]
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43afd1b0 1884 it.kynetics.imwatch.iws/1000 remote:43afcf80}, ReceiverList{43a63320 1884 it.kynetics.imwatch.iws/1000 remote:43953ec0}, ReceiverList{439a2f08 1884 it.kynetics.imwatch.iws/1000 remote:439d0ec8}, ReceiverList{43a014a8 1884 it.kynetics.imwatch.iws/1000 remote:4394dde8}]
+  *APP* UID 10002 ProcessRecord{43a19d30 1908:android.process.acore/10002}
+    dir=/system/app/ContactsProvider.apk publicDir=/system/app/ContactsProvider.apk data=/data/data/com.android.providers.contacts
+    packageList=[com.android.providers.userdictionary, com.android.providers.applications, com.android.providers.contacts, com.android.googlesearch]
+    thread=android.app.ApplicationThreadProxy@43a2fb88 curReceiver=null
+    pid=1908 starting=false lastPss=3147776
+    oom: max=15 hidden=8 curRaw=0 setRaw=0 cur=0 set=0
+    curSchedGroup=0 setSchedGroup=0
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    pubProviders={com.android.googlesearch.SuggestionProvider=ContentProviderRecord{43a336e8 com.android.googlesearch.SuggestionProvider}, com.android.providers.applications.ApplicationsProvider=ContentProviderRecord{43a2f6d0 com.android.providers.applications.ApplicationsProvider}, com.android.providers.contacts.ContactsProvider=ContentProviderRecord{4396e8d0 com.android.providers.contacts.ContactsProvider}, com.android.providers.userdictionary.UserDictionaryProvider=ContentProviderRecord{43a495d0 com.android.providers.userdictionary.UserDictionaryProvider}}
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43a29960 1908 android.process.acore/10002 remote:43a0c0f0}, ReceiverList{4396be80 1908 android.process.acore/10002 remote:43a1e100}, ReceiverList{439c2160 1908 android.process.acore/10002 remote:4394ea60}]
+  *APP* UID 10028 ProcessRecord{43a768c8 1876:android.process.acore/10028}
+    dir=/system/app/it.imwatch.launcher.bertha.apk publicDir=/system/app/it.imwatch.launcher.bertha.apk data=/data/data/it.imwatch.launcher.bertha
+    packageList=[it.imwatch.launcher.bertha]
+    thread=android.app.ApplicationThreadProxy@43a43370 curReceiver=null
+    pid=1876 starting=false lastPss=7255040
+    oom: max=15 hidden=7 curRaw=0 setRaw=0 cur=0 set=0
+    curSchedGroup=0 setSchedGroup=0
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    activities=[HistoryRecord{439bf9e8 it.imwatch.launcher.bertha/.LauncherActivity}]
+    connections=[ConnectionRecord{43a1aca8 it.kynetics.imwatch.iws/.ImWatchService:@439f5668}]
+    conProviders=[ContentProviderRecord{4396e8d0 com.android.providers.contacts.ContactsProvider}, ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43a3e330 1876 android.process.acore/10028 remote:4399dd60}, ReceiverList{439e6850 1876 android.process.acore/10028 remote:4398cbe8}, ReceiverList{4397df00 1876 android.process.acore/10028 remote:439498f8}, ReceiverList{43a0a280 1876 android.process.acore/10028 remote:4396fa50}, ReceiverList{43a2d638 1876 android.process.acore/10028 remote:43a55d40}]
+  *APP* UID 10003 ProcessRecord{43a7faa8 2314:it.kynetics.imwatch.watch/10003}
+    dir=/system/app/it.kynetics.imwatch.watch.apk publicDir=/system/app/it.kynetics.imwatch.watch.apk data=/data/data/it.kynetics.imwatch.watch
+    packageList=[it.kynetics.imwatch.watch]
+    thread=android.app.ApplicationThreadProxy@43a889f8 curReceiver=null
+    pid=2314 starting=false lastPss=2342912
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    receivers=[ReceiverList{43a93bb0 2314 it.kynetics.imwatch.watch/10003 remote:43ad99c0}]
+  *APP* UID 10026 ProcessRecord{43afe560 7065:it.imwatch.compass/10026}
+    dir=/system/app/it.imwatch.compass.apk publicDir=/system/app/it.imwatch.compass.apk data=/data/data/it.imwatch.compass
+    packageList=[it.imwatch.compass]
+    thread=android.app.ApplicationThreadProxy@4396fb40 curReceiver=null
+    pid=7065 starting=false lastPss=2662400
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43ad2a88 7065 it.imwatch.compass/10026 remote:43a57940}]
+  *APP* UID 10040 ProcessRecord{43b003a0 7007:mx.consultware.watcht/10040}
+    dir=/data/app/mx.consultware.watcht.apk publicDir=/data/app/mx.consultware.watcht.apk data=/data/data/mx.consultware.watcht
+    packageList=[mx.consultware.watcht]
+    thread=android.app.ApplicationThreadProxy@43a883a8 curReceiver=null
+    pid=7007 starting=false lastPss=2697216
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43af8bf0 7007 mx.consultware.watcht/10040 remote:43a7c8a0}]
+  *APP* UID 10014 ProcessRecord{43afa9a0 7035:it.imwatch.phone.tardis/10014}
+    dir=/system/app/it.imwatch.phone.tardis.apk publicDir=/system/app/it.imwatch.phone.tardis.apk data=/data/data/it.imwatch.phone.tardis
+    packageList=[it.imwatch.phone.tardis]
+    thread=android.app.ApplicationThreadProxy@4395e918 curReceiver=null
+    pid=7035 starting=false lastPss=3588096
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    receivers=[ReceiverList{43a461a0 7035 it.imwatch.phone.tardis/10014 remote:43a272a8}]
+  *APP* UID 10044 ProcessRecord{43ae4308 9127:in.wptrafficanalyzer.viewpagerdemo/10044}
+    dir=/data/app/in.wptrafficanalyzer.viewpagerdemo.apk publicDir=/data/app/in.wptrafficanalyzer.viewpagerdemo.apk data=/data/data/in.wptrafficanalyzer.viewpagerdemo
+    packageList=[in.wptrafficanalyzer.viewpagerdemo]
+    thread=android.app.ApplicationThreadProxy@43b0fe68 curReceiver=null
+    pid=9127 starting=false lastPss=2848768
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    receivers=[ReceiverList{43b38910 9127 in.wptrafficanalyzer.viewpagerdemo/10044 remote:43b386e0}]
+  *APP* UID 1000 ProcessRecord{43a8ef80 2005:it.imwatch.bluetooth.api/1000}
+    dir=/system/app/it.imwatch.bluetooth.api.apk publicDir=/system/app/it.imwatch.bluetooth.api.apk data=/data/data/it.imwatch.bluetooth.api
+    packageList=[it.imwatch.bluetooth.api]
+    thread=android.app.ApplicationThreadProxy@43a90320 curReceiver=null
+    pid=2005 starting=false lastPss=1998848
+    oom: max=15 hidden=7 curRaw=7 setRaw=7 cur=7 set=7
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    services=[ServiceRecord{43a91ae8 it.imwatch.bluetooth.api/.service.BluetoothApiService}]
+  *APP* UID 10043 ProcessRecord{43b43fc0 9028:com.example.android.gestures.demo.list/10043}
+    dir=/data/app/com.example.android.gestures.demo.list.apk publicDir=/data/app/com.example.android.gestures.demo.list.apk data=/data/data/com.example.android.gestures.demo.list
+    packageList=[com.example.android.gestures.demo.list]
+    thread=android.app.ApplicationThreadProxy@43af0c20 curReceiver=null
+    pid=9028 starting=false lastPss=2266112
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    receivers=[ReceiverList{43aeada0 9028 com.example.android.gestures.demo.list/10043 remote:4395c720}]
+  *APP* UID 10002 ProcessRecord{43a36f28 1927:com.android.inputmethod.latin/10002}
+    dir=/system/app/LatinIME.apk publicDir=/system/app/LatinIME.apk data=/data/data/com.android.inputmethod.latin
+    packageList=[com.android.inputmethod.latin]
+    thread=android.app.ApplicationThreadProxy@43a2b5b8 curReceiver=null
+    pid=1927 starting=false lastPss=2870272
+    oom: max=15 hidden=8 curRaw=1 setRaw=1 cur=1 set=1
+    curSchedGroup=0 setSchedGroup=0
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    services=[ServiceRecord{439e8230 com.android.inputmethod.latin/.LatinIME}]
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43ad9670 1927 com.android.inputmethod.latin/10002 remote:43ad9508}]
+  *APP* UID 10020 ProcessRecord{43a5bde8 6658:it.kynetics.imwatch.volumes/10020}
+    dir=/system/app/it.kynetics.imwatch.volumes.apk publicDir=/system/app/it.kynetics.imwatch.volumes.apk data=/data/data/it.kynetics.imwatch.volumes
+    packageList=[it.kynetics.imwatch.volumes]
+    thread=android.app.ApplicationThreadProxy@43aaf310 curReceiver=null
+    pid=6658 starting=false lastPss=2247680
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    receivers=[ReceiverList{43ac6b00 6658 it.kynetics.imwatch.volumes/10020 remote:43a70f70}]
+  *APP* UID 10042 ProcessRecord{43af4100 9046:com.example.android.gestures.demo/10042}
+    dir=/data/app/com.example.android.gestures.demo.apk publicDir=/data/app/com.example.android.gestures.demo.apk data=/data/data/com.example.android.gestures.demo
+    packageList=[com.example.android.gestures.demo]
+    thread=android.app.ApplicationThreadProxy@439d89e0 curReceiver=null
+    pid=9046 starting=false lastPss=2171904
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    receivers=[ReceiverList{43aae548 9046 com.example.android.gestures.demo/10042 remote:439cca50}]
+  *APP* UID 10021 ProcessRecord{43adbcd0 6216:it.kynetics.imwatch.email/10021}
+    class=it.kynetics.imwatch.email.EmailApplication
+    dir=/system/app/it.kynetics.imwatch.email.apk publicDir=/system/app/it.kynetics.imwatch.email.apk data=/data/data/it.kynetics.imwatch.email
+    packageList=[it.kynetics.imwatch.email]
+    thread=android.app.ApplicationThreadProxy@439e12d0 curReceiver=null
+    pid=6216 starting=false lastPss=3657728
+    oom: max=15 hidden=7 curRaw=14 setRaw=14 cur=14 set=14
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    pubProviders={it.kynetics.imwatch.email.contentprovider.EmailContentProvider=ContentProviderRecord{43a43980 it.kynetics.imwatch.email.contentprovider.EmailContentProvider}}
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43a945d0 6216 it.kynetics.imwatch.email/10021 remote:4399e130}]
+  *APP* UID 1000 ProcessRecord{43a7bc90 1997:it.kynetics.imwatch.imagent/1000}
+    dir=/system/app/it.kynetics.imwatch.imagent.apk publicDir=/system/app/it.kynetics.imwatch.imagent.apk data=/data/data/it.kynetics.imwatch.imagent
+    packageList=[it.kynetics.imwatch.imagent]
+    thread=android.app.ApplicationThreadProxy@43a580f8 curReceiver=null
+    pid=1997 starting=false lastPss=1856512
+    oom: max=15 hidden=8 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+  *APP* UID 10012 ProcessRecord{43a80ec8 1950:it.imwatch.alarmclock/10012}
+    dir=/system/app/it.imwatch.alarmclock.apk publicDir=/system/app/it.imwatch.alarmclock.apk data=/data/data/it.imwatch.alarmclock
+    packageList=[it.imwatch.alarmclock]
+    thread=android.app.ApplicationThreadProxy@43a7f988 curReceiver=null
+    pid=1950 starting=false lastPss=1910784
+    oom: max=15 hidden=7 curRaw=14 setRaw=14 cur=14 set=14
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    pubProviders={it.imwatch.alarmclock.AlarmProvider=ContentProviderRecord{439aa608 it.imwatch.alarmclock.AlarmProvider}}
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+  *APP* UID 10036 ProcessRecord{43b34da8 8911:org.nf.sideloadmanager/10036}
+    dir=/data/app/org.nf.sideloadmanager.apk publicDir=/data/app/org.nf.sideloadmanager.apk data=/data/data/org.nf.sideloadmanager
+    packageList=[org.nf.sideloadmanager]
+    thread=android.app.ApplicationThreadProxy@43af28a0 curReceiver=null
+    pid=8911 starting=false lastPss=2297856
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43aa6908 8911 org.nf.sideloadmanager/10036 remote:43aa66d8}]
+  *APP* UID 10011 ProcessRecord{43a5c5f0 1941:android.process.media/10011}
+    dir=/system/app/MediaProvider.apk publicDir=/system/app/MediaProvider.apk data=/data/data/com.android.providers.media
+    packageList=[com.android.providers.downloads, com.android.providers.drm, com.android.providers.media]
+    thread=android.app.ApplicationThreadProxy@43a454b0 curReceiver=null
+    pid=1941 starting=false lastPss=2419712
+    oom: max=15 hidden=7 curRaw=14 setRaw=14 cur=14 set=14
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    pubProviders={com.android.providers.media.MediaProvider=ContentProviderRecord{43a98d68 com.android.providers.media.MediaProvider}, com.android.providers.downloads.DownloadProvider=ContentProviderRecord{43a98b38 com.android.providers.downloads.DownloadProvider}, com.android.providers.drm.DrmProvider=ContentProviderRecord{43a98c50 com.android.providers.drm.DrmProvider}}
+    receivers=[ReceiverList{43a46fe0 1941 android.process.media/10011 remote:43a85588}]
+  *APP* UID 10019 ProcessRecord{43a6cff8 1961:com.android.calendar/10019}
+    dir=/system/app/CalendarProvider.apk publicDir=/system/app/CalendarProvider.apk data=/data/data/com.android.providers.calendar
+    packageList=[com.android.providers.calendar]
+    thread=android.app.ApplicationThreadProxy@43995ae0 curReceiver=null
+    pid=1961 starting=false lastPss=2251776
+    oom: max=15 hidden=7 curRaw=14 setRaw=14 cur=14 set=14
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    pubProviders={com.android.providers.calendar.CalendarProvider=ContentProviderRecord{43a621a8 com.android.providers.calendar.CalendarProvider}}
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{439fe6f0 1961 com.android.calendar/10019 remote:43990378}, ReceiverList{43a6eed8 1961 com.android.calendar/10019 remote:43982c50}]
+  *PERS* UID 1000 ProcessRecord{43a41c30 1829:system/1000}
+    dir=/system/framework/framework-res.apk publicDir=/system/framework/framework-res.apk data=/data/system
+    packageList=[com.android.providers.settings, android]
+    thread=android.app.ActivityThread$ApplicationThread@43964b30 curReceiver=null
+    pid=1829 starting=false lastPss=0
+    oom: max=-16 hidden=7 curRaw=-16 setRaw=-100 cur=-16 set=-100
+    curSchedGroup=0 setSchedGroup=0
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=true removed=false persistentActivities=0
+    connections=[ConnectionRecord{43a17e58 com.android.inputmethod.latin/.LatinIME:@43a4e2d8}]
+    pubProviders={com.android.providers.settings.SettingsProvider=ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}}
+    receivers=[ReceiverList{43a82180 1829 system/1000 local:43a81fd8}, ReceiverList{439f6400 1829 system/1000 local:439df418}, ReceiverList{43af39c8 1829 system/1000 local:43af3468}, ReceiverList{43a67d88 1829 system/1000 local:43a67a50}, ReceiverList{43a23148 1829 system/1000 local:43a22fe8}, ReceiverList{43a22190 1829 system/1000 local:4399f1d0}, ReceiverList{439ec250 1829 system/1000 local:43a0f2b0}, ReceiverList{43955d50 1829 system/1000 local:43a05710}, ReceiverList{439a8d58 1829 system/1000 local:439e87b0}, ReceiverList{439e7c58 1829 system/1000 local:439b69b8}, ReceiverList{43a55f98 1829 system/1000 local:43a55e58}, ReceiverList{43a4c760 1829 system/1000 local:43a4c630}, ReceiverList{439e6fe0 1829 system/1000 local:43996308}, ReceiverList{439f5ea0 1829 system/1000 local:439cd380}, ReceiverList{43a48fa0 1829 system/1000 local:43a48e50}, ReceiverList{43a0b268 1829 system/1000 local:43a1d0f0}, ReceiverList{439f1ca8 1829 system/1000 local:439facb0}, ReceiverList{43a199a8 1829 system/1000 local:43a10390}, ReceiverList{43a23968 1829 system/1000 local:43a23808}, ReceiverList{439f9130 1829 system/1000 local:439e4dd8}, ReceiverList{43a63ab0 1829 system/1000 local:4399e3a8}, ReceiverList{43a56470 1829 system/1000 local:43a56330}, ReceiverList{43a21f70 1829 system/1000 local:43a21e10}, ReceiverList{43a48270 1829 system/1000 local:43a48100}, ReceiverList{43a41fb8 1829 system/1000 local:43959b58}, ReceiverList{43a4b038 1829 system/1000 local:43a4ad78}, ReceiverList{43962378 1829 system/1000 local:4395fc70}, ReceiverList{43a1ba78 1829 system/1000 local:43a2aa58}, ReceiverList{43a2d878 1829 system/1000 local:43a39070}, ReceiverList{439583f8 1829 system/1000 local:43977cf8}, ReceiverList{43a1d878 1829 system/1000 local:43a1d728}]
+  *APP* UID 10018 ProcessRecord{43a1c5f0 1890:it.kynetics.imwatch.weather/10018}
+    dir=/system/app/it.kynetics.imwatch.weather.apk publicDir=/system/app/it.kynetics.imwatch.weather.apk data=/data/data/it.kynetics.imwatch.weather
+    packageList=[it.kynetics.imwatch.weather]
+    thread=android.app.ApplicationThreadProxy@4396d860 curReceiver=null
+    pid=1890 starting=false lastPss=3035136
+    oom: max=15 hidden=7 curRaw=14 setRaw=14 cur=14 set=14
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    pubProviders={it.kynetics.imwatch.weather.contentprovider.WeatherContentProvider=ContentProviderRecord{439a9a48 it.kynetics.imwatch.weather.contentprovider.WeatherContentProvider}}
+    receivers=[ReceiverList{43aacfe0 1890 it.kynetics.imwatch.weather/10018 remote:43aacdc0}]
+  *APP* UID 10033 ProcessRecord{43b1c600 7510:it.imwatch.tuner/10033}
+    dir=/data/app/it.imwatch.tuner.apk publicDir=/data/app/it.imwatch.tuner.apk data=/data/data/it.imwatch.tuner
+    packageList=[it.imwatch.tuner]
+    thread=android.app.ApplicationThreadProxy@43a345d0 curReceiver=null
+    pid=7510 starting=false lastPss=2918400
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{439ce278 7510 it.imwatch.tuner/10033 remote:43a45d40}]
+  *APP* UID 10037 ProcessRecord{43adeb60 7567:it.imwatch.torch/10037}
+    dir=/data/app/it.imwatch.torch.apk publicDir=/data/app/it.imwatch.torch.apk data=/data/data/it.imwatch.torch
+    packageList=[it.imwatch.torch]
+    thread=android.app.ApplicationThreadProxy@43a89058 curReceiver=null
+    pid=7567 starting=false lastPss=2023424
+    oom: max=15 hidden=7 curRaw=15 setRaw=15 cur=15 set=15
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43aa42e8 7567 it.imwatch.torch/10037 remote:43a99020}]
+  *APP* UID 10022 ProcessRecord{43a71238 1987:it.kynetics.imwatch.appointments/10022}
+    dir=/system/app/it.kynetics.imwatch.appointments.apk publicDir=/system/app/it.kynetics.imwatch.appointments.apk data=/data/data/it.kynetics.imwatch.appointments
+    packageList=[it.kynetics.imwatch.appointments]
+    thread=android.app.ApplicationThreadProxy@439472e8 curReceiver=null
+    pid=1987 starting=false lastPss=2879488
+    oom: max=15 hidden=7 curRaw=14 setRaw=14 cur=14 set=14
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    pubProviders={it.kynetics.imwatch.appointments.contentprovider.AppointmentsContentProvider=ContentProviderRecord{43a7e420 it.kynetics.imwatch.appointments.contentprovider.AppointmentsContentProvider}}
+    receivers=[ReceiverList{43ae5368 1987 it.kynetics.imwatch.appointments/10022 remote:43ae5138}]
+  *APP* UID 10025 ProcessRecord{43a7aba8 2400:it.kynetics.imwatch.images/10025}
+    dir=/system/app/it.kynetics.imwatch.images.apk publicDir=/system/app/it.kynetics.imwatch.images.apk data=/data/data/it.kynetics.imwatch.images
+    packageList=[it.kynetics.imwatch.images]
+    thread=android.app.ApplicationThreadProxy@43ad78c8 curReceiver=null
+    pid=2400 starting=false lastPss=3341312
+    oom: max=15 hidden=7 curRaw=14 setRaw=14 cur=14 set=14
+    curSchedGroup=1 setSchedGroup=1
+    setIsForeground=false foregroundServices=false forcingToForeground=null
+    persistent=false removed=false persistentActivities=0
+    pubProviders={it.kynetics.imwatch.images.contentprovider.ImagesContentProvider=ContentProviderRecord{43ad79e8 it.kynetics.imwatch.images.contentprovider.ImagesContentProvider}}
+    conProviders=[ContentProviderRecord{439852a8 com.android.providers.settings.SettingsProvider}]
+    receivers=[ReceiverList{43a7ed68 2400 it.kynetics.imwatch.images/10025 remote:43a7eb38}]
+ 
+  Running processes (most recent first):
+    App  #24: adj=  14/1 ProcessRecord{43a6cff8 1961:com.android.calendar/10019} (pub-providers)
+    App  #23: adj=   0/0 ProcessRecord{43a768c8 1876:android.process.acore/10028} (top-activity)
+    App  #22: adj=  15/1 ProcessRecord{43ae4308 9127:in.wptrafficanalyzer.viewpagerdemo/10044} (empty)
+    App  #21: adj=  15/1 ProcessRecord{43af4100 9046:com.example.android.gestures.demo/10042} (empty)
+    App  #20: adj=  15/1 ProcessRecord{43b43fc0 9028:com.example.android.gestures.demo.list/10043} (empty)
+    App  #19: adj=  15/1 ProcessRecord{43b34da8 8911:org.nf.sideloadmanager/10036} (empty)
+    App  #18: adj=  15/1 ProcessRecord{43a7faa8 2314:it.kynetics.imwatch.watch/10003} (empty)
+    PERS #17: adj=-100/0 ProcessRecord{43a41c30 1829:system/1000} (fixed)
+    App  #16: adj=  14/1 ProcessRecord{43a1c5f0 1890:it.kynetics.imwatch.weather/10018} (pub-providers)
+    App  #15: adj=  15/1 ProcessRecord{43adeb60 7567:it.imwatch.torch/10037} (empty)
+    App  #14: adj=  15/1 ProcessRecord{43b1c600 7510:it.imwatch.tuner/10033} (empty)
+    App  #13: adj=  15/1 ProcessRecord{43afe560 7065:it.imwatch.compass/10026} (empty)
+    App  #12: adj=  14/1 ProcessRecord{43a71238 1987:it.kynetics.imwatch.appointments/10022} (pub-providers)
+    App  #11: adj=  15/1 ProcessRecord{43afa9a0 7035:it.imwatch.phone.tardis/10014} (empty)
+    App  #10: adj=  15/1 ProcessRecord{43b003a0 7007:mx.consultware.watcht/10040} (empty)
+    App  # 9: adj=  14/1 ProcessRecord{43a80ec8 1950:it.imwatch.alarmclock/10012} (pub-providers)
+    App  # 8: adj=   0/0 ProcessRecord{43a38b28 1884:it.kynetics.imwatch.iws/1000} (service)
+              it.kynetics.imwatch.iws.ImWatchService used by HistoryRecord{439bf9e8 it.imwatch.launcher.bertha/.LauncherActivity}
+    App  # 7: adj=  15/1 ProcessRecord{43a5bde8 6658:it.kynetics.imwatch.volumes/10020} (empty)
+    App  # 6: adj=  14/1 ProcessRecord{43adbcd0 6216:it.kynetics.imwatch.email/10021} (pub-providers)
+    App  # 5: adj=  14/1 ProcessRecord{43a7aba8 2400:it.kynetics.imwatch.images/10025} (pub-providers)
+    App  # 4: adj=  14/1 ProcessRecord{43a5c5f0 1941:android.process.media/10011} (pub-providers)
+    App  # 3: adj=   7/1 ProcessRecord{43a8ef80 2005:it.imwatch.bluetooth.api/1000} (bg-services)
+    App  # 2: adj=  15/1 ProcessRecord{43a7bc90 1997:it.kynetics.imwatch.imagent/1000} (empty)
+    App  # 1: adj=   1/0 ProcessRecord{43a36f28 1927:com.android.inputmethod.latin/10002} (service)
+              com.android.inputmethod.latin.LatinIME used by ProcessRecord{43a41c30 1829:system/1000}
+    App  # 0: adj=   0/0 ProcessRecord{43a19d30 1908:android.process.acore/10002} (provider)
+              com.android.providers.contacts.ContactsProvider used by ProcessRecord{43a768c8 1876:android.process.acore/10028}
+ 
+  PID mappings:
+    PID #1829: ProcessRecord{43a41c30 1829:system/1000}
+    PID #1876: ProcessRecord{43a768c8 1876:android.process.acore/10028}
+    PID #1884: ProcessRecord{43a38b28 1884:it.kynetics.imwatch.iws/1000}
+    PID #1890: ProcessRecord{43a1c5f0 1890:it.kynetics.imwatch.weather/10018}
+    PID #1908: ProcessRecord{43a19d30 1908:android.process.acore/10002}
+    PID #1927: ProcessRecord{43a36f28 1927:com.android.inputmethod.latin/10002}
+    PID #1941: ProcessRecord{43a5c5f0 1941:android.process.media/10011}
+    PID #1950: ProcessRecord{43a80ec8 1950:it.imwatch.alarmclock/10012}
+    PID #1961: ProcessRecord{43a6cff8 1961:com.android.calendar/10019}
+    PID #1987: ProcessRecord{43a71238 1987:it.kynetics.imwatch.appointments/10022}
+    PID #1997: ProcessRecord{43a7bc90 1997:it.kynetics.imwatch.imagent/1000}
+    PID #2005: ProcessRecord{43a8ef80 2005:it.imwatch.bluetooth.api/1000}
+    PID #2314: ProcessRecord{43a7faa8 2314:it.kynetics.imwatch.watch/10003}
+    PID #2400: ProcessRecord{43a7aba8 2400:it.kynetics.imwatch.images/10025}
+    PID #6216: ProcessRecord{43adbcd0 6216:it.kynetics.imwatch.email/10021}
+    PID #6658: ProcessRecord{43a5bde8 6658:it.kynetics.imwatch.volumes/10020}
+    PID #7007: ProcessRecord{43b003a0 7007:mx.consultware.watcht/10040}
+    PID #7035: ProcessRecord{43afa9a0 7035:it.imwatch.phone.tardis/10014}
+    PID #7065: ProcessRecord{43afe560 7065:it.imwatch.compass/10026}
+    PID #7510: ProcessRecord{43b1c600 7510:it.imwatch.tuner/10033}
+    PID #7567: ProcessRecord{43adeb60 7567:it.imwatch.torch/10037}
+    PID #8911: ProcessRecord{43b34da8 8911:org.nf.sideloadmanager/10036}
+    PID #9028: ProcessRecord{43b43fc0 9028:com.example.android.gestures.demo.list/10043}
+    PID #9046: ProcessRecord{43af4100 9046:com.example.android.gestures.demo/10042}
+    PID #9127: ProcessRecord{43ae4308 9127:in.wptrafficanalyzer.viewpagerdemo/10044}
+ 
+  Processes that are waiting to GC:
+    Process ProcessRecord{43a768c8 1876:android.process.acore/10028}
+      lowMem=false, last gced=55500602 ms ago, last lowMwm=55500602 ms ago
+    Process ProcessRecord{43a19d30 1908:android.process.acore/10002}
+      lowMem=false, last gced=55497402 ms ago, last lowMwm=55497402 ms ago
+    Process ProcessRecord{43a38b28 1884:it.kynetics.imwatch.iws/1000}
+      lowMem=false, last gced=50462834 ms ago, last lowMwm=55499432 ms ago
+    Process ProcessRecord{43a6cff8 1961:com.android.calendar/10019}
+      lowMem=false, last gced=47821584 ms ago, last lowMwm=55490967 ms ago
+    Process ProcessRecord{43a7faa8 2314:it.kynetics.imwatch.watch/10003}
+      lowMem=false, last gced=47610788 ms ago, last lowMwm=55289654 ms ago
+    Process ProcessRecord{43a9ecd8 0:com.android.settings/1000}
+      lowMem=false, last gced=47556882 ms ago, last lowMwm=55245943 ms ago
+    Process ProcessRecord{43ae4738 0:it.kynetics.imwatch.settings/10015}
+      lowMem=false, last gced=47512881 ms ago, last lowMwm=55119084 ms ago
+    Process ProcessRecord{43b01c50 0:mx.consultware.suitch/10045}
+      lowMem=false, last gced=47411682 ms ago, last lowMwm=51432995 ms ago
+ 
+  Total persistent processes: 1
+  mHomeProcess: ProcessRecord{43a768c8 1876:android.process.acore/10028}
+  mConfiguration: { scale=1.0 imsi=0/0 loc=en_US touch=3 keys=1/1/2 nav=1 orien=2 layout=17}
+  mStartRunning=true mSystemReady=true mBooting=false mBooted=true mFactoryTest=0
+  mSleeping=false mShuttingDown=false
+  mGoingToSleep=WakeLock{43965eb8 held=false, refCount=0}
+  mLaunchingActivity=WakeLock{43966018 held=false, refCount=0}
+  mDebugApp=null/orig=null mDebugTransient=false mOrigWaitForDebugger=false
+  mAlwaysFinishActivities=false mController=null

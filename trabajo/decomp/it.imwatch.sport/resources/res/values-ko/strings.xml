@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">앱 구성</string>
+    <string name="application_configuration_dialog_message">사라진 앱 구성. i\'m Cloud 확인하기</string>
+    <string name="application_connection_dialog_title">앱 연결</string>
+    <string name="application_connection_dialog_message">인터넷이 연결되어 있지 않음</string>
+    <string name="service_disconnected">지금 통화를 할 수 없습니다. 잠시 후 다시 시도해 주십시오.</string>
+    <string name="emergency_call_dialog_number_for_display">비상 전화번호</string>
+    <string name="no_preferred_phone">선호되는 전화가 구성되지 않았습니다.</string>
+    <string name="no_preferred_phone_connected">전화가 연결되지 않았습니다.</string>
+    <string name="device_disconnected">Bluetooth 프로파일이 연결되지 않았습니다. 다시 시도하십시오.</string>
+    <string name="hfp_disconnected">Bluetooth 통화 프로파일이 연결되지 않았습니다. Bluetooth를 켜고 다시 시도해 주십시오.</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth가 꺼졌습니다</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth가 취소되었습니다. Bluetooth를 켜고 계속하시겠습니까?</string>
+    <string name="contact_service_disconnected">지금 연락처를 다운로드할 수 없습니다. 잠시 후 다시 시도해 주십시오.</string>
+    <string name="menu_settings">설정</string>
+    <string name="error_binding">Bluetooth 서비스 접속 중 오류 발생</string>
+    <string name="ask_turn_on_bt">Bluetooth가 꺼졌습니다. 계속하기 전 다시 켜십시오</string>
+    <string name="no_devices">장치가 발견되지 않았습니다. 새로운 장치를 찾으십시오</string>
+    <string name="loading">로드 중</string>
+    <string name="bluetooth_start_discovery">새로운 장치를 찾는 중..</string>
+    <string name="not_compatible">이 장치는 앱과 호환되지 않습니다</string>
+    <string name="connecting">연결 중...</string>
+    <string name="error">오류</string>
+    <string name="connection_error">연결 오류. 다시 시도하십시오.</string>
+    <string name="chronometer">크로노미터</string>
+    <string name="chart">차트</string>
+    <string name="stop_label">멈춤</string>
+    <string name="start_label">시작</string>
+    <string name="list_of_devices">장치 목록</string>
+    <string name="searching">검색 중...</string>
+    <string name="dialog_stop_button">멈춤</string>
+    <string name="dialog_continue_button">계속하기</string>
+    <string name="dialog_stop_text">활동을 중단하시겠습니까?</string>
+    <string name="time_">시간:</string>
+    <string name="lap">랩</string>
+    <string name="max">최고</string>
+    <string name="skip_label">건너뛰기</string>
+</resources>

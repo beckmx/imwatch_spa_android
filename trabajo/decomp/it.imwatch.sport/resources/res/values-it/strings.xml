@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Configurazione app</string>
+    <string name="application_configuration_dialog_message">Conf. app mancante. Controlla i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Conn. app</string>
+    <string name="application_connection_dialog_message">Nessuna connessione ad internet</string>
+    <string name="service_disconnected">Impossibile effettuare una chiamata ora. Riprova tra un momento</string>
+    <string name="emergency_call_dialog_number_for_display">Numero di emergenza</string>
+    <string name="no_preferred_phone">Nessun telefono configurato come preferito</string>
+    <string name="no_preferred_phone_connected">Nessun telefono connesso</string>
+    <string name="device_disconnected">Profilo Bluetooth non connesso. Riprova.</string>
+    <string name="hfp_disconnected">Il profile chiamate Bluetooth non è abilitato. Abilitalo e riprova</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth spento</string>
+    <string name="dialog_bluetooth_power_message">Il bluetooth è spento. Vuoi accenderlo e continuare?</string>
+    <string name="contact_service_disconnected">Impossibile scaricare i contatti ora. Riprova tra un momento</string>
+    <string name="menu_settings">Impostazioni</string>
+    <string name="error_binding">Impossibile contattare il service Bluetooth</string>
+    <string name="ask_turn_on_bt">Bluetooth spento. Accendilo prima di continuare</string>
+    <string name="no_devices">Nessun dispositivo. Cerca nuovi dispositivi</string>
+    <string name="loading">Caricamento</string>
+    <string name="bluetooth_start_discovery">Cerca nuovi dispositivi…</string>
+    <string name="not_compatible">Questo dispositivo non è compatibile con l\'applicazione</string>
+    <string name="connecting">Connessione…</string>
+    <string name="error">Errore</string>
+    <string name="connection_error">Errore di connessione. Riprova.</string>
+    <string name="chronometer">Cronometro</string>
+    <string name="chart">Grafico</string>
+    <string name="stop_label">STOP</string>
+    <string name="start_label">START</string>
+    <string name="list_of_devices">Lista dispositivi</string>
+    <string name="searching">Sto cercando…</string>
+    <string name="dialog_stop_button">Stop</string>
+    <string name="dialog_continue_button">Continua</string>
+    <string name="dialog_stop_text">Vuoi terminare l\'allenamento?</string>
+    <string name="time_">Tempo:</string>
+    <string name="lap">Giro</string>
+    <string name="max">Max</string>
+    <string name="skip_label">Salta</string>
+</resources>

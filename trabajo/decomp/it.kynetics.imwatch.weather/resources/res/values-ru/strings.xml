@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Конфиг. приложения</string>
+    <string name="application_configuration_dialog_message">Приложение не сконфиг. Проверьте i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Связь приложений</string>
+    <string name="application_connection_dialog_message">Нет связи с Интернетом</string>
+    <string name="service_disconnected">В данный момент невозможно позвонить. Повтори попытку позже</string>
+    <string name="emergency_call_dialog_number_for_display">Экстренная служба</string>
+    <string name="no_preferred_phone">Ни один телефон не выбран в качестве избранного</string>
+    <string name="no_preferred_phone_connected">Ни один телефон не подключен</string>
+    <string name="device_disconnected">Профиль Bluetooth не подкл. Повторите попытку.</string>
+    <string name="hfp_disconnected">Профиль звонков Bluetooth не активизирован. Активизируй его и повтори попытку</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth выключен</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth выключен. Включить его и продолжить?</string>
+    <string name="contact_service_disconnected">В данный момент невозможно загрузить контакты. Повтори попытку позже</string>
+    <string name="app_name">Погода</string>
+    <string name="today">Сегодня</string>
+    <string name="sunny">Солнечно</string>
+    <string name="chance_of_snow">Возможен снег</string>
+    <string name="chance_of_storm">Возможна буря</string>
+    <string name="cloudy">Облачно</string>
+    <string name="dust">Пыль</string>
+    <string name="flurries">Порывистый ветер</string>
+    <string name="fog">Туман</string>
+    <string name="icy">Обледенение</string>
+    <string name="mist">Мгла</string>
+    <string name="mostly_cloudy">Преимущественно облачно</string>
+    <string name="partly_cloudy">Переменная облачность</string>
+    <string name="rain">Дождь</string>
+    <string name="rain_snow">Снег с дождём</string>
+    <string name="showers">Ливень</string>
+    <string name="smoke">Дымка</string>
+    <string name="snow">Снег</string>
+    <string name="storm">Буря</string>
+    <string name="chance_of_rain">Возможен дождь</string>
+    <string name="thunderstorm">Гроза</string>
+    <string name="haze">Лёгкий туман</string>
+    <string name="sleet">Мокрый снег</string>
+    <string name="error_wrong_location">Некоторые из указанных городов не были найдены. Зайди на сайт i\'m Cloud и проверь конфигурацию.</string>
+    <string name="error_wrong_home_location">Выбранное месторасположение не было найдено. Зайди на сайт i\'m Cloud и проверь конфигурацию.</string>
+</resources>

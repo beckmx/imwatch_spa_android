@@ -1,0 +1,198 @@
+<5>[    0.000000] Linux version 2.6.35.7-gecd9cfa (imdev@imdev-VM) (gcc version 4.5.2 (Sourcery G++ Lite 2011.03-42) ) #90 PREEMPT Wed May 29 11:18:06 CEST 2013
+<4>[    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=00053177
+<4>[    0.000000] CPU: VIVT data cache, VIVT instruction cache
+<4>[    0.000000] Machine: imwatch
+<4>[    0.000000] Ignoring unrecognised tag 0x54410009
+<4>[    0.000000] Memory policy: ECC disabled, Data cache writeback
+<7>[    0.000000] On node 0 totalpages: 32768
+<7>[    0.000000] free_area_init_node: node 0, pgdat c045da90, node_mem_map c0543000
+<7>[    0.000000]   DMA zone: 32 pages used for memmap
+<7>[    0.000000]   DMA zone: 0 pages reserved
+<7>[    0.000000]   DMA zone: 4064 pages, LIFO batch:0
+<7>[    0.000000]   Normal zone: 224 pages used for memmap
+<7>[    0.000000]   Normal zone: 28448 pages, LIFO batch:7
+<4>[    0.000000] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 32512
+<5>[    0.000000] Kernel command line: console=ttyAM0 rw ip=10.0.0.168:10.0.0.11::255.255.255.0::usb0: init=/init no_console_suspend consoleblank=0
+<6>[    0.000000] PID hash table entries: 512 (order: -1, 2048 bytes)
+<6>[    0.000000] Dentry cache hash table entries: 16384 (order: 4, 65536 bytes)
+<6>[    0.000000] Inode-cache hash table entries: 8192 (order: 3, 32768 bytes)
+<6>[    0.000000] Memory: 128MB = 128MB total
+<5>[    0.000000] Memory: 122236k/122236k available, 8836k reserved, 0K highmem
+<5>[    0.000000] Virtual kernel memory layout:
+<5>[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+<5>[    0.000000]     fixmap  : 0xfff00000 - 0xfffe0000   ( 896 kB)
+<5>[    0.000000]     DMA     : 0xfde00000 - 0xffe00000   (  32 MB)
+<5>[    0.000000]     vmalloc : 0xc8800000 - 0xf0000000   ( 632 MB)
+<5>[    0.000000]     lowmem  : 0xc0000000 - 0xc8000000   ( 128 MB)
+<5>[    0.000000]     modules : 0xbf000000 - 0xc0000000   (  16 MB)
+<5>[    0.000000]       .init : 0xc0008000 - 0xc0037000   ( 188 kB)
+<5>[    0.000000]       .text : 0xc0037000 - 0xc040d000   (3928 kB)
+<5>[    0.000000]       .data : 0xc042a000 - 0xc045e440   ( 210 kB)
+<6>[    0.000000] SLUB: Genslabs=11, HWalign=32, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+<6>[    0.000000] Hierarchical RCU implementation.
+<6>[    0.000000] 	RCU-based detection of stalled CPUs is disabled.
+<6>[    0.000000] 	Verbose stalled-CPUs detection is disabled.
+<6>[    0.000000] NR_IRQS:224
+<4>[    0.000000] Console: colour dummy device 80x30
+<6>[    0.000000] console [ttyAM0] enabled
+<6>[    0.010000] Calibrating delay loop... 226.91 BogoMIPS (lpj=1134592)
+<6>[    0.250000] pid_max: default: 32768 minimum: 301
+<6>[    0.250000] Security Framework initialized
+<4>[    0.260000] Mount-cache hash table entries: 512
+<6>[    0.260000] CPU: Testing write buffer coherency: ok
+<6>[    0.270000] regulator: core version 0.5
+<6>[    0.280000] NET: Registered protocol family 16
+<6>[    0.290000] regulator: vddd: 800 <--> 1575 mV at 1550 mV fast normal 
+<6>[    0.300000] regulator: vdddbo: 800 <--> 1575 mV fast normal 
+<6>[    0.300000] regulator: vdda: 1500 <--> 2275 mV at 1750 mV fast normal 
+<6>[    0.310000] regulator: vddio: 2800 <--> 3575 mV at 2900 mV fast normal 
+<6>[    0.310000] regulator: overall_current: fast normal 
+<6>[    0.320000] regulator: mxs-duart-1: fast normal 
+<6>[    0.320000] regulator: mxs-bl-1: fast normal 
+<6>[    0.330000] regulator: mxs-i2c-1: fast normal 
+<6>[    0.330000] regulator: mmc_ssp-1: fast normal 
+<6>[    0.340000] regulator: mmc_ssp-2: fast normal 
+<6>[    0.340000] regulator: charger-1: fast normal 
+<6>[    0.350000] regulator: power-test-1: fast normal 
+<6>[    0.350000] regulator: cpufreq-1: fast normal 
+<6>[    0.360000] i.MX IRAM pool: 28 KB@0xc8808000
+<6>[    0.370000] mxs_cpu_init: cpufreq init finished
+<4>[    0.450000] bio: create slab <bio-0> at 0
+<5>[    0.460000] SCSI subsystem initialized
+<6>[    0.470000] usbcore: registered new interface driver usbfs
+<6>[    0.470000] usbcore: registered new interface driver hub
+<6>[    0.480000] usbcore: registered new device driver usb
+<6>[    0.490000] Advanced Linux Sound Architecture Driver Version 1.0.23.
+<6>[    0.500000] Bluetooth: Core ver 2.15
+<6>[    0.500000] NET: Registered protocol family 31
+<6>[    0.510000] Bluetooth: HCI device and connection manager initialized
+<6>[    0.510000] Bluetooth: HCI socket layer initialized
+<6>[    0.520000] input: Power button as /devices/virtual/input/input0
+<6>[    0.520000] usb: DR gadget (utmi) registered
+<6>[    0.530000] Switching to clocksource mxs clock source
+<6>[    0.600000] ARC USBOTG Device Controller driver (1 August 2005)
+<6>[    0.620000] NET: Registered protocol family 2
+<6>[    0.630000] IP route cache hash table entries: 1024 (order: 0, 4096 bytes)
+<6>[    0.640000] TCP established hash table entries: 4096 (order: 3, 32768 bytes)
+<6>[    0.650000] TCP bind hash table entries: 4096 (order: 2, 16384 bytes)
+<6>[    0.650000] TCP: Hash tables configured (established 4096 bind 4096)
+<6>[    0.660000] TCP reno registered
+<6>[    0.660000] UDP hash table entries: 256 (order: 0, 4096 bytes)
+<6>[    0.670000] UDP-Lite hash table entries: 256 (order: 0, 4096 bytes)
+<6>[    0.670000] NET: Registered protocol family 1
+<6>[    0.680000] RPC: Registered udp transport module.
+<6>[    0.680000] RPC: Registered tcp transport module.
+<6>[    0.690000] RPC: Registered tcp NFSv4.1 backchannel transport module.
+<6>[    0.700000] Trying to unpack rootfs image as initramfs...
+<6>[    1.280000] Freeing initrd memory: 2320K
+<6>[    1.290000] Bus freq driver module loaded
+<6>[    1.290000] uid: B51-3 04/13 05608 CAL02CA 02154444 [0]
+<4>[    1.300000] Starting BT services
+<4>[    1.310000] High speed mode
+<6>[    1.320000] mxs-spi mxs-spi.0: Max possible speed 48000 kHz = 96000000/2
+<6>[    1.330000] mxs-spi mxs-spi.0: at 0x80010000 mapped to 0xF0010000, irq=14, bus 1, DMA ver_major 3
+<6>[    1.360000] audit: initializing netlink socket (disabled)
+<5>[    1.370000] type=2000 audit(1.370:1): initialized
+<6>[    1.550000] mxs-battery mxs-battery.0: changed power connection to usb/5v present
+<6>[    1.570000] ashmem: initialized
+<6>[    1.640000] msgmni has been set to 243
+<6>[    1.660000] alg: No test for stdrng (krng)
+<6>[    1.670000] cryptodev: driver loaded.
+<6>[    1.670000] io scheduler noop registered
+<6>[    1.670000] io scheduler deadline registered
+<6>[    1.680000] io scheduler cfq registered (default)
+<6>[    1.700000] if_ssd2805: added SSD2805 (host) device
+<4>[    1.960000] Console: switching to colour frame buffer device 30x30
+<6>[    3.040000] mxs-duart.0: ttyAM0 at MMIO 0x80070000 (irq = 0) is a DebugUART
+<6>[    3.050000] mxs-auart.1: ttySP1 at MMIO 0x8006c000 (irq = 24) is a mxs-auart.1
+<6>[    3.060000] Found APPUART 3.0.0
+<6>[    3.070000] brd: module loaded
+<6>[    3.100000] loop: module loaded
+<4>[    3.100000] printk NumberOfDevices 0
+<4>[    3.110000] Allocate Memory for 1
+<4>[    3.110000] Return Allocate Memory for 1  Ptr c76d9000
+<4>[    3.110000] alloc_chrdev_region returned 0
+<4>[    3.120000] VNETCharacterDeviceMajorNumber returned 253 0
+<5>[    3.130000] usbmon: debugfs is not available
+<6>[    3.130000] Initializing USB Mass Storage driver...
+<6>[    3.140000] usbcore: registered new interface driver usb-storage
+<6>[    3.140000] USB Mass Storage support registered.
+<4>[    3.150000] g_ether gadget: using random self ethernet address
+<4>[    3.160000] g_ether gadget: using random host ethernet address
+<6>[    3.170000] usb0: MAC fa:b8:ef:c0:36:ac
+<6>[    3.170000] usb0: HOST MAC 46:83:99:7d:d1:ca
+<6>[    3.180000] g_ether gadget: Ethernet Gadget, version: Memorial Day 2008
+<6>[    3.190000] g_ether gadget: g_ether ready
+<7>[    3.190000] dr_controller_run: udc out low power mode
+<6>[    3.190000] fsl-usb2-udc: bind to driver g_ether 
+<6>[    3.200000] mice: PS/2 mouse device common for all mice
+<6>[    3.200000] ft5x06 firmware version 11
+<6>[    3.210000] ft5x06: inv_x -1 inv_y -1 swap_x_y -1
+<6>[    3.210000] input: foca as /devices/platform/mxs-i2c.0/i2c-0/0-0038/input/input1
+<6>[    3.230000] MXS RTC driver v1.0 hardware v2.0.0
+<6>[    3.240000] using rtc device, mxs-rtc, for alarms
+<6>[    3.240000] mxs-rtc mxs-rtc.0: rtc core: registered mxs-rtc as rtc0
+<6>[    3.250000] i2c /dev entries driver
+<6>[    3.260000] mxs watchdog: initialized, heartbeat 19 sec
+<6>[    3.260000] Bluetooth: HCI UART driver ver 2.2
+<6>[    3.270000] Bluetooth: HCI H4 protocol initialized
+<6>[    3.280000] mxs-mmc: MXS SSP Controller MMC Interface driver
+<6>[    3.280000] mxs-mmc mxs-mmc.1: mmc0: MXS SSP MMC DMAIRQ 20 ERRIRQ 2 
+<5>[    3.310000] dcp dcp.0: DCP crypto enabled.!
+<6>[    3.320000] logger: created 256K log 'log_main'
+<6>[    3.320000] logger: created 256K log 'log_events'
+<6>[    3.330000] logger: created 64K log 'log_radio'
+<6>[    3.340000] logger: created 64K log 'log_system'
+<4>[    3.350000] No device for DAI ADMP441
+<6>[    3.360000] mxs-adc-audio mxs-adc-audio.0: MXS ADC/DAC Audio Codec 
+<4>[    3.370000] No device for DAI mxs adc/dac
+<4>[    3.370000] No device for DAI mxs-saif
+<6>[    3.380000] asoc: ADMP441 <-> mxs-saif mapping ok
+<4>[    3.390000] No device for DAI mxs adc/dac
+<6>[    3.390000] asoc: mxs adc/dac <-> mxs adc/dac mapping ok
+<3>[    3.400000] dapm: mxs adc/dac: configuring unknown pin Power
+<6>[    3.410000] mmc0: new high speed MMC card at address 0001
+<6>[    3.410000] mmcblk0: mmc0:0001 MMC04G 3.60 GiB 
+<6>[    3.420000]  mmcblk0:
+<6>[    3.420000] input: imWATCH_Analog Ext Jack as /devices/platform/soc-audio.0/sound/card1/input2
+<4>[    3.430000]  p1 p2 < p5 p6 > p3 p4
+<6>[    3.450000] Headphone jack detection enabled
+<6>[    3.450000] ALSA device list:
+<6>[    3.450000]   #0: imWATCH_Digital (ADMP441)
+<6>[    3.460000]   #1: imWATCH_Analog (mxs adc/dac)
+<6>[    3.460000] oprofile: hardware counters not available
+<6>[    3.470000] oprofile: using timer interrupt.
+<6>[    3.480000] TCP cubic registered
+<6>[    3.480000] NET: Registered protocol family 17
+<6>[    3.490000] Bluetooth: L2CAP ver 2.14
+<6>[    3.500000] Bluetooth: L2CAP socket layer initialized
+<6>[    3.500000] Bluetooth: RFCOMM TTY layer initialized
+<6>[    3.510000] Bluetooth: RFCOMM socket layer initialized
+<6>[    3.510000] Bluetooth: RFCOMM ver 1.11
+<6>[    3.520000] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+<6>[    3.520000] Bluetooth: HIDP (Human Interface Emulation) ver 1.2
+<6>[    3.530000] mxs-rtc mxs-rtc.0: setting system clock to 2026-12-12 17:41:24 UTC (1797097284)
+<3>[    3.850000] dapm: mxs adc/dac: configuring unknown pin Power
+<6>[    4.480000] g_ether gadget: high speed config #1: CDC Ethernet (ECM)
+<4>[    5.060000] IP-Config: Complete:
+<4>[    5.060000]      device=usb0, addr=10.0.0.168, mask=255.255.255.0, gw=255.255.255.255,
+<4>[    5.070000]      host=10.0.0.168, domain=, nis-domain=(none),
+<4>[    5.070000]      bootserver=10.0.0.11, rootserver=10.0.0.11, rootpath=
+<6>[    5.080000] Freeing init memory: 188K
+<4>[    7.030000] otp_read_bits: locked OTP areas, may return invalid data
+<6>[    7.060000] EXT3-fs: barriers not enabled
+<4>[    7.430000] EXT3-fs (mmcblk0p5): warning: checktime reached, running e2fsck is recommended
+<6>[    7.440000] kjournald starting.  Commit interval 5 seconds
+<4>[    7.440000] 
+<6>[    7.450000] EXT3-fs (mmcblk0p5): using internal journal
+<6>[    7.450000] EXT3-fs (mmcblk0p5): recovery complete
+<6>[    7.460000] EXT3-fs (mmcblk0p5): mounted filesystem with writeback data mode
+<6>[    7.470000] EXT3-fs: barriers not enabled
+<4>[    8.080000] EXT3-fs (mmcblk0p6): warning: checktime reached, running e2fsck is recommended
+<6>[    8.090000] kjournald starting.  Commit interval 5 seconds
+<4>[    8.090000] 
+<6>[    8.100000] EXT3-fs (mmcblk0p6): using internal journal
+<6>[    8.100000] EXT3-fs (mmcblk0p6): recovery complete
+<6>[    8.110000] EXT3-fs (mmcblk0p6): mounted filesystem with writeback data mode
+<6>[   27.240000] warning: `app_process' uses 32-bit capabilities (legacy support in use)
+<6>[   35.640000] request_suspend_state: wakeup (3->0) at 35642500003 (2026-12-12 17:41:56.601312501 UTC)

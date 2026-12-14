@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">程序配置</string>
+    <string name="application_configuration_dialog_message">程序配置丢失。检查 i\'m Cloud</string>
+    <string name="application_connection_dialog_title">程序连接</string>
+    <string name="application_connection_dialog_message">无网络连接</string>
+    <string name="service_disconnected">现在无法呼叫。 请稍候再试</string>
+    <string name="emergency_call_dialog_number_for_display">急救或报警电话</string>
+    <string name="no_preferred_phone">无电话设为最喜爱</string>
+    <string name="no_preferred_phone_connected">无电话连接</string>
+    <string name="device_disconnected">藍牙无法配对.请重试.</string>
+    <string name="hfp_disconnected">蓝牙通话预置文件未被启用。 启用并重试</string>
+    <string name="dialog_bluetooth_power_title">蓝亚禁用</string>
+    <string name="dialog_bluetooth_power_message">蓝亚在禁用状态。 要启用并继续吗?</string>
+    <string name="contact_service_disconnected">现在无法下载联系人。 请稍候再试</string>
+    <string name="menu_settings">设置</string>
+    <string name="error_binding">无法通过蓝牙通讯</string>
+    <string name="ask_turn_on_bt">蓝雅熄灭。 继续前请开启蓝牙</string>
+    <string name="no_devices">无可用设备。 查找新的设备</string>
+    <string name="loading">正在上载</string>
+    <string name="bluetooth_start_discovery">正在查找新的设备…</string>
+    <string name="not_compatible">此设备与应用程序不匹配</string>
+    <string name="connecting">正在连接…</string>
+    <string name="error">错误</string>
+    <string name="connection_error">连接错误。 请再试。</string>
+    <string name="chronometer">计时器</string>
+    <string name="chart">图表</string>
+    <string name="stop_label">停止</string>
+    <string name="start_label">开始</string>
+    <string name="list_of_devices">设备目录</string>
+    <string name="searching">正在查找…</string>
+    <string name="dialog_stop_button">停止</string>
+    <string name="dialog_continue_button">继续</string>
+    <string name="dialog_stop_text">要完成训练吗?</string>
+    <string name="time_">时间：</string>
+    <string name="lap">圈数</string>
+    <string name="max">最多</string>
+    <string name="skip_label">跳过</string>
+</resources>

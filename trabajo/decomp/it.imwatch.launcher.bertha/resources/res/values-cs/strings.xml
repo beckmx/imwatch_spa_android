@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Konfigurace apl.</string>
+    <string name="application_configuration_dialog_message">Chybějící konfigurace apl. Zkontrolujte i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Spojení s apl.</string>
+    <string name="application_connection_dialog_message">Chybí připojení na internet</string>
+    <string name="service_disconnected">Nyní není možné provést hovor. Zkuste znovu za chvíli</string>
+    <string name="emergency_call_dialog_number_for_display">Číslo tísňové linky</string>
+    <string name="no_preferred_phone">Žádný telefon není nastaven jako oblíbený</string>
+    <string name="no_preferred_phone_connected">Žádný telefon není připojen</string>
+    <string name="device_disconnected">Profil Bluetooth není připojený. Zkuste znovu.</string>
+    <string name="hfp_disconnected">Profil hovorů Bluetooth není aktivován. Aktivujte jej a zkuste znovu</string>
+    <string name="dialog_bluetooth_power_title">Vypnutý Bluetooth</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth je vypnutý. Přejete si jej zapnout a pokračovat?</string>
+    <string name="contact_service_disconnected">Nyní není možné stáhnout kontakty. Zkuste znovu za chvíli</string>
+    <string name="application_name">Launcher i\'m Watch</string>
+    <string name="activity_not_found">Aplikace není instalovaná na vašem i\'m Watch.</string>
+    <string name="choose_application_dialog">Zvolte rychlou apl.</string>
+    <string name="empty_apps_message">Není dostupná žádná apl. k zobrazení</string>
+    <string name="call_log_details_error">Nelze získat detaily pro položku protokolu hovoru.</string>
+    <string name="error_service_disconnected">Došlo ke ztrátě služby i\'m Watch.</string>
+    <string name="notif_missedCallTitle">Ztracený hovor</string>
+    <string name="notif_missedCallsTitle">Ztracené hovory</string>
+    <string name="notif_missedCallsMsg">%s ztracené hovory</string>
+    <string name="notif_missedCallTicker">Ztracený hovor od %s</string>
+    <string name="clear_log_confirm">Opravdu si přejete vyčistit protokol hovorů?</string>
+    <string name="ack_all_log_confirm">Opravdu si přejete označit všechny položky protokolu hovorů jako přečtené?</string>
+    <string name="call_log_entry_mark_read">Označit jako přečtené</string>
+    <string name="call_log_entry_call">Hovor</string>
+    <string name="call_log_entry_remove">Odstranit z protokolu</string>
+    <string name="unknown">Neznámý volající</string>
+    <string name="private_num">Soukromé číslo</string>
+    <string name="call_error">Nelze zahájit hovor.</string>
+    <string name="empty_message">Registr hovorů je prázdný</string>
+</resources>

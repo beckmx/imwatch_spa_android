@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carátulas</string>
+    <string name="gradiente">Gradiente</string>
+    <string name="tourbillon">Tourbillon</string>
+    <string name="buceo">Buceo</string>
+    <string name="anillo">Anillo</string>
+    <string name="cifras">Cifras</string>
+    <string name="panel">Panel</string>
+    <string name="franjas">Franjas</string>
+</resources>

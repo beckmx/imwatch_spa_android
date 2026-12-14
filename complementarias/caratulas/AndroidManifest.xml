@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Caratulas para el i'm Watch (Android 1.6, API 4).
+     Cada actividad declara MAIN + LAUNCHER + it.imwatch.category.WATCH en el MISMO intent-filter:
+     asi sale en el selector del launcher (pulsacion larga sobre la hora). No declarar HOME:
+     el launcher quitaria todo el paquete del selector. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="mx.consultware.caratulas"
+    android:versionCode="5"
+    android:versionName="1.4">
+    <uses-sdk android:minSdkVersion="4" android:targetSdkVersion="4" />
+    <supports-screens android:smallScreens="true" android:normalScreens="true"
+        android:largeScreens="true" android:anyDensity="true" />
+    <!-- Franjas: solo cuenta las llamadas perdidas del registro (en 1.6 el registro pide este permiso) -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+
+    <application android:label="@string/app_name" android:icon="@drawable/ic_gradiente">
+        <activity android:name=".GradienteActivity"
+            android:launchMode="singleTop"
+            android:taskAffinity="mx.consultware.caratulas.gradiente"
+            android:label="@string/gradiente" android:icon="@drawable/ic_gradiente"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="it.imwatch.category.WATCH" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".TourbillonActivity"
+            android:launchMode="singleTop"
+            android:taskAffinity="mx.consultware.caratulas.tourbillon"
+            android:label="@string/tourbillon" android:icon="@drawable/ic_tourbillon"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="it.imwatch.category.WATCH" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".BuceoActivity"
+            android:launchMode="singleTop"
+            android:taskAffinity="mx.consultware.caratulas.buceo"
+            android:label="@string/buceo" android:icon="@drawable/ic_buceo"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="it.imwatch.category.WATCH" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".AnilloActivity"
+            android:launchMode="singleTop"
+            android:taskAffinity="mx.consultware.caratulas.anillo"
+            android:label="@string/anillo" android:icon="@drawable/ic_anillo"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="it.imwatch.category.WATCH" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".CifrasActivity"
+            android:launchMode="singleTop"
+            android:taskAffinity="mx.consultware.caratulas.cifras"
+            android:label="@string/cifras" android:icon="@drawable/ic_cifras"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="it.imwatch.category.WATCH" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".PanelActivity"
+            android:launchMode="singleTop"
+            android:taskAffinity="mx.consultware.caratulas.panel"
+            android:label="@string/panel" android:icon="@drawable/ic_panel"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="it.imwatch.category.WATCH" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".FranjasActivity"
+            android:launchMode="singleTop"
+            android:taskAffinity="mx.consultware.caratulas.franjas"
+            android:label="@string/franjas" android:icon="@drawable/ic_franjas"
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="it.imwatch.category.WATCH" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

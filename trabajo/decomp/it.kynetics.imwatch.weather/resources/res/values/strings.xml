@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="application_configuration_dialog_title">App configuration</string>
+    <string name="application_configuration_dialog_message">Missing app configuration. Check i\'m Cloud</string>
+    <string name="application_connection_dialog_title">App connection</string>
+    <string name="application_connection_dialog_message">No internet connection</string>
+    <string name="service_disconnected">Unable to start calling now. Try again soon.</string>
+    <string name="emergency_call_dialog_number_for_display">Emergency number</string>
+    <string name="no_preferred_phone">No preferred phone configured.</string>
+    <string name="no_preferred_phone_connected">No phone connected.</string>
+    <string name="device_disconnected">Bluetooth profile not connected. Try again.</string>
+    <string name="hfp_disconnected">Bluetooth Calls profile not connected. Turn it on and try again.</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth is turned OFF</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth is OFF. Do you want turn it ON and continue ?</string>
+    <string name="app_name">Weather</string>
+    <string name="today">Today</string>
+    <string name="sunny">Sunny</string>
+    <string name="chance_of_snow">Chance of snow</string>
+    <string name="chance_of_storm">Chance of storm</string>
+    <string name="cloudy">Cloudy</string>
+    <string name="dust">Dust</string>
+    <string name="flurries">Flurries</string>
+    <string name="fog">Fog</string>
+    <string name="icy">Icy</string>
+    <string name="mist">Mist</string>
+    <string name="mostly_cloudy">Mostly cloudy</string>
+    <string name="partly_cloudy">Partly cloudy</string>
+    <string name="rain">Rain</string>
+    <string name="rain_snow">Rain snow</string>
+    <string name="showers">Showers</string>
+    <string name="smoke">Smoke</string>
+    <string name="snow">Snow</string>
+    <string name="storm">Storm</string>
+    <string name="chance_of_rain">Chance of rain</string>
+    <string name="thunderstorm">Thunderstorm</string>
+    <string name="haze">Haze</string>
+    <string name="sleet">Sleet</string>
+    <string name="error_wrong_location">Some of the locations you choose can\'t be found. Go to the i\'m Cloud website and check your configuration.</string>
+    <string name="error_wrong_home_location">Home location you choose can\'t be found. Go to the i\'m Cloud website and check your configuration.</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Konfiguracja apl.</string>
+    <string name="application_configuration_dialog_message">Brak.konf. apl. Sprawdź i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Poł. apl.</string>
+    <string name="application_connection_dialog_message">Brak połączenia z internetem</string>
+    <string name="service_disconnected">Nawiązanie połączenia w tej chwili nie jest możliwe. Spróbuj ponownie później</string>
+    <string name="emergency_call_dialog_number_for_display">Numer alarmowy</string>
+    <string name="no_preferred_phone">Żaden telefon nie został skonfigurowany jako ulubiony</string>
+    <string name="no_preferred_phone_connected">Żaden telefon nie został połączony</string>
+    <string name="device_disconnected">Profil Bluetooth niepołączony. Spróbuj ponownie.</string>
+    <string name="hfp_disconnected">Profil połączeń Bluetooth nie został uaktywniony. Uaktywnij i spróbuj ponownie</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth wyłączony</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth jest wyłączony. Chcesz włączyć go i kontynuować?</string>
+    <string name="contact_service_disconnected">Pobranie kontaktów w tej chwili nie jest możliwe. Spróbuj ponownie później</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">Aktualizacja Oprogramowania</string>
+    <string name="notification_text_new_firmware">Nowe oprogramowanie do dyspozycji!</string>
+    <string name="notification_title_offline">Odłączony</string>
+    <string name="message_new_firmware">Nowe oprogramowanie do dyspozycji. Aby je pobrać i zaktualizować urządzenie wejdź na stronę i\'m Cloud.</string>
+    <string name="notification_text_offline">Urządzenie jest odłączone</string>
+    <string name="notification_title_update_error">Błąd i\'m Cloud</string>
+    <string name="notification_text_update_error">Błąd podczas łączenia z serwisem i\'m Cloud</string>
+    <string name="notification_title_confirmation">Zarejestruj urządzenie</string>
+    <string name="notification_text_confirmation">Kliknij, aby zatwierdzić</string>
+    <string name="message_confirmation">Zatwierdź rejestrację tego urządzenia dla wskazanego niżej użytkownika. Jeśli podejrzewasz błąd przerwij rejestrację.</string>
+    <string name="confirm">Zatwierdź</string>
+    <string name="deny">Przerwij</string>
+    <string name="notification_title_new_terms">Zasady i warunki</string>
+    <string name="notification_text_new_terms">Zaakceptuj nowe zasady i warunki</string>
+    <string name="message_new_terms">Odwiedź stronę i\'m Cloud i zakceptuj nowe zasady i warunki w dziale \'Personal Info\'.</string>
+    <string name="message_register_device">Odwiedź stronę i\'m Cloud i zarejestruj swoje urządzenie.</string>
+    <string name="message_remove_device">Błąd podczas rejestracji urządzenia. Odwiedź stronę i\'m Cloud, usuń urządzenie i dokonaj ponownej rejestracji. Jeżeli problem nie ustąpi skontaktuj się z serwisem.</string>
+    <string name="sync_status_notif_title">Niezsynchronizowany</string>
+    <string name="sync_status_notif_summary">Kliknij, aby zsynchronizować</string>
+    <string name="fake_data_message">Dane wyświetlone w niektórych aplikacjach są tylko przykładowe. Skonfiguruj swoje aplikacje w i\'m Cloud.</string>
+</resources>

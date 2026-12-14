@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">앱 구성</string>
+    <string name="application_configuration_dialog_message">사라진 앱 구성. i\'m Cloud 확인하기</string>
+    <string name="application_connection_dialog_title">앱 연결</string>
+    <string name="application_connection_dialog_message">인터넷이 연결되어 있지 않음</string>
+    <string name="service_disconnected">지금 통화를 할 수 없습니다. 잠시 후 다시 시도해 주십시오.</string>
+    <string name="emergency_call_dialog_number_for_display">비상 전화번호</string>
+    <string name="no_preferred_phone">선호되는 전화가 구성되지 않았습니다.</string>
+    <string name="no_preferred_phone_connected">전화가 연결되지 않았습니다.</string>
+    <string name="device_disconnected">Bluetooth 프로파일이 연결되지 않았습니다. 다시 시도하십시오.</string>
+    <string name="hfp_disconnected">Bluetooth 통화 프로파일이 연결되지 않았습니다. Bluetooth를 켜고 다시 시도해 주십시오.</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth가 꺼졌습니다</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth가 취소되었습니다. Bluetooth를 켜고 계속하시겠습니까?</string>
+    <string name="contact_service_disconnected">지금 연락처를 다운로드할 수 없습니다. 잠시 후 다시 시도해 주십시오.</string>
+    <string name="application_name">i\'m Watch 시작 관리자</string>
+    <string name="activity_not_found">i\'m Watch에 앱이 설치되어 있지 않습니다.</string>
+    <string name="choose_application_dialog">빠른 앱을 선택하십시오</string>
+    <string name="empty_apps_message">앱이 없습니다</string>
+    <string name="call_log_details_error">통화 기록 엔트리를 위한 자세한 정보를 얻을 수 없습니다.</string>
+    <string name="error_service_disconnected">i\'m Watch 서비스 연결이 끊어졌습니다.</string>
+    <string name="notif_missedCallTitle">부재중 전화</string>
+    <string name="notif_missedCallsTitle">부재중 전화</string>
+    <string name="notif_missedCallsMsg">%s 부재중 전화</string>
+    <string name="notif_missedCallTicker">부재중 전화가 왔습니다 %s</string>
+    <string name="clear_log_confirm">통화 기록을 정말 삭제하시겠습니까?</string>
+    <string name="ack_all_log_confirm">모든 통화 기록 항목을 보이는 대로 다 표시하겠습니까?</string>
+    <string name="call_log_entry_mark_read">보이는 대로 표시</string>
+    <string name="call_log_entry_call">전화</string>
+    <string name="call_log_entry_remove">기록에서 삭제</string>
+    <string name="unknown">발신자 표시 제한 전화</string>
+    <string name="private_num">개인용 번호</string>
+    <string name="call_error">통화를 할 수 없습니다.</string>
+    <string name="empty_message">전화 기록이 없음</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">App-Konfiguration</string>
+    <string name="application_configuration_dialog_message">Fehlende App-Konfiguration. i\'m Cloud überprüfen</string>
+    <string name="application_connection_dialog_title">App-Verbindung</string>
+    <string name="application_connection_dialog_message">Keine Internetverbindung</string>
+    <string name="service_disconnected">Es kann kein Anruf durchgeführt werden. Versuchen Sie es gleich noch mal</string>
+    <string name="emergency_call_dialog_number_for_display">Notrufnummer</string>
+    <string name="no_preferred_phone">Kein Telefon als bevorzugt eingestellt</string>
+    <string name="no_preferred_phone_connected">Kein Telefon verbunden</string>
+    <string name="device_disconnected">Bluetooth-Profil nicht verbunden. Wiederholen.</string>
+    <string name="hfp_disconnected">Das Profil Anrufe Bluetooth ist nicht aktiviert. Aktivieren und nochmals versuchen</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth deaktiviert</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth ist deaktiviert. Bluetooth aktivieren und fortfahren?</string>
+    <string name="contact_service_disconnected">Die Kontakte können jetzt nicht heruntergeladen werden. Versuchen Sie es gleich noch mal</string>
+    <string name="app_name">Wetter</string>
+    <string name="today">Heute</string>
+    <string name="sunny">Sonnig</string>
+    <string name="chance_of_snow">Schneewahrscheinlichkeit</string>
+    <string name="chance_of_storm">Sturmwahrscheinlichkeit</string>
+    <string name="cloudy">Bewölkt</string>
+    <string name="dust">Staub</string>
+    <string name="flurries">Schauer</string>
+    <string name="fog">Nebel</string>
+    <string name="icy">Frost</string>
+    <string name="mist">Neblig-trüb</string>
+    <string name="mostly_cloudy">Stark bewölkt</string>
+    <string name="partly_cloudy">Leicht bewölkt</string>
+    <string name="rain">Regen</string>
+    <string name="rain_snow">Schneeregen</string>
+    <string name="showers">Schauer</string>
+    <string name="smoke">Rauch</string>
+    <string name="snow">Schnee</string>
+    <string name="storm">Sturm</string>
+    <string name="chance_of_rain">Regenwahrscheinlichkeit</string>
+    <string name="thunderstorm">Gewitter</string>
+    <string name="haze">Leicht neblig</string>
+    <string name="sleet">Graupelschauer</string>
+    <string name="error_wrong_location">Einige der gewählten Orte wurden nicht gefunden. Bitte überprüfen Sie auf der Website i\'m Cloud Ihre Konfiguration.</string>
+    <string name="error_wrong_home_location">Die gewählte Position kann nicht gefunden werden. Bitte überprüfen Sie auf der Website i\'m Cloud Ihre Konfiguration.</string>
+</resources>

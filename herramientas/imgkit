@@ -1,0 +1,13 @@
+#!/bin/bash
+# Envoltura de imgkit.py: lo ejecuta con "python3 -I" (modo aislado: ignora
+# PYTHONPATH y no importa nada de la carpeta actual). Solo biblioteca estandar.
+# Variables opcionales: IMGKIT_PYTHON (interprete), IMGKIT_E2FSPROGS (carpeta
+# sbin de e2fsprogs), IMGKIT_PROTEGIDOS (carpetas extra de originales, con ':').
+fuente="${BASH_SOURCE[0]}"
+while [ -L "$fuente" ]; do
+    carpeta="$(cd -P "$(dirname "$fuente")" && pwd)"
+    fuente="$(readlink "$fuente")"
+    case "$fuente" in /*) ;; *) fuente="$carpeta/$fuente" ;; esac
+done
+carpeta="$(cd -P "$(dirname "$fuente")" && pwd)"
+exec "${IMGKIT_PYTHON:-python3}" -I "$carpeta/imgkit.py" "$@"

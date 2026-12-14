@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sharedUserId="android.uid.system"
+    android:versionCode="2"
+    android:versionName="1.1"
+    package="it.kynetics.imwatch.iws">
+    <permission
+        android:label="@string/permission_label"
+        android:name="it.kynetics.imwatch.iws.START_STOP_IWS"
+        android:protectionLevel="signatureOrSystem"
+        android:description="@string/permission_description"/>
+    <uses-sdk
+        android:minSdkVersion="4"
+        android:targetSdkVersion="4"/>
+    <uses-permission android:name="android.permission.BATTERY_STATS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BROADCAST_STICKY"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.SET_PREFERRED_APPLICATIONS"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.WRITE_CONTACTS"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="it.kynetics.imwatch.iws.START_STOP_IWS"/>
+    <uses-permission android:name="it.kynetics.imwatch.permission.SHUTDOWN"/>
+    <application
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_launcher">
+        <activity
+            android:label="@string/bluetooth"
+            android:icon="@drawable/ic_bluetooth"
+            android:name="it.kynetics.imwatch.iws.activities.BluetoothActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="it.kynetics.imwatch.IMWATCH"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:label="@string/bluetooth"
+            android:name="it.kynetics.imwatch.iws.activities.BluetoothDevicePropertiesActivity"/>
+        <activity android:name="it.kynetics.imwatch.iws.activities.BluetoothAdvancedActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.Black.NoTitleBar"
+            android:name="it.kynetics.imwatch.iws.activities.SyncStatusActivity"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:label="@string/current_call"
+            android:name="it.kynetics.imwatch.iws.activities.CallActivity"
+            android:exported="false"
+            android:launchMode="singleInstance"/>
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:name="it.kynetics.imwatch.iws.activities.AlertDialogPinAct"/>
+        <activity
+            android:theme="@android:style/Theme.Black.NoTitleBar"
+            android:name="it.kynetics.imwatch.iws.activities.RegisterInstructionsActivity"
+            android:launchMode="singleTop"/>
+        <receiver
+            android:name="it.kynetics.imwatch.iws.receivers.BootBroadcastReceiver"
+            android:permission="android.permission.RECEIVE_BOOT_COMPLETED">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="it.kynetics.imwatch.iws.receivers.ImAgentReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.SYNC_STATE_CHANGED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="it.kynetics.imwatch.imagent.FAILED_UPDATING"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="com.stonestreetone.bluetopiapm"/>
+        <service
+            android:name="it.kynetics.imwatch.iws.ImWatchService"
+            android:permission="it.kynetics.imwatch.iws.START_STOP_IWS"
+            android:exported="true"/>
+        <service
+            android:name="it.kynetics.imwatch.iws.wakeagent.TetheringConnectionService"
+            android:permission="it.kynetics.imwatch.iws.START_STOP_IWS">
+            <intent-filter>
+                <action android:name="it.kynetics.imwatch.imagent.WAKE_AGENT"/>
+            </intent-filter>
+        </service>
+        <receiver android:name="it.kynetics.imwatch.iws.receivers.PinChangeReceiver">
+            <intent-filter>
+                <action android:name="it.kynetics.imwatch.CHANGE_PIN"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="it.kynetics.imwatch.iws.shutdown.AutomaticShutdownService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="it.kynetics.imwatch.iws.SHUTDOWN"/>
+            </intent-filter>
+        </service>
+        <receiver android:name="it.kynetics.imwatch.iws.shutdown.ShutdownBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="it.kynetics.imwatch.ACTION_SHUT_DOWN_SETTINGS"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:label="SDMountReceiver"
+            android:name="it.kynetics.imwatch.iws.receivers.SDMountReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <data android:scheme="file"/>
+                <action android:name="android.intent.action.MEDIA_SCANNER_FINISHED"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="1"
+    android:versionName="1.0"
+    package="it.kynetics.imwatch.weather">
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-sdk android:minSdkVersion="4"/>
+    <application
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_weather">
+        <activity
+            android:theme="@android:style/Theme.Black.NoTitleBar"
+            android:label="@string/app_name"
+            android:name="it.kynetics.imwatch.weather.WeatherActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <service android:name="ImCloudWeatherService">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="it.kynetics.imwatch.category.IMCLOUD"/>
+                <action android:name="it.kynetics.imwatch.action.UPDATE"/>
+            </intent-filter>
+        </service>
+        <provider
+            android:name="it.kynetics.imwatch.weather.contentprovider.WeatherContentProvider"
+            android:authorities="it.kynetics.imwatch.weather.contentprovider.WeatherContentProvider"/>
+    </application>
+</manifest>

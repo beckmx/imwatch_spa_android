@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Configuración app</string>
+    <string name="application_configuration_dialog_message">Falta configuración app. Comprobar i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Conexión app</string>
+    <string name="application_connection_dialog_message">Sin conexión a internet</string>
+    <string name="service_disconnected">Imposible efectuar una llamada ahora. Inténtalo de nuevo en unos momentos.</string>
+    <string name="emergency_call_dialog_number_for_display">Número de emergencia</string>
+    <string name="no_preferred_phone">Ningún teléfono configurado como favorito</string>
+    <string name="no_preferred_phone_connected">Ningún teléfono conectado</string>
+    <string name="device_disconnected">Perfil Bluetooth no conectado. Inténtelo de nuevo.</string>
+    <string name="hfp_disconnected">El perfil de llamadas Bluetooth no está habilitado. Habilítalo e inténtalo de nuevo</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth apagado</string>
+    <string name="dialog_bluetooth_power_message">La conexión Bluetooth está apagada. ¿Deseas encenderla y continuar?</string>
+    <string name="contact_service_disconnected">Imposible descargar los contactos ahora. Inténtalo de nuevo en unos momentos.</string>
+    <string name="menu_settings">Ajustes</string>
+    <string name="error_binding">Imposible conectar mediante Bluetooth</string>
+    <string name="ask_turn_on_bt">Bluetooth apagado. Enciéndelo antes de continuar</string>
+    <string name="no_devices">Ningún dispositivo. Buscar nuevos dispositivos</string>
+    <string name="loading">Carga</string>
+    <string name="bluetooth_start_discovery">Buscar nuevos dispositivos…</string>
+    <string name="not_compatible">Este dispositivo no es compatible con la aplicación</string>
+    <string name="connecting">Conexión…</string>
+    <string name="error">Error</string>
+    <string name="connection_error">Error de conexión. Volver a intentar.</string>
+    <string name="chronometer">Cronómetro</string>
+    <string name="chart">Gráfico</string>
+    <string name="stop_label">PARO</string>
+    <string name="start_label">INICIO</string>
+    <string name="list_of_devices">Lista de dispositivos</string>
+    <string name="searching">Estoy buscando…</string>
+    <string name="dialog_stop_button">Paro</string>
+    <string name="dialog_continue_button">Continuar</string>
+    <string name="dialog_stop_text">¿Deseas finalizar el entrenamiento?</string>
+    <string name="time_">Tiempo:</string>
+    <string name="lap">Vuelta</string>
+    <string name="max">Máx.</string>
+    <string name="skip_label">Omitir</string>
+</resources>

@@ -1,0 +1,1080 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (Android)
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LK
+SHA1-Digest: VavhN5LolKvoK7Njm6cc+UqTT6c=
+
+Name: res/menu/activity_start.xml
+SHA1-Digest: 1AnAFkLlwJXZMXfH3z30vHiDTac=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ZA
+SHA1-Digest: D1uQaPFq/uVyBN1l0Pi8S7eZtLE=
+
+Name: res/color/vpi__dark_theme.xml
+SHA1-Digest: STfsyNmn/fSHpOKwDFpKpedAeRo=
+
+Name: it/kynetics/imwatch/iws/IwsInterface.java.d
+SHA1-Digest: dnLH2/L3D6mFMgJGAUUsVToYrLA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LS
+SHA1-Digest: bFndFAap7pztWbC3J9zGXCdclv4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LR
+SHA1-Digest: F8hTcXm21AJnMcD3sra4ZV/7PM4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LU
+SHA1-Digest: N2xoChNuTMxr0HP45ckupx+8Ups=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LT
+SHA1-Digest: cG/+C08a4bWARdee18tmvvZoK7Q=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LV
+SHA1-Digest: EY7ZYf+j3+vZMBirWmF1hUMT4R0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LY
+SHA1-Digest: Opth8r3nA/4XvK84qu+HJ9xgQzk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ZW
+SHA1-Digest: Qr8sv5cikS+/Ghh3V8O9qP1c818=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MA
+SHA1-Digest: 4M6F+tsqqrQthXHfXdsH/eQfKHw=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_800
+SHA1-Digest: e0dfhG2FsW36t2R7JXK5etG9B58=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MC
+SHA1-Digest: xQw7T01KIBJx4VOenlMryEMmvvA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MD
+SHA1-Digest: dQQmfU4wyshn1Lqdqq7MVZa9VEE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ME
+SHA1-Digest: ELq8QsAmZy6bbrK//Zbei2jFW8k=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MF
+SHA1-Digest: r6SRCyPIlp/zz0H9b7NVum+qbeY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MG
+SHA1-Digest: xTfDeEulo3VvsgrBNO/F2HufEOg=
+
+Name: res/drawable-hdpi/vpi__tab_selected_holo.9.png
+SHA1-Digest: EGcWvzBVZLpn4Mxtlr8jgNaaysg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MH
+SHA1-Digest: XDS071KJ2avEJwzdrHumpc8TUHc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ZM
+SHA1-Digest: TKtxgCEveUmAUbgryuC/0U2MoXY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsPro
+ to_81
+SHA1-Digest: zxCS1MSeDwncMikVjHwTq7dgPp4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_808
+SHA1-Digest: /omFzO7YFSvxKbvKj5Qd8gWChmU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KI
+SHA1-Digest: Xag62NVg0Fpxo+xUFfFYDNwDFxo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KP
+SHA1-Digest: 9Auen6zfDCnzyEqKCRJyC8aJ7Lg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KN
+SHA1-Digest: BiGkAKKhDgvKSnRB/YA/VYo9Yz0=
+
+Name: res/layout/main_activity.xml
+SHA1-Digest: CcG7XK6qj0t+NWXwsHSBivXXwgM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KM
+SHA1-Digest: 3VxVXYM8+jO8EiF586/Q4rhP1ig=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KR
+SHA1-Digest: ghb6fqi079dyygglVDV8WuScg9g=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KW
+SHA1-Digest: CGRtnuYdVG4bbTA31rTHtlUDYHs=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KY
+SHA1-Digest: qyj+4LHB60Ji9GERMiz+tijTTMY=
+
+Name: res/drawable-xhdpi/vpi__tab_unselected_holo.9.png
+SHA1-Digest: /gfvVpjO7f9rI352ttw9SGtdR7Y=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KZ
+SHA1-Digest: syfRJxbW59KTwuc5RaYl2bL2NY4=
+
+Name: res/drawable-ldpi/star_white.png
+SHA1-Digest: w7Wi9YYW7Dg1uaWBWkCmv7pfxng=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LA
+SHA1-Digest: j9aoPTVr6YwWfGBFhynXmu1oeHk=
+
+Name: res/drawable/hr_min_radio_button.xml
+SHA1-Digest: pKd4mmT69V9rz/kb5ehTDPesu4M=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LB
+SHA1-Digest: v/C02VCb0rR3KqkunxZuwyiy2nk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LC
+SHA1-Digest: 9OUR7n7zvYVhaRQ3M3d165r8fjk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_LI
+SHA1-Digest: vjPJGGtdbgCYaZwSAgYzUk4NG3o=
+
+Name: res/drawable-hdpi/vpi__tab_unselected_pressed_holo.9.png
+SHA1-Digest: TJPqye6pp5Iw3LyfyGWFUjWAkKc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_JM
+SHA1-Digest: iOo+c8l/dlhuMIlqhrfeFC9Jy7c=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_JO
+SHA1-Digest: LwG2ltfznQoAGROA/dYwWX1yFJc=
+
+Name: res/drawable/hr_max_radio_button.xml
+SHA1-Digest: L91vuEw22/TOmqPrIMHpFNgI4qQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_JP
+SHA1-Digest: vnLdzlwSoY/2UZivi5qFVTKBzSs=
+
+Name: res/drawable-ldpi/lap_image_disabled.png
+SHA1-Digest: 8CPq4XKcNcwmnD/FMqC5xwy2GUk=
+
+Name: res/layout/device_row.xml
+SHA1-Digest: iO1ZS6tCcuF+zysrW/WMvflMGjY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KE
+SHA1-Digest: 2nl3DFH+Wber7BrP4+UhG+nV9YU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KG
+SHA1-Digest: WwjaFVElAbSDRHTictw2gIraLfA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_KH
+SHA1-Digest: v8xOPN7mYblA0r5sg+jbtCWFOZw=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IN
+SHA1-Digest: oJGwBcFQHivGrgyFntkxILl0V8c=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IM
+SHA1-Digest: e4k+TQtEmrxuNud49Lk3hYm3lfU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IL
+SHA1-Digest: 7ULa4T2hdReyoSQkW0B4VVp1IQc=
+
+Name: res/drawable/countdown_buttons_background_not_selected.xml
+SHA1-Digest: IY7fa7dFyzOqZWNXcn0M27VUM0s=
+
+Name: res/drawable-ldpi/tab_icon_stopwatch_disabled.png
+SHA1-Digest: g9I4uae7KgTLwZt4C/1o9iTuEZA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IT
+SHA1-Digest: NHfIyamU+68Uiggy091MVbIYmJU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IS
+SHA1-Digest: 6TokgWw03vN6EEOpcVvMsMYKQeM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IR
+SHA1-Digest: 3zCb9+bY9SKAQFGhyKEZv4TReCo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IQ
+SHA1-Digest: V5GAnvwCAIbaaYHS5Ue6rsFypfM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IO
+SHA1-Digest: 71+f0LnSm49OVa28goOXgeFK69E=
+
+Name: res/layout/chart_fragment.xml
+SHA1-Digest: JhChoAMOqMUcDfozQuZ3oyJ66bI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_JE
+SHA1-Digest: qV3Kvkl0vYWLLU+viJUwJlE4d5M=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HN
+SHA1-Digest: O7nkVa8CIf3mkM41vQ9/DmS42gw=
+
+Name: res/drawable-ldpi/hr_max.png
+SHA1-Digest: opEt+gn3D0ba2985VUy0/fSxHlA=
+
+Name: res/layout/chronometer_fragment.xml
+SHA1-Digest: uC2qwIHtGeShlL0DuL9bZBsLmmA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_US
+SHA1-Digest: f6oDmNN0F5m85tSSW2gzYyEvomc=
+
+Name: res/drawable-ldpi/tab_icon_settings_enabled.png
+SHA1-Digest: IrDH92oyNJ7wFK/Nmb5qi1+j+AA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsPro
+ to_49
+SHA1-Digest: nukg7gaJfNRdyjbBVuEmB8I3FmI=
+
+Name: org/achartengine/image/zoom-1.png
+SHA1-Digest: pgbFWKrA/2/sF0BNcNPxdVbDjVE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_UY
+SHA1-Digest: 6DuG17j5QRrNLqwIephvIRI9m/o=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HR
+SHA1-Digest: KpWYk52YvVbjWbbJ+9qfTzb26JY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_UZ
+SHA1-Digest: 2Obm6CowNbMF/iQUfD27Kp6Y25Y=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HT
+SHA1-Digest: ZTDkzDsCiXlU4EyhWplKfK40OsQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HU
+SHA1-Digest: u9KX4r6tKJNsKSlqwYqaqNpWu6I=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsPro
+ to_44
+SHA1-Digest: 6ZaNsFsCBjdXv01RsMTP+TTeTPA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VC
+SHA1-Digest: j00tv7hOcbXv+MXxSqqdnhZ7lMU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_HK
+SHA1-Digest: Gs4+x8isnobDCq8Ocoef9J0zBEQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsPro
+ to_43
+SHA1-Digest: pBLQefqTOxnCaiw4R4R+IPin6qo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VA
+SHA1-Digest: kQGiBv8KEk8cq3OWiRbLogzKEZA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VG
+SHA1-Digest: 57DCX0PbXgTnpz3PdTeTP2/yDtc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VE
+SHA1-Digest: wyd93coNgTvsgMgfoZoQWjsUupo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ID
+SHA1-Digest: trWZy4BmUtDH5G6MPwpjxqme1RQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VI
+SHA1-Digest: Z3l3NuNA6flVcJDTqQSR9bMKEA8=
+
+Name: it/kynetics/imwatch/iws/Status.java.d
+SHA1-Digest: wZ78kRIyyxBlyKh57fzJLzUgAXQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_IE
+SHA1-Digest: tKnWgESGTAIYp4Tmo3/SKu7QLiI=
+
+Name: res/drawable-ldpi/hr_min_settings_active.png
+SHA1-Digest: 4EZ5jyA6k633cp80vtu+XBIm+z4=
+
+Name: res/layout/settings_fragment.xml
+SHA1-Digest: MTs+pC/DvQWrcc/48OluRQ1lEis=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VN
+SHA1-Digest: Ivy5+xO49NthtkQQCGuWtpadoNE=
+
+Name: res/drawable-ldpi/tab_background_selected_pressed_holo.9.png
+SHA1-Digest: rRSksG4XT0YSOwjkkvWq46pVpyY=
+
+Name: res/menu/lap_activity.xml
+SHA1-Digest: 1AnAFkLlwJXZMXfH3z30vHiDTac=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_VU
+SHA1-Digest: HKV6h5XO+N3heHQmyU9UOylUFI4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GP
+SHA1-Digest: cXcWiBexD6YbsQ7eSoIVlacM9Ic=
+
+Name: res/drawable-ldpi/time_rect_background_normal.png
+SHA1-Digest: /XG4RWrznh0Q/vBDMXEQ2sZbQ1Q=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GM
+SHA1-Digest: doxM4Oe8+ozThN2rvwre2zJ1UlA=
+
+Name: res/drawable-xhdpi/vpi__tab_selected_pressed_holo.9.png
+SHA1-Digest: OLaMsKJKZf1gU3w0fFirc0TUvPI=
+
+Name: res/drawable-hdpi/vpi__tab_unselected_focused_holo.9.png
+SHA1-Digest: nWJc9kk4n+f01tPdBo4qlYKFDpw=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GN
+SHA1-Digest: wD28e7uZya+MinK4y6Pp/vpVIZQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GT
+SHA1-Digest: 53xbUpoVEI/euhchh62NKm9FHuc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GQ
+SHA1-Digest: lzIu1zKd8i0Y7PL25x/ePcH3iO4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GR
+SHA1-Digest: 927JL6PV1mO8jq3Us5aH8Trynbg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GG
+SHA1-Digest: 1S+EOn/yAAe/7+bkYJln5Vkpfv8=
+
+Name: res/drawable-ldpi/button_plus.png
+SHA1-Digest: s28r4mv5iBTGxBn4hxpRDBRFiks=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GH
+SHA1-Digest: gS2+kYXkTb0zArAlGkAg/lJ8iSI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GE
+SHA1-Digest: 8uxWq6e1SLOipmBQDiYL9DlBNPI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GF
+SHA1-Digest: WYVzsoTjD4IjRFOqKj2FbnipD0M=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GL
+SHA1-Digest: 3RI3YTyPii/U8Slpk+ktA/bWr3E=
+
+Name: res/menu/main_activity.xml
+SHA1-Digest: 1AnAFkLlwJXZMXfH3z30vHiDTac=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GI
+SHA1-Digest: Fxh7QRnMZsygg47KBaiD54QlxRQ=
+
+Name: res/drawable-mdpi/vpi__tab_unselected_pressed_holo.9.png
+SHA1-Digest: UvHnw9Thh4MmbDM+aFqQ5sWmLq4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_WF
+SHA1-Digest: iJrPXPo2cvm8VEeT1RPuFsYeUDA=
+
+Name: res/drawable/tab_icon_settings.xml
+SHA1-Digest: nC68nGosocchuaE6tcU4t/eR5AY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GW
+SHA1-Digest: qItJYMfEKYWcmDGIDuFciwv6YEQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GU
+SHA1-Digest: Zau039owE+CHPE2aAPZbzC/rAks=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_WS
+SHA1-Digest: f+yBCf6E0ipoP+Wnb6uIFRbQGto=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GY
+SHA1-Digest: xXL0m/CqWFzYmhFZzCFY/8oXqMI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FR
+SHA1-Digest: nIUENLFEysg8hWJ0Unf+t8Wl0HU=
+
+Name: res/drawable/custom_tab_indicator.xml
+SHA1-Digest: 1iy1b7OsjJVOg3xYJfpSj32l1TI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FM
+SHA1-Digest: DdP8wjMYsRPA/3Fp+/ngvgFyXT8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FO
+SHA1-Digest: cM57Nksji+dUY3Yr46mnDdh5Buw=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FI
+SHA1-Digest: GJwXNRzQr30MttU5AxHOyUrmseA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FJ
+SHA1-Digest: fLIQdeAyAOofOdREnQD+LxwOsTs=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_FK
+SHA1-Digest: 9u7D+6mTNAEUw6iRc+rvvUMUSLM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsPro
+ to_61
+SHA1-Digest: 7w1IORFSx37IOYDuNTuR1CfgSwk=
+
+Name: res/drawable-ldpi/ic_launcher.png
+SHA1-Digest: v7lLvj0THzMD0QRTqEKTFuOQGzg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GB
+SHA1-Digest: ozjZwvsWxf+pM7okxAyL8k6Jufw=
+
+Name: res/drawable-ldpi/tab_icon_chart_enabled.png
+SHA1-Digest: kxQwynI055oLaGUykQbOTnvnLAU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GA
+SHA1-Digest: 8DI2nu/tLizjNmNocl02uym9FHs=
+
+Name: res/drawable-mdpi/vpi__tab_unselected_holo.9.png
+SHA1-Digest: /71sOjny+8x0RzmcT9xIIVQwZeA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_GD
+SHA1-Digest: IM5Dv2Dn508VPgVFaScCdbwce4w=
+
+Name: res/drawable-hdpi/vpi__tab_selected_pressed_holo.9.png
+SHA1-Digest: 22fLKEhsfFYJxZ+lu7ceCOzFHHo=
+
+Name: res/drawable/lap_image.xml
+SHA1-Digest: 5OaXv+qeKHVfMRvTvn9MfUgLWqU=
+
+Name: res/drawable-ldpi/button_minus.png
+SHA1-Digest: 9T2wWuT6WnhCLkqjcXC2LDDxNzY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_870
+SHA1-Digest: URBfd/mN2Jj5ia4OFaBSsKSXCGA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ER
+SHA1-Digest: KB7hvKwLn7UQ2h2wTZrsC7pdcd8=
+
+Name: res/drawable-mdpi/vpi__tab_selected_focused_holo.9.png
+SHA1-Digest: NV47wCsoNb/8Hg8H1PyNA3MgoVs=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_YE
+SHA1-Digest: yh5HoOYjYNO7C84AAASfD0drEzQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberAlternateFormatsPro
+ to_55
+SHA1-Digest: yoBnNyF21vOacS8yIy7oWghkK58=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_EG
+SHA1-Digest: WqQ7BEfReKdpypzB7jzvQsRkaAk=
+
+Name: res/drawable-xhdpi/vpi__tab_selected_holo.9.png
+SHA1-Digest: 8I6CrxyEqEIidVSRbOTA56OrDPM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_EH
+SHA1-Digest: 5MnYFxccRisp9ohpdRzw3n1b03g=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_EE
+SHA1-Digest: HDkCKKLwhUGj7KNiOjnZ4dp8AmA=
+
+Name: res/raw/hr_beep.wav
+SHA1-Digest: R0WYJKmoB0OeNUritVkp5ZcOVl0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_EC
+SHA1-Digest: eldm28fxHrpOR1n2wy+8UIpVJw8=
+
+Name: res/drawable-ldpi/play.png
+SHA1-Digest: 7I5XqOI9UALKJefpOladBYLSBTk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_YT
+SHA1-Digest: mLYadnlBFCipl51zQ9YOK9KZRt8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_878
+SHA1-Digest: qviufWO1VD/Dcrk7TG4xrE3U48g=
+
+Name: res/drawable-hdpi/vpi__tab_unselected_holo.9.png
+SHA1-Digest: 3oL+KsNtl9Id7Lyuy0VUakRW0j0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_979
+SHA1-Digest: mM0fkXJsNKFshElcSCOfb/fVSnw=
+
+Name: res/drawable/tab_icon_chart.xml
+SHA1-Digest: e2+SxE/3858yRe1qvCtoEHO8bJM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ET
+SHA1-Digest: gRWD70PblMTcQZo2EOxj2LZod/0=
+
+Name: res/drawable/time_rect_background_pressed.xml
+SHA1-Digest: 38EHE9HEfaXliOz8z0oPojLLS6k=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ES
+SHA1-Digest: Jfnqt/YZysIjUVf9UbZa6G5iAC4=
+
+Name: res/drawable-ldpi/picture_emergency.png
+SHA1-Digest: 08hB77sG8gSiPqSCwAhGC7jCU1I=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_883
+SHA1-Digest: lCJgmXvgYu+6wq499J7wQUeWzaA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_882
+SHA1-Digest: tFiMWQFas8YQcKnwYYfOFUP87kk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_888
+SHA1-Digest: mvE0jvhFMQGaw90qxhc5ZfNr6Q0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RO
+SHA1-Digest: IlzEgbGvO3Jg+xtpw97mNU60Ngw=
+
+Name: org/achartengine/image/zoom_out.png
+SHA1-Digest: HWsYDP3/t8o1MVA+fRdTWspICt8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DZ
+SHA1-Digest: j+sLib2VO5nH0DK4IaC37KYXIEM=
+
+Name: it/kynetics/imwatch/iws/IwsHfpCallback.java.d
+SHA1-Digest: OEyLE2ql4pi3z+o/iPApPOOXwvY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RE
+SHA1-Digest: +QkXlRGFLO/9T8M7T2HxVp0B98M=
+
+Name: res/drawable/device_selected_background.xml
+SHA1-Digest: sWkCyx+Tt58xLFvWqquKvIPzYwU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DE
+SHA1-Digest: m3p9etiNheOwjS+oOcOUJirExis=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DM
+SHA1-Digest: 8KhMqxfZMyrtkUQ8Mq7wc0GGv1Y=
+
+Name: res/drawable-ldpi/tab_icon_chart_disabled.png
+SHA1-Digest: 6YBPZIAlG/kH+7Y7EvGQljp4/CM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DK
+SHA1-Digest: QVJDOxzoxaPgKRHe41jIoobMOS4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DJ
+SHA1-Digest: COROZj6cFgOSVxIKP907osI106o=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_881
+SHA1-Digest: NYpH6FveYFZ7RE1xUyEoIMeBwRI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_DO
+SHA1-Digest: ljl8XgqFili692P4S5kyPUAQr10=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SK
+SHA1-Digest: qEaBABdBAojbfxFOuwWSwdiZvaI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SL
+SHA1-Digest: HqvLFeLlLR9e7x48X2zy15fq738=
+
+Name: R.java.d
+SHA1-Digest: RBv35IR1oS8/OQT3KdG0ziHmckc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CR
+SHA1-Digest: kYC9DudoxV8U9ovEJwSENWge/es=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SI
+SHA1-Digest: Q1BzXCQSFv6fRgjCE7qoCThIEEg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SJ
+SHA1-Digest: DNzECz1ggRbSEaB5iT9rQT4hHqs=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SO
+SHA1-Digest: 9Xso0Ci5g5RfHigXoTxM6TS/2C4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CU
+SHA1-Digest: LQaIwnFy/m+Nc+qeAAUAJOqubHo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CV
+SHA1-Digest: CX/EQUbBFej7oq5KuQkS0RAVSyc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SM
+SHA1-Digest: JgcPCjBEw1h5x0a3VLoOfx3dLJE=
+
+Name: res/drawable-ldpi/lap_rect_background.png
+SHA1-Digest: ytEdSt46GF6Pb/gNmWTxdhEwNbU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CW
+SHA1-Digest: z+DSW+ubOLbkCcXO2jnDgC7cCxM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SN
+SHA1-Digest: /7G+ge0fA30Wqp/XSTRSCMqGITY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CX
+SHA1-Digest: 0nnG1IH+KHsjZo6oq677WOkcgh4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SC
+SHA1-Digest: ge8IOfxiWWnLKpyJLuKACZ7dpyA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CY
+SHA1-Digest: 9G/qftjKeXKPNgl7VlpmXjJS/Jo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SD
+SHA1-Digest: PWOc+feoFAEqx/UKm/WhB6xsZ8Y=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CZ
+SHA1-Digest: b3fJAB9HM3+ND+kdn+INjan6T6A=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SA
+SHA1-Digest: VfigTFBKgvb7J/eFpHYdrZcOja8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SB
+SHA1-Digest: qxR054ksT1UBe/OySEsDxpeUQs0=
+
+Name: res/drawable/countdown_button_background_selected.xml
+SHA1-Digest: fBSfNAbnONbYJcs91VSASFwdsU4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SG
+SHA1-Digest: zeWuTIVurylyJNPL259b+3ldQtg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SH
+SHA1-Digest: NcFBHwmsm5UbZyPjIO9J6WjuB5o=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SE
+SHA1-Digest: VzprwSU/O3glg4UPX36Y9IYd76c=
+
+Name: org/achartengine/image/zoom_in.png
+SHA1-Digest: 8BdHj5K0I7rn17mdrqnDMNYpb30=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CA
+SHA1-Digest: pWy18/cl1Bunoae7SMRMpWPk5Eo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CD
+SHA1-Digest: yMZ/Y/Wzo41ovRP8M6b1o8/1UDg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CC
+SHA1-Digest: ch4QSKQng9USqVoOLPJgZoBmK3Y=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CF
+SHA1-Digest: xgsLbW45MaZKxqsBW6NhOuJnGDg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CH
+SHA1-Digest: biMjozVQlDB2hX9VIWr5Jt1JaI4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CG
+SHA1-Digest: LVZnKJaOpw8bXm0UpBSAYrjpN2A=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RS
+SHA1-Digest: L/XAulQIMQ34vmIqYqivLnPfjXA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CI
+SHA1-Digest: lETW2VC1ybehN3Xcyc/kts0maWM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CL
+SHA1-Digest: mYrfnNPfIf2uSGaFF8DDNgYlkO8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CK
+SHA1-Digest: yZqINeAzEo8YWr5pK8/pXc+6VCc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RW
+SHA1-Digest: xMMQhHhBv4MS4qqD8jwnawCUSes=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CN
+SHA1-Digest: Aquk0HNXwdrq4YqY+WfN/lFkgZI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CM
+SHA1-Digest: NQu3b1A854MQ+edFbH7np14vqgk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_RU
+SHA1-Digest: eAxo3I6PYUie3iB9KH+Oq2PV3Kk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_CO
+SHA1-Digest: gMNTCH4PF4rKbEGhMO7d4HpV0xM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TN
+SHA1-Digest: oYB9vpmQZxz8DuHVXNgcCu//bVw=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TO
+SHA1-Digest: +91D1RxVhgPyyn3D/9EmRg6myno=
+
+Name: res/color/vpi__light_theme.xml
+SHA1-Digest: X0hZzs0ijtexwyrHuXvCuY/o0+0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BW
+SHA1-Digest: 3FHr+ET10gI7xOnasKOYZBYLJjY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BT
+SHA1-Digest: g0lg1nHN12KU2lVVrX8KXnbEtgw=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TJ
+SHA1-Digest: SsswF5DG7sO3YjoR3sKx+xkcUdo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BR
+SHA1-Digest: z/JzOWwVCHXEmcUN6tbypPjTfeo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TK
+SHA1-Digest: Z2lINTiM1r4DHELLyGNgxfQwTrQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BS
+SHA1-Digest: KxC4bhGaqcfn96Ny++SoCgs4qp8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TL
+SHA1-Digest: mb/U7iiGzs1hJsf/x0+dg4z5gqI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TM
+SHA1-Digest: gmdmVH2ozjZfB9JlqpMfxDKPbEs=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BQ
+SHA1-Digest: T4Cx6lIXJhb/y+nDzEMq0Ae5b/Y=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TG
+SHA1-Digest: gBrOw++Yej7o7ujPnrBiTYmlL/0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TH
+SHA1-Digest: 2RpP1vbpqSvprT0BYIp6ho8V498=
+
+Name: res/drawable-ldpi/tab_icon_stopwatch_enabled.png
+SHA1-Digest: JQR87HUEqnHusZf9L4fw2aem3FQ=
+
+Name: res/layout/lap_activity.xml
+SHA1-Digest: qSMrndlHIju11k9jbt+6PVpWNS0=
+
+Name: resources.arsc
+SHA1-Digest: CkAx+L3lmIL5j9U9xsHtLfu4R3s=
+
+Name: res/layout/fragment_activity.xml
+SHA1-Digest: DRKC9Zh/8C8e5lV63/7iIBErX/0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BZ
+SHA1-Digest: GphOQNO4oX+x0PLegfB2vLQfp3M=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TC
+SHA1-Digest: JnYUhh6Y3DLQWnrpNVhqbfVveaY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TD
+SHA1-Digest: LBrGoulC25dy3+gFapYjms1zW2Q=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BY
+SHA1-Digest: JkWDZvq6nzAUPNBme8vtlAJN9GU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BG
+SHA1-Digest: CnFXPCs8+uA+GzbNOzrtyeFbxso=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BF
+SHA1-Digest: TPt+CkFG0OESx3xFBbyof93MgPU=
+
+Name: AndroidManifest.xml
+SHA1-Digest: WoQVXskklbQ+x8O37EecLD6Q4jI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BE
+SHA1-Digest: idh3nCXbfauLPajcHkq3O2DbpLI=
+
+Name: res/drawable-ldpi/star_click.png
+SHA1-Digest: k6Mkw3izVRhRVqeIQIJyTp0cwH4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BD
+SHA1-Digest: OMYLORtDpLvWWehw3E1ko7SZTFs=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SZ
+SHA1-Digest: GEAufT3GhKXzgWJQ3HmGN5E2b1E=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SY
+SHA1-Digest: iTHkJg7dInTE3itiOS4U9b4IsQ4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BB
+SHA1-Digest: FgxHHApa1EnRdx4Ob0YcoMQkEF4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BA
+SHA1-Digest: 9UWY1BIKShzyr5vHHYl8ZTf2zDw=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SV
+SHA1-Digest: 8VBrTN8eMHg9y+0QBXfPZa7KrdM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BO
+SHA1-Digest: 3GwKuI0RxV6LeKEalMAj20xMkLI=
+
+Name: res/drawable-ldpi/tab_icon_settings_disabled.png
+SHA1-Digest: o+PksmwXhJ/XUtqDhmuNkVABjDU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BN
+SHA1-Digest: Cc6PFs09wcKVw/Rmu2fiEJhXGrA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SX
+SHA1-Digest: Wz5OaoQJEws7HX6usrNkIjRq7t8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BM
+SHA1-Digest: Kvqbslk9UAIUrSyY0vPS7K/TTb0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BL
+SHA1-Digest: fOAsHnz29xlX2yZmIGO3f2kxSQg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SR
+SHA1-Digest: SXL9XhVvz9yhaZf95XjA7rE1gmk=
+
+Name: res/drawable-hdpi/vpi__tab_selected_focused_holo.9.png
+SHA1-Digest: YyCZ0NHjYUP2jEOwswAoE6MoWsc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BJ
+SHA1-Digest: ky4IhEnnOS+R9c5vCHMkLZ0yi6w=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ST
+SHA1-Digest: pbOc7lmHmQRR1f031nAr5/tEgdE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BI
+SHA1-Digest: a0r5jy+loh2MZgZeHkTu1+OV5qM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_SS
+SHA1-Digest: mawrpeL0yJP1hKPDW6tgEMFsD/E=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_BH
+SHA1-Digest: RmJDPYkztRV6P7LdHzIEVpHEyVI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AS
+SHA1-Digest: LanqsKahX9A6sY/89rsPtXPwSa4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AT
+SHA1-Digest: NgpKH2UIsuo77t7q8bUPiVD8RP0=
+
+Name: res/drawable-ldpi/hr_max_settings_active.png
+SHA1-Digest: zQEDOW11pFdM/ZOhlgPlmIH8JcY=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AU
+SHA1-Digest: /VVWMB5e1HKwiO82+ziG8+g2kOE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AO
+SHA1-Digest: k8xRuOvGEZxq88LTKSAYR1H2oMk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AR
+SHA1-Digest: BX4ljZYwrtWe/WWXiHvGWXLhU2s=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_UG
+SHA1-Digest: KkIWrRcfgZaotRLOuCWb77Vj7BE=
+
+Name: res/drawable-ldpi/tab_icon_countdown_disabled.png
+SHA1-Digest: nnbpljQkilg+J9LmhM+uaneDPYs=
+
+Name: classes.dex
+SHA1-Digest: sIAXenC4XlSxF4V1f/hvFnf22yg=
+
+Name: res/drawable-ldpi/hr_avg.png
+SHA1-Digest: fE0A30XqGgiCiWAM1D3lYfcUEYE=
+
+Name: res/drawable/time_rect_background.xml
+SHA1-Digest: hypjoBKnYwa+hnQYL3VAKh5VfLo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AW
+SHA1-Digest: nXLJuagPnMMZB3P3ojY9sOM9fwg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AX
+SHA1-Digest: hkmJbttbkiTsWRrqkqDBJZhJuhc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AZ
+SHA1-Digest: 6lGycewbx5LCsQ8W4n9kVCaS15E=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AD
+SHA1-Digest: JoMusZNzspdCsFCTzKHqwKjP3lo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_UA
+SHA1-Digest: AE0UyJ++xmy/mbjOTakjTc2J6HA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AC
+SHA1-Digest: mYpbk6y8zvUhxOf5LII2EUNspK8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AF
+SHA1-Digest: 9D4qYnw5238ySO6bUvxtB1MitnM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AE
+SHA1-Digest: CBAuh79W9x8QQa5r1MlF9QpcjaY=
+
+Name: res/drawable-ldpi/heart.png
+SHA1-Digest: istwgai6n+TfDwdETyotg38yfR0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TZ
+SHA1-Digest: p4gGICxN9hOPZzgsBmnQ8Uhrkvs=
+
+Name: res/drawable-ldpi/hr_max_settings_inactive.png
+SHA1-Digest: jW2688rNSP57557zh0hWUqxBDsk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AL
+SHA1-Digest: 9wEtJXoWZkI4TJOviBi0BPoN8m4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TW
+SHA1-Digest: O5nWgxFcVTdMUt9S/gNn/9T/VZI=
+
+Name: res/drawable-ldpi/hr_min_settings_inactive.png
+SHA1-Digest: dMuN0V4i3jTnpiHYs7q8LRq3dZc=
+
+Name: res/menu/activity_fragment.xml
+SHA1-Digest: 1AnAFkLlwJXZMXfH3z30vHiDTac=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TV
+SHA1-Digest: E7I/lYffJVeuEcZuFhA8g7+d6Lk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AM
+SHA1-Digest: u7zOAsa6Qlq4K/qV6qinjQ3GOX0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TT
+SHA1-Digest: /SalTSFVc694cszUGOSWNXBS0yI=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AG
+SHA1-Digest: G8WA3zIiB9fflABdH9b3ADVHD4M=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_TR
+SHA1-Digest: kPuddnczPThjBKFLrdUN8PDaCYo=
+
+Name: res/anim/push_in.xml
+SHA1-Digest: gCW9/xEu9v3yH0o8YL8gP2d1LM0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_AI
+SHA1-Digest: qJs1reiK+34QLrkkjaU2Bm+60x4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NA
+SHA1-Digest: 2xw2MPwZDxAEyzAAqm3LhAGtG6U=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NC
+SHA1-Digest: S7PGqYssz6p16+HkCjjfcPTDM/w=
+
+Name: res/drawable-ldpi/tab_background_selected_holo.9.png
+SHA1-Digest: oei+wWYv5Fx1EcDX/g1gg/wA4jE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NE
+SHA1-Digest: SWsfqdcHGrufefSd48WYWaY+p8Y=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NG
+SHA1-Digest: mmRJX7SI+PIYyUn32wh+XriPxyo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NF
+SHA1-Digest: lg1qFkkFvKznYO5ywLg1xKqEyrw=
+
+Name: res/drawable-mdpi/vpi__tab_selected_pressed_holo.9.png
+SHA1-Digest: LldjWhl2yLUbokSickpz3Mb8isk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NI
+SHA1-Digest: Y0xwUhaP381nydg9NjupCqQ2JXI=
+
+Name: res/drawable-ldpi/stopwatch.png
+SHA1-Digest: ddt4J1X5dL+euBEybs1B2QkGXks=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MK
+SHA1-Digest: veihWnbi8DA6QOpe6JbF0jytXzo=
+
+Name: res/drawable-mdpi/vpi__tab_selected_holo.9.png
+SHA1-Digest: 8sgxuVxhFo6eSxCIpjtdalG/XP8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_ML
+SHA1-Digest: XdbuKOQXbeSlQUIQW+Fwv14jYhk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MM
+SHA1-Digest: ll8b6Fs+aCxY1neLpMr4L4lNYeU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MN
+SHA1-Digest: Q1fM2m03NVjXMOs0vNWTcunifKE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MO
+SHA1-Digest: iFTYYXRVCyCTwl6VBalVXMlDGg0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MP
+SHA1-Digest: bam7BRWdqGfN4xX1BdoxXMV8tbE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MQ
+SHA1-Digest: xXOasnT0phniedxhKMsvcYVgR6A=
+
+Name: res/drawable-ldpi/tab_background_unselected_pressed_holo.9.png
+SHA1-Digest: yVjkw4i4Gic+yjhNwG44LJ0EFY4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MR
+SHA1-Digest: co/xU7DPQTfrwH2gkk92SeypBLg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MS
+SHA1-Digest: SkClG7GAtVXW7mQR9g6kFugSv3c=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MT
+SHA1-Digest: iJusiMqdiNu/UNnnrjqnm/I9Emg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MU
+SHA1-Digest: Z/lEB56Ngp82Y+/XBFI3dMw5ac8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MV
+SHA1-Digest: 1p7CnjAF3vlV83ttsEgIBDCLar0=
+
+Name: res/drawable-ldpi/reset_image.png
+SHA1-Digest: uZyn9t1jkmv9TXCfX+7NuELFQBM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MW
+SHA1-Digest: mwDqM2iw0BhkR/hlBoyewVJWwmE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MX
+SHA1-Digest: UbLWgIswaKwj/OtaVgEemyHtHUo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MY
+SHA1-Digest: PMaloKBWWtkpDY25cA6sCgzDETA=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_MZ
+SHA1-Digest: lRnB/6zG7pcaKT0u6wpDaBJpHGA=
+
+Name: res/menu/activity_bpm.xml
+SHA1-Digest: 1AnAFkLlwJXZMXfH3z30vHiDTac=
+
+Name: res/layout/countdown_fragment.xml
+SHA1-Digest: ZuAs+iiiBO8+5IDV2oAcLhwmO7g=
+
+Name: res/anim/push_out.xml
+SHA1-Digest: nNoc/kE3QJbqYE2zD+XMPwv+H3k=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NO
+SHA1-Digest: CP8z+3iiYNOlHBgbOeF73GY/ml8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NL
+SHA1-Digest: r//N05zlAjeSxs0oXbVzNDmQwGo=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NR
+SHA1-Digest: CR4ucVCcHyihQxoNJVc1VA3qK8E=
+
+Name: res/drawable-ldpi/star_red.png
+SHA1-Digest: xNdzfpGnO79oKx1Aw/Cg7tPMJX4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NP
+SHA1-Digest: czHMWpD2AZnIcHwte6q7BFVtxYc=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NU
+SHA1-Digest: GM6njRvrHdSjjZSTZvLblO/02xU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_NZ
+SHA1-Digest: uIMYo9+KHGEv6vvDsn1N6LIHIaQ=
+
+Name: res/drawable/countdown_buttons_background.xml
+SHA1-Digest: yTjUO5RAakp0HwCCyIPDKXZH2Oc=
+
+Name: res/drawable-ldpi/tab_background_unselected_holo.9.png
+SHA1-Digest: JPU74pQr9mE10UIAtg9qIxFm+zY=
+
+Name: res/drawable-xhdpi/vpi__tab_unselected_focused_holo.9.png
+SHA1-Digest: NmRDFePyPs5iQYP0m4GdvViXRv8=
+
+Name: res/drawable/tab_icon_stopwatch.xml
+SHA1-Digest: 1mrOFZ5UkEAb/jSQwR4sjbJMPMM=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PE
+SHA1-Digest: jS7L+AD8iSrhaJA+mc2DiLRWIB8=
+
+Name: res/drawable-xhdpi/vpi__tab_unselected_pressed_holo.9.png
+SHA1-Digest: YqrTPkw0EJvd8lkN0Y76St2GtT0=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PA
+SHA1-Digest: RooRJXACtM1cLli7mFQuYYHXUaA=
+
+Name: res/drawable-ldpi/tab_icon_countdown_enabled.png
+SHA1-Digest: AzniliSnmAbzuu+DkOFMXW1UbLw=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PK
+SHA1-Digest: o36B/DnGOvu21wyY3bDb7hvV4SQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PM
+SHA1-Digest: 9woS0YX85C6VXaSFbMjoWJdgRDc=
+
+Name: res/drawable/tab_icon_countdown.xml
+SHA1-Digest: xbiXKgoyRyhrK7wCI7v2CYI+YWg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PL
+SHA1-Digest: NP4JqwJkQI591DLbMU472uadXQw=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PG
+SHA1-Digest: 4saI/z0tVpvLLVZv65RH04FcalQ=
+
+Name: res/drawable/alarm_view.xml
+SHA1-Digest: +uOam+gXO/08CvOE0M8Ro9HNszE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PF
+SHA1-Digest: rx+eIkQKQBHVMLd8+3iZ5fbJ8F4=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PH
+SHA1-Digest: gbfNlK/8BG8M078H8KuoFs4srA8=
+
+Name: res/drawable-xhdpi/vpi__tab_selected_focused_holo.9.png
+SHA1-Digest: AmjEYxvpuVtaYTL71e9rnvkbedE=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_OM
+SHA1-Digest: +WzMxGJwfACy48Tkb9Huz2s4I1c=
+
+Name: res/layout/rtl_alert_dialog.xml
+SHA1-Digest: baD5lE7/ZPkGSUsTgDDEs4LCddw=
+
+Name: res/drawable/radio_button_max.xml
+SHA1-Digest: TV2S0u9oPFUAPEOMcU6TuAdFLsQ=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_QA
+SHA1-Digest: lS7Xq7JFF7zLekpYoaklTihKs9k=
+
+Name: res/layout/lap_row.xml
+SHA1-Digest: e/K5uSnwPnFKyjtB+cl9H4o8sbU=
+
+Name: res/drawable-mdpi/vpi__tab_unselected_focused_holo.9.png
+SHA1-Digest: bRiJ4s/uB/Jt6SfNSmYPrmuEQUk=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PT
+SHA1-Digest: yipIp02isNdD5enDNN7rctUv0GA=
+
+Name: res/drawable/vpi__tab_indicator.xml
+SHA1-Digest: 8ufuLNt8NQHgjLvMOsVfNlZxGqg=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PR
+SHA1-Digest: bAuDvHCXaBpED0zbpZLmCpkjXm8=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PS
+SHA1-Digest: D6srVj7x8zCEJueGYucnGP9b/jU=
+
+Name: it/kynetics/imwatch/imcloud/ImCloudService.java.d
+SHA1-Digest: TiVqPfwhvn+vLBPcKVKEflPnJSs=
+
+Name: res/drawable-ldpi/lap_image_enabled.png
+SHA1-Digest: ZzBEtNl/a9va2iMrJX/Wz2lP85I=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PY
+SHA1-Digest: /VWPLC3Nt3FluOMoaR0mgJ5VGTU=
+
+Name: com/google/i18n/phonenumbers/data/PhoneNumberMetadataProto_PW
+SHA1-Digest: lWrof2mBk183udlMQSW55JHV6hA=
+

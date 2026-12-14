@@ -1,0 +1,82 @@
+Node 0, zone      DMA
+  pages free     1760
+        min      45
+        low      56
+        high     67
+        scanned  0
+        spanned  4096
+        present  4064
+    nr_free_pages 1760
+    nr_inactive_anon 344
+    nr_active_anon 130
+    nr_inactive_file 102
+    nr_active_file 3
+    nr_unevictable 0
+    nr_mlock     0
+    nr_anon_pages 472
+    nr_mapped    44
+    nr_file_pages 107
+    nr_dirty     0
+    nr_writeback 0
+    nr_slab_reclaimable 4
+    nr_slab_unreclaimable 8
+    nr_page_table_pages 78
+    nr_kernel_stack 10
+    nr_unstable  0
+    nr_bounce    0
+    nr_vmscan_write 0
+    nr_writeback_temp 0
+    nr_isolated_anon 0
+    nr_isolated_file 0
+    nr_shmem     2
+        protection: (0, 111, 111)
+  pagesets
+    cpu: 0
+              count: 0
+              high:  0
+              batch: 1
+  all_unreclaimable: 0
+  prev_priority:     12
+  start_pfn:         262144
+  inactive_ratio:    1
+Node 0, zone   Normal
+  pages free     5168
+        min      315
+        low      393
+        high     472
+        scanned  0
+        spanned  28672
+        present  28448
+    nr_free_pages 5168
+    nr_inactive_anon 6485
+    nr_active_anon 2157
+    nr_inactive_file 7334
+    nr_active_file 4067
+    nr_unevictable 895
+    nr_mlock     0
+    nr_anon_pages 8515
+    nr_mapped    8239
+    nr_file_pages 12430
+    nr_dirty     1
+    nr_writeback 0
+    nr_slab_reclaimable 386
+    nr_slab_unreclaimable 665
+    nr_page_table_pages 856
+    nr_kernel_stack 179
+    nr_unstable  0
+    nr_bounce    0
+    nr_vmscan_write 0
+    nr_writeback_temp 0
+    nr_isolated_anon 0
+    nr_isolated_file 0
+    nr_shmem     134
+        protection: (0, 0, 0)
+  pagesets
+    cpu: 0
+              count: 6
+              high:  42
+              batch: 7
+  all_unreclaimable: 0
+  prev_priority:     12
+  start_pfn:         266240
+  inactive_ratio:    1

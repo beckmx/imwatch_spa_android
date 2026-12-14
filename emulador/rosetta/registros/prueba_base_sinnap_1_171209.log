@@ -1,0 +1,7 @@
+emulator: WARNING: Couldn't find file emulador/sdk25/tools/lib/ca-bundle.pem
+
+emulator: WARNING: Classic qemu does not support SMP. The hw.cpu.ncore option from your config file is ignored.
+emulator: WARNING: UpdateCheck: Failure: libcurl is not initialized. Bailing.
+emulator: WARNING: UpdateCheck: failed to get the latest version, skipping check (current version '25.1.7'
+rosetta error: unexpectedly got a signal in sigtramp
+ 

@@ -1,0 +1,624 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<packages>
+<permission-trees />
+<permissions>
+<item name="android.permission.BACKUP" package="android" />
+<item name="android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS" package="com.android.providers.downloads" />
+<item name="android.permission.MOUNT_FORMAT_FILESYSTEMS" package="android" />
+<item name="android.permission.FACTORY_TEST" package="android" />
+<item name="android.permission.SET_ACTIVITY_WATCHER" package="android" />
+<item name="it.imwatch.imcloud.UPDATE" package="it.kynetics.imwatch.imagent" />
+<item name="android.permission.CLEAR_APP_USER_DATA" package="android" />
+<item name="android.permission.VIBRATE" package="android" />
+<item name="android.permission.GET_ACCOUNTS" package="android" />
+<item name="android.permission.CHANGE_WIFI_MULTICAST_STATE" package="android" />
+<item name="android.permission.ACCESS_DOWNLOAD_MANAGER" package="com.android.providers.downloads" />
+<item name="it.kynetics.imwatch.permission.SHUTDOWN" package="it.kynetics.imwatch.shutdownservice" />
+<item name="android.permission.BROADCAST_WAP_PUSH" package="android" />
+<item name="android.permission.WRITE_CONTACTS" package="android" />
+<item name="android.permission.CALL_PRIVILEGED" package="android" />
+<item name="android.permission.FORCE_BACK" package="android" />
+<item name="android.permission.SET_PREFERRED_APPLICATIONS" package="android" />
+<item name="android.permission.ACCESS_CHECKIN_PROPERTIES" package="android" />
+<item name="android.permission.READ_USER_DICTIONARY" package="android" />
+<item name="android.permission.CONTROL_LOCATION_UPDATES" package="android" />
+<item name="android.permission.WRITE_APN_SETTINGS" package="android" />
+<item name="android.permission.GET_PACKAGE_SIZE" package="android" />
+<item name="android.permission.SYSTEM_ALERT_WINDOW" package="android" />
+<item name="com.android.browser.permission.WRITE_HISTORY_BOOKMARKS" package="android" />
+<item name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" package="android" />
+<item name="it.imwatch.bluetooth.api.BIND_API_SERVICE" package="it.imwatch.bluetooth.api" />
+<item name="android.permission.WRITE_SECURE_SETTINGS" package="android" />
+<item name="android.permission.SET_PROCESS_LIMIT" package="android" />
+<item name="android.permission.RECEIVE_WAP_PUSH" package="android" />
+<item name="it.imwatch.permission.INSTAGRAM_DATA" package="it.imwatch.instagram" />
+<item name="android.permission.DUMP" package="android" />
+<item name="com.android.browser.permission.READ_HISTORY_BOOKMARKS" package="android" />
+<item name="android.permission.INSTALL_LOCATION_PROVIDER" package="android" />
+<item name="android.permission.READ_FRAME_BUFFER" package="android" />
+<item name="android.permission.STOP_APP_SWITCHES" package="android" />
+<item name="android.permission.INTERNAL_SYSTEM_WINDOW" package="android" />
+<item name="android.permission.ACCESS_FINE_LOCATION" package="android" />
+<item name="android.permission.SEND_SMS" package="android" />
+<item name="android.permission.ACCESS_WIFI_STATE" package="android" />
+<item name="android.permission.BIND_APPWIDGET" package="android" />
+<item name="android.permission.SET_ALWAYS_FINISH" package="android" />
+<item name="android.permission.INJECT_EVENTS" package="android" />
+<item name="android.permission.BROADCAST_PACKAGE_REMOVED" package="android" />
+<item name="android.permission.HARDWARE_TEST" package="android" />
+<item name="android.permission.MASTER_CLEAR" package="android" />
+<item name="android.permission.READ_SMS" package="android" />
+<item name="android.permission.SUBSCRIBED_FEEDS_WRITE" package="android" />
+<item name="android.permission.PROCESS_OUTGOING_CALLS" package="android" />
+<item name="android.permission.SET_ANIMATION_SCALE" package="android" />
+<item name="android.permission.READ_PHONE_STATE" package="android" />
+<item name="android.permission.RECEIVE_BOOT_COMPLETED" package="android" />
+<item name="android.permission.BROADCAST_SMS" package="android" />
+<item name="android.permission.ACCESS_DRM" package="com.android.providers.drm" />
+<item name="android.permission.FLASHLIGHT" package="android" />
+<item name="android.permission.STATUS_BAR" package="android" />
+<item name="android.permission.PACKAGE_USAGE_STATS" package="android" />
+<item name="android.permission.BATTERY_STATS" package="android" />
+<item name="android.permission.CALL_PHONE" package="android" />
+<item name="android.permission.ACCESS_MOCK_LOCATION" package="android" />
+<item name="android.permission.MODIFY_AUDIO_SETTINGS" package="android" />
+<item name="android.permission.INSTALL_PACKAGES" package="android" />
+<item name="android.permission.MANAGE_APP_TOKENS" package="android" />
+<item name="android.permission.CHANGE_WIFI_STATE" package="android" />
+<item name="android.permission.PERSISTENT_ACTIVITY" package="android" />
+<item name="android.permission.WRITE_SMS" package="android" />
+<item name="android.permission.MODIFY_PHONE_STATE" package="android" />
+<item name="android.permission.RECEIVE_SMS" package="android" />
+<item name="android.permission.RESTART_PACKAGES" package="android" />
+<item name="android.permission.DISABLE_KEYGUARD" package="android" />
+<item name="android.permission.GLOBAL_SEARCH_CONTROL" package="android" />
+<item name="it.imwatch.permission.email" package="it.kynetics.imwatch.email" />
+<item name="android.permission.GLOBAL_SEARCH" package="android" />
+<item name="android.permission.READ_CALENDAR" package="android" />
+<item name="android.permission.BROADCAST_STICKY" package="android" />
+<item name="android.permission.WRITE_SYNC_SETTINGS" package="android" />
+<item name="android.permission.RECORD_AUDIO" package="android" />
+<item name="android.permission.SIGNAL_PERSISTENT_PROCESSES" package="android" />
+<item name="android.permission.ACCESS_DOWNLOAD_MANAGER_ADVANCED" package="com.android.providers.downloads" />
+<item name="it.imwatch.imcloud.UPDATE_INTERNAL" package="it.kynetics.imwatch.imagent" />
+<item name="it.kynetics.imwatch.iws.START_STOP_IWS" package="it.kynetics.imwatch.iws" />
+<item name="android.permission.WRITE_OWNER_DATA" package="android" />
+<item name="android.permission.SHUTDOWN" package="android" />
+<item name="android.permission.BIND_INPUT_METHOD" package="android" />
+<item name="android.permission.READ_CONTACTS" package="android" />
+<item name="android.permission.ACCESS_SURFACE_FLINGER" package="android" />
+<item name="android.permission.READ_SYNC_SETTINGS" package="android" />
+<item name="android.permission.CHANGE_COMPONENT_ENABLED_STATE" package="android" />
+<item name="android.permission.ACCESS_NETWORK_STATE" package="android" />
+<item name="android.permission.WAKE_LOCK" package="android" />
+<item name="android.permission.ACCESS_COARSE_LOCATION" package="android" />
+<item name="android.permission.EXPAND_STATUS_BAR" package="android" />
+<item name="android.permission.READ_INPUT_STATE" package="android" />
+<item name="android.permission.CHANGE_BACKGROUND_DATA_SETTING" package="android" />
+<item name="android.permission.DELETE_PACKAGES" package="android" />
+<item name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS" package="android" />
+<item name="android.permission.CHANGE_CONFIGURATION" package="android" />
+<item name="android.permission.WRITE_USER_DICTIONARY" package="android" />
+<item name="android.permission.REORDER_TASKS" package="android" />
+<item name="android.permission.UPDATE_DEVICE_STATS" package="android" />
+<item name="android.permission.CLEAR_APP_CACHE" package="android" />
+<item name="android.permission.SET_WALLPAPER_HINTS" package="android" />
+<item name="android.permission.READ_OWNER_DATA" package="android" />
+<item name="android.permission.SET_TIME_ZONE" package="android" />
+<item name="android.permission.BRICK" package="android" />
+<item name="android.permission.WRITE_SETTINGS" package="android" />
+<item name="android.permission.READ_SYNC_STATS" package="android" />
+<item name="android.permission.SUBSCRIBED_FEEDS_READ" package="android" />
+<item name="android.permission.SET_WALLPAPER" package="android" />
+<item name="android.permission.WRITE_GSERVICES" package="android" />
+<item name="android.permission.GET_TASKS" package="android" />
+<item name="android.permission.REBOOT" package="android" />
+<item name="android.permission.DELETE_CACHE_FILES" package="android" />
+<item name="android.permission.CHANGE_NETWORK_STATE" package="android" />
+<item name="android.permission.SET_ORIENTATION" package="android" />
+<item name="android.permission.RECEIVE_MMS" package="android" />
+<item name="android.permission.SET_DEBUG_APP" package="android" />
+<item name="android.permission.DEVICE_POWER" package="android" />
+<item name="android.permission.WRITE_CALENDAR" package="android" />
+</permissions>
+<package name="it.kynetics.imwatch.iws" codePath="/system/app/it.kynetics.imwatch.iws.apk" system="true" ts="1373878214000" version="2" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" key="308204873082036fa003020102020900f3757cfbba45828c300d06092a864886f70d0101050500308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e6974301e170d3132303832323136333230395a170d3331313032323136333230395a308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e697430820120300d06092a864886f70d01010105000382010d00308201080282010100ca9745ba4249e331c2533b85a568c4c18867f8d3d1dc98a062b60bf4919c400bb8574ef9d0d087f6a14ea0151faf353725f7a46deb17e400e1db2badefb42348f5d57c918ceeb476c969f52eeabdc431966099bde9a7c5ebeb58944079e01dbbb5dc10f4889bf91d620664bd6951fc1ed5a0297a06db3fcfbc442b3f7ddca6b1086050345d011d9997471e9b704662c56a6147957139eedd638af21a9d50737c074a78a0b039d950a8a3cdc76f49349d353358d66ee00d01d886ffc50520d67347dffc5359bec382257e83c7769b486731d51ddc55cf97635ab7fb5bdc24be22e1cd70e05bd1483a26f7f4956bdd7739fa04cd35217fe9e0d591717b1bf31bd7020103a381f13081ee301d0603551d0e04160414c0b448a7d9943eb049b0b4b4c6ee691a5185a90f3081be0603551d230481b63081b38014c0b448a7d9943eb049b0b4b4c6ee691a5185a90fa1818fa4818c308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e6974820900f3757cfbba45828c300c0603551d13040530030101ff300d06092a864886f70d010105050003820101002f962f23e081875554046dca25c126b73b218be5d3eb1c6b82f8366dc0d0a96be41d18d2604eb16bd3f70a97f8a34dd3aaf0328e4d7086263541290599272496f37c125e523fd82c9717b31c17acc29dd5d32ab26add27700b16a0f9fa217548d7bcd4e3fbc14a92f86bc846ccddc499b84187ffa97ce0f0e015f46e68063e88b76aa66d2e56ec9efafe37bff60567ed16a2fc577b2dbf517ffee8a34079d75cd2ccb85d7bc1f0b1c0e7e37c69967180db6e503f7f24793b476bc3161c13ee38b30ea72af011f0d10f4a688a428f74972f14d3bc8e242714adb1707f616930bd81d12d1fc4f6a98b3df5b0bc288fc3c101095ba4608c110eef9df6dfb2ccb2fc" />
+</sigs>
+</package>
+<package name="it.imwatch.launcher.bertha" codePath="/system/app/it.imwatch.launcher.bertha.apk" system="true" ts="1373617906000" version="2" userId="10028">
+<sigs count="1">
+<cert index="1" key="3082023b308201a4a00302010202044f61f87b300d06092a864886f70d01010505003062310b30090603550406130249543110300e06035504081307566963656e7a61311330110603550407130a4d6f6e74657669616c653110300e060355040a130749276d20537061311a3018060355040313114e756e7a696f204d617274696e656c6c6f301e170d3132303331353134313130375a170d3337303330393134313130375a3062310b30090603550406130249543110300e06035504081307566963656e7a61311330110603550407130a4d6f6e74657669616c653110300e060355040a130749276d20537061311a3018060355040313114e756e7a696f204d617274696e656c6c6f30819f300d06092a864886f70d010101050003818d0030818902818100c56e45f4f175de208adc47f8b9f8b26688552d315c69a5587133fa6621f5cf66a79255c2ad0a7f27653eb3398d1ff4d05acc409c47c5e4ae9fd2adddc9280e6d28390e73a14e204e15bc5b53ea35e2843aa40b42ff4a5d3183c1083ae308d3205b8429479c7890c2472e97f931f57b531b13edb900c94dfa35df3769254dd2450203010001300d06092a864886f70d01010505000381810084ab4a36e749628a6987a7d24f42dc201137df9f7c91216188d3f430e1fa6d3d67e37fe6365b1bf19af56d31272f8abe4e639f2a58e85512fcf850982cd61c6fa4569592e37aaaeea36a2e5800f5b1a582861973f7e938e83d22b0fddd9507ee4347f9219fc6090a415258b5f3bb3269422423c11620f4f8c3c6d294f3d171ec" />
+</sigs>
+</package>
+<package name="it.imwatch.sample.numpad" codePath="/data/app/it.imwatch.sample.numpad.apk" system="false" ts="1406842830000" version="1" userId="10041">
+<sigs count="1">
+<cert index="2" key="308201e53082014ea0030201020204538eab32300d06092a864886f70d01010505003037310b30090603550406130255533110300e060355040a1307416e64726f6964311630140603550403130d416e64726f6964204465627567301e170d3134303630343035313432365a170d3434303532373035313432365a3037310b30090603550406130255533110300e060355040a1307416e64726f6964311630140603550403130d416e64726f696420446562756730819f300d06092a864886f70d010101050003818d003081890281810096bc6037d971814dd4d82fdc36ffba264e79b3ddb77c0507d431d114d7fd59de4c042b4e60cffdf4f21a69afe907862707e68cf698560794892bc2f63801f43e3da37d802eb3b0fde6cfb56a5c6d925aaef4bbe4ee2bcbf53c7e183c65931f637bbde108b5a409847421fa880640cb6bcfb30772b6cab8d3a298b34a47e226010203010001300d06092a864886f70d010105050003818100164f65637a07335091190d887504621dcae1540e327e627c762c348ecc7f8bf0a3f000e85f114799adc9f8c3d3559186dcb283008added659a824ff902f4f480a7bc237efcb627a0f874f9efd781366575969f515a957eaef51d8b90b9c28cb810725441b4ad633c9a7be24b3734a6074b99f090f18c6afaa1d2914d586c5fc4" />
+</sigs>
+<perms />
+</package>
+<package name="com.android.providers.contacts" codePath="/system/app/ContactsProvider.apk" system="true" ts="1373459064000" version="4" sharedUserId="10002">
+<sigs count="1">
+<cert index="3" key="308204873082036fa003020102020900a22ad9251999869e300d06092a864886f70d0101050500308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e6974301e170d3132303832323136333230315a170d3331313032323136333230315a308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e697430820120300d06092a864886f70d01010105000382010d003082010802820101009d1b2b576efd9c7412e93e018f66d27fa170adff44e436ed57e2b79951c75ce0e226d6f4278d3e2785de03a00d78b2acad06b25a8a790dd200042b23dc921e4e850e1db265153fe5445d58acd2151a70650c97d8a2e0d81e20a154b2d70d9a1c60bd61fe6a120ba3f2921408bbf8f00b881c8698eed9bc0fe96d237fe3600806d8a76ef463621708d0ec650ae5ad711cb802f58af7519101f4596031cbe8f8c7fdac73c42725a3ad1d046912305416d636089e01a66e883e02af565fcc0a218a0d6c3142803af29946105e2913fdfe19abbcf37e1fb493ccd57327d8d4945c8a4eebb7d81a3baf260751f19e8c5e4e7d246e7758e52eebd637761205079c684f020103a381f13081ee301d0603551d0e0416041432173917436be421026eee1a043aa41e3609b7853081be0603551d230481b63081b3801432173917436be421026eee1a043aa41e3609b785a1818fa4818c308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e6974820900a22ad9251999869e300c0603551d13040530030101ff300d06092a864886f70d0101050500038201010014c2bc9c0496e3cfd94ab393658336b510a5a5837c0fa073e5517ae9fcb281b297ce584875587fa2ee40f9c63eaa5e2836595bb833b1944a9962362a7fa8083b6fa1dbf01c9f1cfa2bcdd2466ad1f44ed8927eb5c855f99b231d2e510dbc15d251422d446a6544a7f84bf2aa9b42336d3734dc4c8c1121f5764f6899c12dc326ba40e1f4f6a6748fb6eaf4df13f3c10d99d9dc9f524ec0b08a974905d1c02fea92f978afb8453538f5a52e0a8428aea9ad151924e84921978a59172642090e260d55781ab6ff062cac9844725291b413dc82983062716c2a18dec2610f681c37289accf079986ef5c81f170128071de8a789bbe9af3ef6a17389021dcaeb4c5b" />
+</sigs>
+</package>
+<package name="it.imwatch.compass" codePath="/system/app/it.imwatch.compass.apk" system="true" ts="1373617917000" version="1" userId="10026">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.eputility.worldcam" codePath="/data/app/it.eputility.worldcam.apk" system="false" ts="1406488808000" version="30" userId="10035" installer="it.kynetics.imwatch.imagent">
+<sigs count="1">
+<cert index="4" key="30820269308201d2a0030201020204511a589d300d06092a864886f70d01010505003078310e300c060355040613053030303534310d300b06035504081304526f6d6131123010060355040713094d616363617265736531153013060355040a130c456e7269636f20506176616e31153013060355040b130c456e7269636f20506176616e311530130603550403130c456e7269636f20506176616e3020170d3133303231323134353833375a180f32303833303132363134353833375a3078310e300c060355040613053030303534310d300b06035504081304526f6d6131123010060355040713094d616363617265736531153013060355040a130c456e7269636f20506176616e31153013060355040b130c456e7269636f20506176616e311530130603550403130c456e7269636f20506176616e30819f300d06092a864886f70d010101050003818d0030818902818100e214a5a27db6e5ed5e3b35aa896d91d723a373c52109d96b0be22e8b3f9d8c571386d53526b58d9ae822e37dce8db4ebd5d16f593b95390ca20872ab3ee615b97aeae86418c855f5df6de9451238fe0329b80c41bb1074a6022c58a8340ae72d6e039b0cff15ac3d926c44ac5f649465890ff3fb9ec70ef796e027c04377b3e70203010001300d06092a864886f70d010105050003818100900bb7cd941c51e784f95c0f0919354de5cd876438c355609c2ff53f5950fb6832575fb8a809a0e5642cfbe6f08e2abce962019a8f27c16614067d56c68ffce0647d576078590cc0e5c890c59426e41cfa0ff34e53c39d1b593a801fd94cc22f79e057228e4e9160bf2b0215f4d220fef42876bf56e0b382db77e01d209c531e" />
+</sigs>
+<perms>
+<item name="android.permission.SET_TIME_ZONE" />
+<item name="android.permission.INTERNET" />
+</perms>
+</package>
+<package name="com.android.googlesearch" codePath="/system/app/GoogleSearch.apk" system="true" ts="1373459064000" version="4" sharedUserId="10002">
+<sigs count="1">
+<cert index="3" />
+</sigs>
+</package>
+<package name="it.imwatch.phone.tardis" codePath="/system/app/it.imwatch.phone.tardis.apk" system="true" ts="1373875812000" version="1" userId="10014">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="com.android.settings" codePath="/system/app/Settings.apk" system="true" ts="1373459064000" version="4" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="com.android.camera" codePath="/system/app/Camera.apk" system="true" ts="1373459064000" version="4" sharedUserId="10011">
+<sigs count="1">
+<cert index="5" key="308204873082036fa00302010202090081000f51b7e83783300d06092a864886f70d0101050500308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e6974301e170d3132303832323136333031375a170d3331313032323136333031375a308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e697430820120300d06092a864886f70d01010105000382010d00308201080282010100e10dd7b2f6e62716fece43baf93f27bdd90be902e49c8d5ba0e3211cdd376af41c28ad6171a152322a1b19ce57e9a02260f5a01a94a86b3cb9ba2d5c332bb159b023da769e649053d6b5361d14bc297bd5cefae4eab016b46f8165c62071d1d43fa85afb2b2724ecbaec863f47864bb17fd83bb7ee84fc79623434d52cb3c47757c9534a7f76a8141cdb23ab83d52d4d28309016811b62fa06807edf1827dbdcaef1a8b0f6e977536242984d64190d27546fd4087cccb3e26c4e4fd20e7af994a483cb05a89c3896c48077fedaf37b6df928576dc562f0f8112de6eee601efc4afece830e5bbc8ae2369114ba31048d96a685ecf26e0726a6177feae39e02ab7020103a381f13081ee301d0603551d0e04160414f2247302b31ebb7103ef22251d79565ad15e0dac3081be0603551d230481b63081b38014f2247302b31ebb7103ef22251d79565ad15e0daca1818fa4818c308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e697482090081000f51b7e83783300c0603551d13040530030101ff300d06092a864886f70d010105050003820101007fcbc94f8c04730084484b15295b07f6dd1142d8fd0ad72df192d223ed2cecada75fdbca1721622ecc66a144ffa78143998870a043a91accb8e0d6628bf978627a0057cae2727f92dfdc18a3fbba628a3d093a699cf6f07569dda2cb5e7f6ad60c64f92e2140dcfa70699fb9bb2674e2c5258a5a10c5313c80728c50253ed8660f4495e6c01117c9b0aebfb8db9289a95407f1fda90ac3f45562a745d9b78564a2e065885937f9812b03108c785f57df87719fca15b3b95a1de52bd2847a981013592fc0fda2a1b7a036077ecb44d5078efc65b561b52267d927fc737fd1948458079906eecb6b612e74621bf006375787158b050c67ac6c18031609d91ba0bb" />
+</sigs>
+</package>
+<package name="com.iblabs.simmic" codePath="/data/app/com.iblabs.simmic.apk" system="false" ts="1406488834000" version="1" userId="10038" installer="it.kynetics.imwatch.imagent">
+<sigs count="1">
+<cert index="6" key="3082036d30820255a003020102020444527fed300d06092a864886f70d01010b05003066310b3009060355040613024553311630140603550408130d496c6c65732042616c65617273310e300c0603550407130570616c6d61310f300d060355040a130669626c616273310e300c060355040b1305646172696f310e300c06035504031305646172696f3020170d3133303331393139353135335a180f32323133303133303139353135335a3066310b3009060355040613024553311630140603550408130d496c6c65732042616c65617273310e300c0603550407130570616c6d61310f300d060355040a130669626c616273310e300c060355040b1305646172696f310e300c06035504031305646172696f30820122300d06092a864886f70d01010105000382010f003082010a0282010100bc2533ce245502c09e4cd00980717e100bc02a4a9bf449da885c98c030ffc914fb614460d9b73ea98422010a647de47145db2dd404a90cc18353d89b172032b5145d78239c12a2e0b5373e9a658322024f26ea9268d0ec987296a01f2fd76416089c799ce8627b94ff0e2414934b850a68180804b80113c6a0d13d98ccf154cc6e9b67eb93873573f95341dcbf1821982a50bc1fbea55e5961f2060bcbd1123ecb5647b50990adcdc1b03a9265251f7c599a1528a92b79f49fc61c87b0168b509851af9131b90002b9ae7d70713a76de71f21c3e84d1a5fa01905585a5b73f89e433ed41e42564031482f853cef2c6a3a7826a9661ea7ed551c51635fccdfced0203010001a321301f301d0603551d0e04160414a824c22a90579da8bee64facf2919fb43f7f595f300d06092a864886f70d01010b050003820101002956c52ed6fe888be2687d06c96e7eb974b9c5c3af3688dc38faa74b35af5b8c0c398de1715c5e6a88521024829513723400b0e579b8339355b0db878477086aed9de99da064a55568501dc9c8cd6cd69c60ea258a7beb922a1b7250756d5efa0744857c206bd1ca62b93f3960a66c33473ac5ac3ed900517f568814ce1a30314d1179173f92104bf00ac1bf88459a1c4165b9bf83b3b2894fdb7208afe431a994638ab949b18153bfbd4f239e0f274f3bd70b2a791f2a512c610edb8f1ed2a779f9d1cae1a408f6fd2d0130cb081f49d663ef1f5fd52f5400b67f80e12e43d2c448e504f45629bb619e74921fc4aaaf3d18547d873251c99d65221be74b46a4" />
+</sigs>
+<perms />
+</package>
+<package name="in.wptrafficanalyzer.viewpagerdemo" codePath="/data/app/in.wptrafficanalyzer.viewpagerdemo.apk" system="false" ts="1406935459000" version="1" userId="10044">
+<sigs count="1">
+<cert index="2" />
+</sigs>
+<perms />
+</package>
+<package name="com.android.inputmethod.latin" codePath="/system/app/LatinIME.apk" system="true" ts="1373459064000" version="4" sharedUserId="10002">
+<sigs count="1">
+<cert index="3" />
+</sigs>
+</package>
+<package name="com.example.android.gestures.demo.list" codePath="/data/app/com.example.android.gestures.demo.list.apk" system="false" ts="1406841859000" version="1" userId="10043">
+<sigs count="1">
+<cert index="2" />
+</sigs>
+<perms>
+<item name="android.permission.READ_CONTACTS" />
+</perms>
+</package>
+<package name="it.kynetics.imwatch.volumes" codePath="/system/app/it.kynetics.imwatch.volumes.apk" system="true" ts="1373618200000" version="1" userId="10020">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="com.example.android.gestures.demo" codePath="/data/app/com.example.android.gestures.demo.apk" system="false" ts="1406841808000" version="1" userId="10042">
+<sigs count="1">
+<cert index="2" />
+</sigs>
+<perms />
+</package>
+<package name="it.kynetics.imwatch.email" codePath="/system/app/it.kynetics.imwatch.email.apk" system="true" ts="1373617938000" version="2" userId="10021">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="jp.sakira.imcamerashutter" codePath="/data/app/jp.sakira.imcamerashutter.apk" system="false" ts="1406488766000" version="1" userId="10032" installer="it.kynetics.imwatch.imagent">
+<sigs count="1">
+<cert index="7" key="308202fb308202b9a00302010202044bd45f47300b06072a8648ce38040305003061310b3009060355040613024a50310e300c060355040813054169636869310f300d060355040713064e61676f7961310f300d060355040a130673616b697261310f300d060355040b130673616b697261310f300d0603550403130673616b697261301e170d3130303432353135323730335a170d3337303931303135323730335a3061310b3009060355040613024a50310e300c060355040813054169636869310f300d060355040713064e61676f7961310f300d060355040a130673616b697261310f300d060355040b130673616b697261310f300d0603550403130673616b697261308201b73082012c06072a8648ce3804013082011f02818100fd7f53811d75122952df4a9c2eece4e7f611b7523cef4400c31e3f80b6512669455d402251fb593d8d58fabfc5f5ba30f6cb9b556cd7813b801d346ff26660b76b9950a5a49f9fe8047b1022c24fbba9d7feb7c61bf83b57e7c6a8a6150f04fb83f6d3c51ec3023554135a169132f675f3ae2b61d72aeff22203199dd14801c70215009760508f15230bccb292b982a2eb840bf0581cf502818100f7e1a085d69b3ddecbbcab5c36b857b97994afbbfa3aea82f9574c0b3d0782675159578ebad4594fe67107108180b449167123e84c281613b7cf09328cc8a6e13c167a8b547c8d28e0a3ae1e2bb3a675916ea37f0bfa213562f1fb627a01243bcca4f1bea8519089a883dfe15ae59f06928b665e807b552564014c3bfecf492a0381840002818046489c8688c4f98faf463771dc35fbeac5e6cb8e58eb20191d754d3d4b6efe517d0e2c3b1a620c5b435c3490dc3d6a308adbcfef47554c07e0888b5c42f9f273ba93777325fcb0e57534c463f297a8adb700b54d4f7a9de096d01ef35b6864c1a610643f202d41af94e8a6bc6b76fe209e5c88987d098e5a487104e2dd85d463300b06072a8648ce3804030500032f00302c0214530ce5be08786ecdb6f7896a5eeebd91164a9ece02142a8c3202fc5651affd7f7429e8244276ed8f9587" />
+</sigs>
+<perms>
+<item name="android.permission.INTERNET" />
+<item name="android.permission.ACCESS_WIFI_STATE" />
+<item name="android.permission.ACCESS_NETWORK_STATE" />
+</perms>
+</package>
+<package name="com.svox.pico" codePath="/system/app/PicoTts.apk" system="true" ts="1373459064000" version="1" userId="10004">
+<sigs count="1">
+<cert index="8" key="308204873082036fa003020102020900a4288e7f5ce275d2300d06092a864886f70d0101050500308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e6974301e170d3132303832323136333133385a170d3331313032323136333133385a308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e697430820120300d06092a864886f70d01010105000382010d00308201080282010100a928615a40d45e5babc98f8ea07881d0b27768af4166f47248fceae6da8d5ce9cdbd89d00cf9e7e29247f1649d83cbeea848fb696214a01b442edcb4668db7bc8ef05fef0341686f7c5697e87bd84afa9ab300746ed2392292e0ba033217511e2c8d8e877f0fac2551375405a00fd22cc937d7216f1df33a1ccb020c42ad79644f25159680f62abd01bb4462e06e9549536065aa022b37266823c6de883a54d3ad1905226bd1c7082bc59952901d3ce84c7fdca625217b1c5a8f9de4924da9be431760b19bfc9bb9bab53d765e2805f8445682e074420887651d4010c5c4c2969be2a0eb97f52235744ccef8a346c816757f5fa4ec395ff8e1b33b9845cee72b020103a381f13081ee301d0603551d0e0416041455e6bfbdd0d50546f1359918d1fbb4fd37bdbd933081be0603551d230481b63081b3801455e6bfbdd0d50546f1359918d1fbb4fd37bdbd93a1818fa4818c308189310b3009060355040613024954310b3009060355040813025649311330110603550407130a4d6f6e74657669616c65310e300c060355040a1305696d5370613110300e060355040b1307696d57617463683110300e06035504031307696d57617463683124302206092a864886f70d0109011615617070737570706f727440696d77617463682e6974820900a4288e7f5ce275d2300c0603551d13040530030101ff300d06092a864886f70d010105050003820101002c0de546f57658a431834b0ac3a439dfd6b71b17f331a7150d01595170eb5deee218dae5c3e045f37f577438c39a6add66240551c3f25fe2115bd02d5c4701c7fd219d53ee9595b6853ee7c5f10f80c41b35d3305c7404419ae0acb6bbb4cc1d4581ff6fb143ab525ce987be99e8aa494309cd03e0f742712a3b5aecbb66bfad0aa00e7056a73f99dc4e251a4499bf48f21015ee4a3ae77f7fe404e1688b83f124e2d598d849d6df81856d2dd98522fda6cb975062747a1f6237df6134fabba7433e338fc87321905533cd6c6e43aa29222c9c0de05cdbf312d681f86460613126bd85e6a4b025d3702e5b12b368601f958f2629ac89ab9ec444b3b70eda83a0" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.shutdownservice" codePath="/system/app/ShutdownService.apk" system="true" ts="1373459064000" version="1" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.firstboot" codePath="/system/app/it.kynetics.imwatch.firstboot.apk" system="true" ts="1373617956000" version="1" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+<disabled-components>
+<item name="it.kynetics.imwatch.firstboot.ProgressDialogActivity" />
+</disabled-components>
+</package>
+<package name="it.kynetics.imwatch.music" codePath="/system/app/it.kynetics.imwatch.music.apk" system="true" ts="1373618115000" version="0" userId="10006">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.imwatch.alarmclock" codePath="/system/app/it.imwatch.alarmclock.apk" system="true" ts="1373617872000" version="1" userId="10012">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.settings" codePath="/system/app/it.kynetics.imwatch.settings.apk" system="true" ts="1373618069000" version="1" userId="10015">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.imwatch.callvoiceenabler.kitt" codePath="/data/app/it.imwatch.callvoiceenabler.kitt.apk" system="false" ts="1406488723000" version="1" userId="10030" installer="it.kynetics.imwatch.imagent">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+<perms>
+<item name="android.permission.WRITE_EXTERNAL_STORAGE" />
+</perms>
+</package>
+<package name="com.android.providers.media" codePath="/system/app/MediaProvider.apk" system="true" ts="1373459064000" version="4" sharedUserId="10011">
+<sigs count="1">
+<cert index="5" />
+</sigs>
+</package>
+<package name="it.imwatch.instagram" codePath="/system/app/it.imwatch.instagram.apk" system="true" ts="1373618085000" version="1" userId="10016">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="com.android.providers.downloads" codePath="/system/app/DownloadProvider.apk" system="true" ts="1373459064000" version="4" sharedUserId="10011">
+<sigs count="1">
+<cert index="5" />
+</sigs>
+</package>
+<package name="com.android.server.vpn" codePath="/system/app/VpnServices.apk" system="true" ts="1373459064000" version="4" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="it.imwatch.imtime" codePath="/system/app/it.imwatch.imtime.apk" system="true" ts="1373618033000" version="3" userId="10009">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.appointments" codePath="/system/app/it.kynetics.imwatch.appointments.apk" system="true" ts="1373617888000" version="2" userId="10022">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="com.android.contacts" codePath="/system/app/Contacts.apk" system="true" ts="1373459064000" version="4" sharedUserId="10002">
+<sigs count="1">
+<cert index="3" />
+</sigs>
+</package>
+<package name="it.imwatch.calculator" codePath="/system/app/it.imwatch.calculator.apk" system="true" ts="1373617910000" version="1" userId="10027">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.imwatch.imoticon" codePath="/data/app/it.imwatch.imoticon.apk" system="false" ts="1373618020000" version="1" userId="10029">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+<perms>
+<item name="android.permission.INTERNET" />
+<item name="android.permission.ACCESS_NETWORK_STATE" />
+<item name="android.permission.WAKE_LOCK" />
+<item name="android.permission.RECEIVE_BOOT_COMPLETED" />
+<item name="android.permission.READ_CONTACTS" />
+<item name="android.permission.VIBRATE" />
+</perms>
+</package>
+<package name="com.codyuselton.imwatchtimer" codePath="/data/app/com.codyuselton.imwatchtimer.apk" system="false" ts="1406488798000" version="2" userId="10034" installer="it.kynetics.imwatch.imagent">
+<sigs count="1">
+<cert index="9" key="308201a53082010ea0030201020204512dcdc3300d06092a864886f70d01010505003017311530130603550403130c436f6479205573656c746f6e301e170d3133303232373039313133315a170d3338303232313039313133315a3017311530130603550403130c436f6479205573656c746f6e30819f300d06092a864886f70d010101050003818d0030818902818100ec3f831c35eb25140c3d386234e00047af3dbac35cb09580eadadb966a9ffaf41b56f2dcd485f1fd9b302e6ecf6d7285eb544a0fa9b2e77fae22b2fd6944afecb049f2f483dacd085bec1fe376f459ca334d65b384e755c3566f4d58a70b14a6a9c6cd77aef6a7dc0b63a7b8c2ed4aef143348cd56949b8cf4832fa090b7df150203010001300d06092a864886f70d010105050003818100dafe46d0a9572d2abb355216e8631dc20c7dd417ab778ece299577d0e0c60b71b75382a18acf6ea099a2ce47ca4646cf5a8f6c0c32afd45e1bf297ff71483329300989fe3f93624c9987bfb0308cf44269e484eae421f091cfee2aaa1d779cbea15c8b420b796a910cf3005c98ca28642bacc6bb77c1dabcee63bfafcc510b20" />
+</sigs>
+<perms>
+<item name="android.permission.VIBRATE" />
+</perms>
+</package>
+<package name="it.kynetics.imwatch.facebook" codePath="/system/app/it.kynetics.imwatch.facebook.apk" system="true" ts="1373617951000" version="2" userId="10000">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.watch" codePath="/system/app/it.kynetics.imwatch.watch.apk" system="true" ts="1373618204000" version="1" userId="10003">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="mx.consultware.watcht" codePath="/data/app/mx.consultware.watcht.apk" system="false" ts="1406847450000" version="1" userId="10040">
+<sigs count="1">
+<cert index="2" />
+</sigs>
+<perms>
+<item name="android.permission.INTERNET" />
+<item name="android.permission.ACCESS_NETWORK_STATE" />
+<item name="android.permission.READ_CONTACTS" />
+</perms>
+</package>
+<package name="com.apk.battery" codePath="/data/app/com.apk.battery.apk" system="false" ts="1406488756000" version="1" userId="10031" installer="it.kynetics.imwatch.imagent">
+<sigs count="1">
+<cert index="10" key="308202c3308201aba00302010202040be1c1dd300d06092a864886f70d01010b050030123110300e0603550403130742617474657279301e170d3132313231393135313332365a170d3337313231333135313332365a30123110300e060355040313074261747465727930820122300d06092a864886f70d01010105000382010f003082010a0282010100b8c2408d1ff6eebb2bd8166183f7b2c3993b426fddc28a405c30650c5cf2a080f4ad99e19c15105847f7c8a2b8067723e13d85058946ac67d961d0e818ac467c9c2b56b7062c0381abc1bdd5f341ef0fc7ee6891ee3ee7c9c0fe2c8ee7efe8ded568ae2beaecfef6ae0b9a7a72c76c80fbacbaa8230beac9312f40a9b99ea6ddf8138f90392ce482803b68da438d6af8ba0f410bab6b4076710e72c1b7a249be6425424be7717e469700caa20a60e3d58eb1b6daf9b96c0f9e1f7f7e46a6d9d32b19be5cc7c5f8ae054f3dbe043a7008e53996fb771f565aa584582eb355ea89a576f94c7ee3f9fd80a74c1b6be563bca2730da03a3463d73cc24f84aeab10990203010001a321301f301d0603551d0e04160414a31dd3daecc5cbedc194054b8b1e9367388e8398300d06092a864886f70d01010b05000382010100a4ab97bf7ff2784f959b542f6373c9c107ad06cdf4b8952a9afa0252f55b347e3fb9ab5446e1f9f04dc0cc13e6e00b52349a1a4b99c1aa075503266b619df64abd3bb78e08e1fff4874662ee50fe5bca1a8d38887aa230e7156435c5946e5e8d2e5ee47e354750e3632f955a2328cf1a589ce73e35be5c065df008faaa85effa8f6ec38d4c76eba9749402f792c39cc34fe25a5a4ee22dabaa79bd2750818065ca37e0f34cd00e9cf784595978e0ad4e634f1fabeb81476fb0c5785c26811a8c5b6ed85d4992ba6a4daef03cf62cdc4173c2666ba1245cceec0ee66b11637765b37b4e2583111a57c5841336261b32c8da5d0cf43a476796cf0830ff0d2b3943" />
+</sigs>
+<perms />
+</package>
+<package name="it.kynetics.imwatch.stockmarket" codePath="/system/app/it.kynetics.imwatch.stockmarket.apk" system="true" ts="1373618180000" version="1" userId="10008">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.gallery" codePath="/system/app/it.kynetics.imwatch.gallery.apk" system="true" ts="1373617960000" version="1" userId="10007">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.messages" codePath="/system/app/it.kynetics.imwatch.messages.apk" system="true" ts="1373618099000" version="1" userId="10005">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.imwatch.bluetooth.api" codePath="/system/app/it.imwatch.bluetooth.api.apk" system="true" ts="1373618229000" version="1" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.news" codePath="/system/app/it.kynetics.imwatch.news.apk" system="true" ts="1390310758000" version="2" userId="10010">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="com.android.providers.userdictionary" codePath="/system/app/UserDictionaryProvider.apk" system="true" ts="1373459064000" version="4" sharedUserId="10002">
+<sigs count="1">
+<cert index="3" />
+</sigs>
+</package>
+<package name="com.android.providers.settings" codePath="/system/app/SettingsProvider.apk" system="true" ts="1373459064000" version="4" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="com.android.providers.applications" codePath="/system/app/ApplicationsProvider.apk" system="true" ts="1373459064000" version="4" sharedUserId="10002">
+<sigs count="1">
+<cert index="3" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.imagent" codePath="/system/app/it.kynetics.imwatch.imagent.apk" system="true" ts="1373617976000" version="1" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="com.android.providers.telephony" codePath="/system/app/TelephonyProvider.apk" system="true" ts="1373459064000" version="4" sharedUserId="1001">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.imarket" codePath="/system/app/it.kynetics.imwatch.imarket.apk" system="true" ts="1390554022000" version="1" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="org.nf.sideloadmanager" codePath="/data/app/org.nf.sideloadmanager.apk" system="false" ts="1406488819000" version="3" userId="10036" installer="it.kynetics.imwatch.imagent">
+<sigs count="1">
+<cert index="11" key="308201e13082014aa00302010202045124c398300d06092a864886f70d01010505003035310b3009060355040613024445310f300d0603550407130653696567656e311530130603550403130c4e696c732046616572626572301e170d3133303232303132333734345a170d3433303231333132333734345a3035310b3009060355040613024445310f300d0603550407130653696567656e311530130603550403130c4e696c73204661657262657230819f300d06092a864886f70d010101050003818d0030818902818100a72cef96ceb4ddc5254781726aa1f2ae34aa4aa5be56d27687bf33ef6995745236e55df6ea5b4800de7c62768721eb2d0204f502b59c01f49008e94c8015320f6a7c71d213e2898133d5402061ea8b8d1318354f6bb7f44c1a3945377188f16b5cffba1f37ec44936b9cca74b952efb4708b53b9f564747cde23fb6742e661710203010001300d06092a864886f70d010105050003818100407150d6fa107d3ea08eddd6b78204cb2df0e12280cd6481225bdae625ad42eb74df04eae2b0acaa0125d03cb41620e7902754dd80bf76ce535210f06187bd1fefd476b2dacd81a00eb6f2123d24f45f44a713a2340a51edc0b3a65c3940e10d0c2ec9aa161e15eb49cc6e26fd95900d371d73bbf44ed4a79302fef4ba3649db" />
+</sigs>
+<perms />
+</package>
+<package name="com.android.providers.drm" codePath="/system/app/DrmProvider.apk" system="true" ts="1373459064000" version="4" sharedUserId="10011">
+<sigs count="1">
+<cert index="5" />
+</sigs>
+</package>
+<package name="com.android.htmlviewer" codePath="/system/app/HTMLViewer.apk" system="true" ts="1373459064000" version="4" userId="10013">
+<sigs count="1">
+<cert index="8" />
+</sigs>
+</package>
+<package name="com.example.imwatchd" codePath="/data/app/com.example.imwatchd.apk" system="false" ts="1406518565000" version="1" userId="10039">
+<sigs count="1">
+<cert index="2" />
+</sigs>
+<perms />
+</package>
+<package name="it.imwatch.sport" codePath="/system/app/it.imwatch.sport.apk" system="true" ts="1369917035000" version="1" userId="10017">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="com.android.packageinstaller" codePath="/system/app/PackageInstaller.apk" system="true" ts="1373459064000" version="4" userId="10023">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="android" codePath="/system/framework/framework-res.apk" system="true" ts="1373459064000" version="4" sharedUserId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.twitter" codePath="/system/app/it.kynetics.imwatch.twitter.apk" system="true" ts="1373618195000" version="2" userId="10024">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.kynetics.imwatch.weather" codePath="/system/app/it.kynetics.imwatch.weather.apk" system="true" ts="1373618217000" version="1" userId="10018">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<package name="it.imwatch.tuner" codePath="/data/app/it.imwatch.tuner.apk" system="false" ts="1406488784000" version="1" userId="10033" installer="it.kynetics.imwatch.imagent">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+<perms />
+</package>
+<package name="android.tts" codePath="/system/app/TtsService.apk" system="true" ts="1373459064000" version="4" userId="10001">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+</package>
+<package name="com.android.providers.calendar" codePath="/system/app/CalendarProvider.apk" system="true" ts="1373459064000" version="4" sharedUserId="10019">
+<sigs count="1">
+<cert index="8" />
+</sigs>
+</package>
+<package name="it.imwatch.torch" codePath="/data/app/it.imwatch.torch.apk" system="false" ts="1406488827000" version="1" userId="10037" installer="it.kynetics.imwatch.imagent">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+<perms />
+</package>
+<package name="mx.consultware.suitch" codePath="/data/app/mx.consultware.suitch.apk" system="false" ts="1407198182000" version="1" userId="10045">
+<sigs count="1">
+<cert index="2" />
+</sigs>
+<perms>
+<item name="android.permission.INTERNET" />
+<item name="android.permission.ACCESS_NETWORK_STATE" />
+<item name="android.permission.READ_CONTACTS" />
+</perms>
+</package>
+<package name="it.kynetics.imwatch.images" codePath="/system/app/it.kynetics.imwatch.images.apk" system="true" ts="1373617989000" version="2" userId="10025">
+<sigs count="1">
+<cert index="1" />
+</sigs>
+</package>
+<preferred-packages />
+<preferred-activities>
+<item name="it.imwatch.launcher.bertha/.LauncherActivity" match="100000" set="2">
+<set name="it.kynetics.imwatch.watch/.WatchActivity" />
+<set name="it.imwatch.launcher.bertha/.LauncherActivity" />
+<filter>
+<action name="android.intent.action.MAIN" />
+<cat name="android.intent.category.HOME" />
+<cat name="android.intent.category.DEFAULT" />
+</filter>
+</item>
+</preferred-activities>
+<shared-user name="android.uid.phone" userId="1001">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+<perms />
+</shared-user>
+<shared-user name="android.uid.shared" userId="10002">
+<sigs count="1">
+<cert index="3" />
+</sigs>
+<perms>
+<item name="android.permission.INTERNET" />
+<item name="android.permission.READ_USER_DICTIONARY" />
+<item name="android.permission.READ_SYNC_STATS" />
+<item name="android.permission.SUBSCRIBED_FEEDS_READ" />
+<item name="android.permission.ACCESS_NETWORK_STATE" />
+<item name="android.permission.WAKE_LOCK" />
+<item name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<item name="android.permission.ACCESS_COARSE_LOCATION" />
+<item name="android.permission.WRITE_USER_DICTIONARY" />
+<item name="android.permission.GET_ACCOUNTS" />
+<item name="android.permission.VIBRATE" />
+<item name="android.permission.SUBSCRIBED_FEEDS_WRITE" />
+<item name="android.permission.WRITE_CONTACTS" />
+<item name="android.permission.CALL_PRIVILEGED" />
+<item name="android.permission.READ_PHONE_STATE" />
+<item name="android.permission.MODIFY_PHONE_STATE" />
+<item name="android.permission.READ_CONTACTS" />
+</perms>
+</shared-user>
+<shared-user name="android.media" userId="10011">
+<sigs count="1">
+<cert index="5" />
+</sigs>
+<perms>
+<item name="android.permission.INTERNET" />
+<item name="android.permission.WRITE_SETTINGS" />
+<item name="android.permission.ACCESS_CACHE_FILESYSTEM" />
+<item name="android.permission.SEND_DOWNLOAD_COMPLETED_INTENTS" />
+<item name="android.permission.ACCESS_DRM" />
+<item name="android.permission.ACCESS_NETWORK_STATE" />
+<item name="android.permission.CAMERA" />
+<item name="android.permission.SET_WALLPAPER" />
+<item name="android.permission.WAKE_LOCK" />
+<item name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<item name="android.permission.RECORD_AUDIO" />
+<item name="android.permission.RECEIVE_WAP_PUSH" />
+<item name="android.permission.ACCESS_DOWNLOAD_MANAGER" />
+<item name="android.permission.RECEIVE_BOOT_COMPLETED" />
+<item name="android.permission.ACCESS_FINE_LOCATION" />
+</perms>
+</shared-user>
+<shared-user name="android.uid.calendar" userId="10019">
+<sigs count="1">
+<cert index="8" />
+</sigs>
+<perms>
+<item name="android.permission.SUBSCRIBED_FEEDS_WRITE" />
+<item name="android.permission.INTERNET" />
+<item name="android.permission.READ_SYNC_STATS" />
+<item name="android.permission.SUBSCRIBED_FEEDS_READ" />
+<item name="android.permission.WRITE_SYNC_SETTINGS" />
+<item name="android.permission.READ_CALENDAR" />
+<item name="android.permission.RECEIVE_BOOT_COMPLETED" />
+<item name="android.permission.READ_SYNC_SETTINGS" />
+<item name="android.permission.WRITE_CALENDAR" />
+<item name="android.permission.GET_ACCOUNTS" />
+</perms>
+</shared-user>
+<shared-user name="android.uid.system" userId="1000">
+<sigs count="1">
+<cert index="0" />
+</sigs>
+<perms>
+<item name="android.permission.DELETE_PACKAGES" />
+<item name="android.permission.INTERNET" />
+<item name="android.permission.ACCESS_WIFI_STATE" />
+<item name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS" />
+<item name="android.permission.BROADCAST_STICKY" />
+<item name="android.permission.CHANGE_CONFIGURATION" />
+<item name="android.permission.HARDWARE_TEST" />
+<item name="android.permission.WRITE_USER_DICTIONARY" />
+<item name="android.permission.CLEAR_APP_USER_DATA" />
+<item name="android.permission.BLUETOOTH" />
+<item name="android.permission.VIBRATE" />
+<item name="android.permission.MASTER_CLEAR" />
+<item name="it.kynetics.imwatch.permission.SHUTDOWN" />
+<item name="android.permission.ACCESS_DOWNLOAD_MANAGER" />
+<item name="it.kynetics.imwatch.iws.START_STOP_IWS" />
+<item name="android.permission.WRITE_CONTACTS" />
+<item name="android.permission.READ_PHONE_STATE" />
+<item name="android.permission.RECEIVE_BOOT_COMPLETED" />
+<item name="android.permission.READ_CONTACTS" />
+<item name="android.permission.SET_PREFERRED_APPLICATIONS" />
+<item name="android.permission.ACCESS_CHECKIN_PROPERTIES" />
+<item name="android.permission.SET_TIME_ZONE" />
+<item name="android.permission.READ_USER_DICTIONARY" />
+<item name="android.permission.WRITE_APN_SETTINGS" />
+<item name="android.permission.WRITE_SETTINGS" />
+<item name="android.permission.ACCESS_NETWORK_STATE" />
+<item name="android.permission.WAKE_LOCK" />
+<item name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<item name="android.permission.PACKAGE_USAGE_STATS" />
+<item name="android.permission.ACCESS_COARSE_LOCATION" />
+<item name="android.permission.WRITE_SECURE_SETTINGS" />
+<item name="android.permission.BATTERY_STATS" />
+<item name="android.permission.CALL_PHONE" />
+<item name="android.permission.INSTALL_PACKAGES" />
+<item name="android.permission.MODIFY_AUDIO_SETTINGS" />
+<item name="android.permission.CHANGE_WIFI_STATE" />
+<item name="android.permission.MODIFY_PHONE_STATE" />
+<item name="android.permission.RESTART_PACKAGES" />
+<item name="android.permission.BLUETOOTH_ADMIN" />
+</perms>
+</shared-user>
+</packages>

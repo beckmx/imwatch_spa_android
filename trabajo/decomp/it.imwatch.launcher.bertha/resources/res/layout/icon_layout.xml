@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<it.imwatch.common.RTLButton xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="6pt"
+    android:textColor="#fff"
+    android:ellipsize="end"
+    android:gravity="top|center_horizontal"
+    android:id="@+id/txt_label"
+    android:background="#0000"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:maxWidth="120dp"
+    android:text="MAH"
+    android:lines="1"
+    android:drawableTop="@drawable/ic_bertha"
+    android:drawablePadding="5dp"/>

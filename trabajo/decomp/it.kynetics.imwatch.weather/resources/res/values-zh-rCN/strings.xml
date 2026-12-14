@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">程序配置</string>
+    <string name="application_configuration_dialog_message">程序配置丢失。检查 i\'m Cloud</string>
+    <string name="application_connection_dialog_title">程序连接</string>
+    <string name="application_connection_dialog_message">无网络连接</string>
+    <string name="service_disconnected">现在无法呼叫。 请稍候再试</string>
+    <string name="emergency_call_dialog_number_for_display">急救或报警电话</string>
+    <string name="no_preferred_phone">无电话设为最喜爱</string>
+    <string name="no_preferred_phone_connected">无电话连接</string>
+    <string name="device_disconnected">藍牙无法配对.请重试.</string>
+    <string name="hfp_disconnected">蓝牙通话预置文件未被启用。 启用并重试</string>
+    <string name="dialog_bluetooth_power_title">蓝亚禁用</string>
+    <string name="dialog_bluetooth_power_message">蓝亚在禁用状态。 要启用并继续吗?</string>
+    <string name="contact_service_disconnected">现在无法下载联系人。 请稍候再试</string>
+    <string name="app_name">天气</string>
+    <string name="today">今日</string>
+    <string name="sunny">晴</string>
+    <string name="chance_of_snow">可能有雪</string>
+    <string name="chance_of_storm">可能有暴风雨</string>
+    <string name="cloudy">多云</string>
+    <string name="dust">粉尘</string>
+    <string name="flurries">小雪</string>
+    <string name="fog">雾</string>
+    <string name="icy">冰冻</string>
+    <string name="mist">薄雾</string>
+    <string name="mostly_cloudy">大部多云</string>
+    <string name="partly_cloudy">局部多云</string>
+    <string name="rain">降雨</string>
+    <string name="rain_snow">雨雪</string>
+    <string name="showers">阵雨</string>
+    <string name="smoke">烟雾</string>
+    <string name="snow">降雪</string>
+    <string name="storm">风暴</string>
+    <string name="chance_of_rain">可能有雨</string>
+    <string name="thunderstorm">雷雨</string>
+    <string name="haze">薄烟</string>
+    <string name="sleet">雨夹雪</string>
+    <string name="error_wrong_location">你选择的地点有一些未被找到。访问i\'m Cloud 网站检查你的配置。</string>
+    <string name="error_wrong_home_location">你选择的标识位置未被找到。访问i\'m Cloud 网站检查你的配置。</string>
+</resources>

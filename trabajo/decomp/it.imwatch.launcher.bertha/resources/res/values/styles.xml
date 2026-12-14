@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PageIndicatorDefaults" parent="@android:style/Theme">
+        <item name="vpiIconPageIndicatorStyle">@style/Widget.IconPageIndicator</item>
+        <item name="vpiTabPageIndicatorStyle">@style/Widget.TabPageIndicator</item>
+    </style>
+    <style name="Widget" parent="">
+    </style>
+    <style name="Widget.TabPageIndicator" parent="@style/Widget">
+        <item name="android:textAppearance">@style/TextAppearance.TabPageIndicator</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/vpi__tab_indicator</item>
+        <item name="android:paddingLeft">22dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingRight">22dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="TextAppearance.TabPageIndicator" parent="@style/Widget">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/vpi__dark_theme</item>
+    </style>
+    <style name="Widget.IconPageIndicator" parent="@style/Widget">
+        <item name="android:layout_marginLeft">6dp</item>
+        <item name="android:layout_marginRight">6dp</item>
+    </style>
+    <style name="Theme" parent="@android:style/Theme">
+        <item name="android:windowBackground">@null</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="AppsGridStyle" parent="">
+        <item name="android:layout_gravity">center</item>
+        <item name="android:drawSelectorOnTop">false</item>
+        <item name="android:horizontalSpacing">10dp</item>
+        <item name="android:verticalSpacing">@dimen/drawer_vspace</item>
+        <item name="android:numColumns">2</item>
+        <item name="android:fastScrollEnabled">true</item>
+    </style>
+    <style name="AppsListStyle" parent="">
+        <item name="android:drawSelectorOnTop">false</item>
+        <item name="android:fastScrollEnabled">true</item>
+    </style>
+    <style name="AppIcon" parent="">
+        <item name="android:gravity">center</item>
+        <item name="android:background">#0ff</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="AppIconLabel" parent="">
+        <item name="android:textSize">6pt</item>
+        <item name="android:textColor">@android:color/primary_text_dark</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:gravity">bottom|center_horizontal</item>
+        <item name="android:layout_gravity">bottom|center_horizontal</item>
+        <item name="android:background">#f00</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:text">Icon label</item>
+        <item name="android:lines">2</item>
+        <item name="android:minLines">2</item>
+        <item name="android:drawableTop">@android:drawable/sym_def_app_icon</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="android:layout_alignParentBottom">true</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+    <style name="WeatherText" parent="">
+        <item name="android:textSize">@dimen/weather_text_size</item>
+        <item name="android:textColor">@color/weather_text_color</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">false</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+    <style name="DigitalClockStyle" parent="">
+        <item name="android:textSize">@dimen/digitalclock_text_size</item>
+        <item name="android:textColor">@color/digitalclock_text_color</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">false</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">5dp</item>
+        <item name="android:lines">1</item>
+        <item name="android:layout_alignParentTop">true</item>
+        <item name="android:inputType">time</item>
+    </style>
+    <style name="DigitalClockStyle.Date" parent="@style/DigitalClockStyle">
+        <item name="android:textSize">@dimen/digitalclock_date_text_size</item>
+        <item name="android:textColor">@color/digitalclock_date_text_color</item>
+        <item name="android:layout_marginTop">140dp</item>
+        <item name="android:inputType">date</item>
+    </style>
+    <style name="EmptyMessage" parent="">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:gravity">center</item>
+        <item name="android:text">@string/empty_apps_message</item>
+    </style>
+    <style name="Theme.imWatch.Launcher" parent="@android:style/Theme.Black.NoTitleBar">
+    </style>
+</resources>

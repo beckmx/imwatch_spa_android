@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Konfigurace apl.</string>
+    <string name="application_configuration_dialog_message">Chybějící konfigurace apl. Zkontrolujte i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Spojení s apl.</string>
+    <string name="application_connection_dialog_message">Chybí připojení na internet</string>
+    <string name="service_disconnected">Nyní není možné provést hovor. Zkuste znovu za chvíli</string>
+    <string name="emergency_call_dialog_number_for_display">Číslo tísňové linky</string>
+    <string name="no_preferred_phone">Žádný telefon není nastaven jako oblíbený</string>
+    <string name="no_preferred_phone_connected">Žádný telefon není připojen</string>
+    <string name="device_disconnected">Profil Bluetooth není připojený. Zkuste znovu.</string>
+    <string name="hfp_disconnected">Profil hovorů Bluetooth není aktivován. Aktivujte jej a zkuste znovu</string>
+    <string name="dialog_bluetooth_power_title">Vypnutý Bluetooth</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth je vypnutý. Přejete si jej zapnout a pokračovat?</string>
+    <string name="contact_service_disconnected">Nyní není možné stáhnout kontakty. Zkuste znovu za chvíli</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">Aktualizace firmwaru</string>
+    <string name="notification_text_new_firmware">Byl vydán nový firmware!</string>
+    <string name="notification_title_offline">Offline</string>
+    <string name="message_new_firmware">Byl vydán nový firmware. Navštivte, prosím, internetovou stránku i\'m Cloud za účelem jeho stažení a proveďte aktualizaci svého zařízení.</string>
+    <string name="notification_text_offline">Zařízení je offline</string>
+    <string name="notification_title_update_error">Chyba i\'m Cloud</string>
+    <string name="notification_text_update_error">Chyba kontaktování i\'m Cloud</string>
+    <string name="notification_title_confirmation">Zaregistrovat zařízení</string>
+    <string name="notification_text_confirmation">Klikněte zde za účelem potvrzení</string>
+    <string name="message_confirmation">Potvrďte, prosím, že si přejete zaregistrovat toto zařízení níže zobrazenému uživateli. Když si myslíte, že se jedná o chybu, odepřete zaregistrování.</string>
+    <string name="confirm">Potvrdit</string>
+    <string name="deny">Odmítnout</string>
+    <string name="notification_title_new_terms">Smluvní podmínky</string>
+    <string name="notification_text_new_terms">Přijměte nové smluvní podmínky</string>
+    <string name="message_new_terms">Navštivte, prosím, internetovou stránku i\'m Cloud a přijměte nové smluvní podmínky v části \'Osobní informace\'.</string>
+    <string name="message_register_device">Navštivte, prosím, internetovou stránku i\'m Cloud a zaregistrujte své zařízení.</string>
+    <string name="message_remove_device">Něco proběhlo chybně v souvislosti s registrací vašeho zařízení. Zkuste navštívit internetovou stránku i\'m Cloud znovu, odstraňte z ní své zařízení a poté jej znovu zaregistrujte. Když problém přetrvává, obraťte se na podporu.</string>
+    <string name="sync_status_notif_title">Nesynchronizováno</string>
+    <string name="sync_status_notif_summary">Klikni za účelem provedení synchronizace</string>
+    <string name="fake_data_message">Údaje zobrazené v některých apl. slouží pouze jako příklad. Proveď konfiguraci svých apl. na i\'m Cloud.</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">應用程式設定</string>
+    <string name="application_configuration_dialog_message">遺失應用程式設定。請檢查i\'m Cloud</string>
+    <string name="application_connection_dialog_title">應用程式連線</string>
+    <string name="application_connection_dialog_message">無網際網路連線</string>
+    <string name="service_disconnected">現在無法呼叫。 請稍候再試</string>
+    <string name="emergency_call_dialog_number_for_display">緊急電話號碼</string>
+    <string name="no_preferred_phone">無電話設為最喜愛</string>
+    <string name="no_preferred_phone_connected">無電話連接</string>
+    <string name="device_disconnected">藍牙無法配對.請重試.</string>
+    <string name="hfp_disconnected">藍牙通話預置文件未被啟用。 啟用並重試</string>
+    <string name="dialog_bluetooth_power_title">藍亞禁用</string>
+    <string name="dialog_bluetooth_power_message">藍亞在禁用狀態。 要啟用並繼續嗎?</string>
+    <string name="contact_service_disconnected">現在無法下載聯系人。 請稍候再試</string>
+    <string name="app_name">天氣</string>
+    <string name="today">今日</string>
+    <string name="sunny">晴天</string>
+    <string name="chance_of_snow">可能下雪</string>
+    <string name="chance_of_storm">可能有暴風雨</string>
+    <string name="cloudy">陰天</string>
+    <string name="dust">沙塵</string>
+    <string name="flurries">少量降雪</string>
+    <string name="fog">濃霧</string>
+    <string name="icy">結冰</string>
+    <string name="mist">薄霧</string>
+    <string name="mostly_cloudy">晴時多雲</string>
+    <string name="partly_cloudy">部分多雲</string>
+    <string name="rain">雨天</string>
+    <string name="rain_snow">雨雪混合</string>
+    <string name="showers">大雨</string>
+    <string name="smoke">煙霧</string>
+    <string name="snow">下雪</string>
+    <string name="storm">暴風雨</string>
+    <string name="chance_of_rain">可能下雨</string>
+    <string name="thunderstorm">雷雨</string>
+    <string name="haze">薄煙</string>
+    <string name="sleet">冰珠</string>
+    <string name="error_wrong_location">你選擇的地點有一些未被找到。訪問i\'m Cloud 網站檢查你的配置。</string>
+    <string name="error_wrong_home_location">你選擇的標識位置未被找到。訪問i\'m Cloud 網站檢查你的配置。</string>
+</resources>

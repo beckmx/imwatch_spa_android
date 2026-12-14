@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">Configurazione app</string>
+    <string name="application_configuration_dialog_message">Conf. app mancante. Controlla i\'m Cloud</string>
+    <string name="application_connection_dialog_title">Conn. app</string>
+    <string name="application_connection_dialog_message">Nessuna connessione ad internet</string>
+    <string name="service_disconnected">Impossibile effettuare una chiamata ora. Riprova tra un momento</string>
+    <string name="emergency_call_dialog_number_for_display">Numero di emergenza</string>
+    <string name="no_preferred_phone">Nessun telefono configurato come preferito</string>
+    <string name="no_preferred_phone_connected">Nessun telefono connesso</string>
+    <string name="device_disconnected">Profilo Bluetooth non connesso. Riprova.</string>
+    <string name="hfp_disconnected">Profilo Bluetooth Chiamate non connesso. Attivalo e riprova.</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth spento</string>
+    <string name="dialog_bluetooth_power_message">Il bluetooth è spento. Vuoi accenderlo e continuare?</string>
+    <string name="contact_service_disconnected">Impossibile scaricare i contatti ora. Riprova tra un momento</string>
+    <string name="app_name">Meteo</string>
+    <string name="today">Oggi</string>
+    <string name="sunny">Sereno</string>
+    <string name="chance_of_snow">Possibilità di neve</string>
+    <string name="chance_of_storm">Possibili temporali</string>
+    <string name="cloudy">Nuvoloso</string>
+    <string name="dust">Polvere</string>
+    <string name="flurries">Rovesci</string>
+    <string name="fog">Nebbia</string>
+    <string name="icy">Ghiaccio</string>
+    <string name="mist">Foschia</string>
+    <string name="mostly_cloudy">Nuvoloso</string>
+    <string name="partly_cloudy">Parzialmente nuvoloso</string>
+    <string name="rain">Pioggia</string>
+    <string name="rain_snow">Neve mista a pioggia</string>
+    <string name="showers">Acquazzoni</string>
+    <string name="smoke">Fumo</string>
+    <string name="snow">Neve</string>
+    <string name="storm">Temporale</string>
+    <string name="chance_of_rain">Possibili piogge</string>
+    <string name="thunderstorm">Temporali</string>
+    <string name="haze">Foschia</string>
+    <string name="sleet">Nevischio</string>
+    <string name="error_wrong_location">Alcune delle località scelte non sono state trovate. Vai sul sito i\'m Cloud e verifica la tua configurazione.</string>
+    <string name="error_wrong_home_location">La posizione locale scelta non può essere trovata. Vai sul sito i\'m Cloud e verifica la tua configurazione.</string>
+</resources>

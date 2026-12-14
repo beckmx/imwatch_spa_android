@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">App configuration</string>
+    <string name="application_configuration_dialog_message">Missing app configuration. Check i\'m Cloud</string>
+    <string name="application_connection_dialog_title">App connection</string>
+    <string name="application_connection_dialog_message">No internet connection</string>
+    <string name="service_disconnected">Unable to start calling now. Try again soon.</string>
+    <string name="emergency_call_dialog_number_for_display">Número de emergencia</string>
+    <string name="no_preferred_phone">No preferred phone configured.</string>
+    <string name="no_preferred_phone_connected">No phone is connected.</string>
+    <string name="device_disconnected">Bluetooth profile not connected. Try again.</string>
+    <string name="hfp_disconnected">Bluetooth Calls profile not connected. Turn it on and try again.</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth is turned off</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth is off. Do you want turn it on and continue ?</string>
+    <string name="contact_service_disconnected">Unable to download contacts now. Try again soon.</string>
+    <string name="application_name">i\'m Watch Launcher</string>
+    <string name="activity_not_found">Application is not installed on your i\'m Watch.</string>
+    <string name="choose_application_dialog">Choose quick app</string>
+    <string name="empty_apps_message">No apps to show</string>
+    <string name="call_log_details_error">Unable to get details for the call log entry.</string>
+    <string name="error_service_disconnected">Connection to i\'m Watch Service lost.</string>
+    <string name="notif_missedCallTitle">Missed call</string>
+    <string name="notif_missedCallsTitle">Missed calls</string>
+    <string name="notif_missedCallsMsg">%s calls</string>
+    <string name="notif_missedCallTicker">Missed call from %s</string>
+    <string name="clear_log_confirm">Are you sure you want to clear the call log?</string>
+    <string name="ack_all_log_confirm">Are you sure you want to mark all call log entries as read?</string>
+    <string name="call_log_entry_mark_read">Mark as read</string>
+    <string name="call_log_entry_call">Call</string>
+    <string name="call_log_entry_remove">Remove from log</string>
+    <string name="unknown">Unknown caller</string>
+    <string name="private_num">Private number</string>
+    <string name="call_error">Unable to start the call.</string>
+</resources>

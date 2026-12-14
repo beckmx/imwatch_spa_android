@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">アプリの設定</string>
+    <string name="application_configuration_dialog_message">アプリの設定が見つかりません。i\'m Cloudをチェックしてください</string>
+    <string name="application_connection_dialog_title">アプリの接続</string>
+    <string name="application_connection_dialog_message">インターネットに接続されていません</string>
+    <string name="service_disconnected">今、電話をすることはできません。 しばらくしてから試してください。</string>
+    <string name="emergency_call_dialog_number_for_display">緊急通報番号</string>
+    <string name="no_preferred_phone">お気に入りの電話が設定されていません</string>
+    <string name="no_preferred_phone_connected">接続されている電話が存在しません</string>
+    <string name="device_disconnected">Bluetooth プロファイルが未接続です。 再試行してください。</string>
+    <string name="hfp_disconnected">Bluetoothを使った電話のプロファイルが有効化されていません。 有効化して再試行してください。</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth OFF</string>
+    <string name="dialog_bluetooth_power_message">BluetoothがOFFになっています。 BluetoothをONにして続けますか？</string>
+    <string name="contact_service_disconnected">今、連絡先をダウンロードすることはできません。 しばらくしてから試してください。</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">ファームウェアの更新</string>
+    <string name="notification_text_new_firmware">新しいファームウェアがリリースされました！</string>
+    <string name="notification_title_offline">オフライン</string>
+    <string name="message_new_firmware">新しいファームウェアがリリースされました。 i\'m Cloud のサイトからダウンロードしてデバイスを更新してください。</string>
+    <string name="notification_text_offline">デバイスはオフラインです</string>
+    <string name="notification_title_update_error">i\'m Cloud のエラー</string>
+    <string name="notification_text_update_error">i\'m Cloud の接続エラー</string>
+    <string name="notification_title_confirmation">デバイスの登録</string>
+    <string name="notification_text_confirmation">こちらをクリックして確定</string>
+    <string name="message_confirmation">下に表示されたユーザーのためにこのデバイスの登録をすることが正しい場合は確定してください。 正しくない場合は登録を否定してください。</string>
+    <string name="confirm">確定する</string>
+    <string name="deny">否定する</string>
+    <string name="notification_title_new_terms">約款</string>
+    <string name="notification_text_new_terms">新しい約款を承諾する</string>
+    <string name="message_new_terms">i\'m Cloud のウェブサイトに行き、 \'個人データ\' の欄にある新しい約款を承諾してください。</string>
+    <string name="message_register_device">i\'m Cloud のウェブサイトでデバイスの登録をしてください。</string>
+    <string name="message_remove_device">デバイスの登録で何かうまく行きませんでした。 i\'m Cloud のウェブサイトでデバイスを削除してから、再びデバイスの登録をしてください。 問題が継続する場合はサポートにお問い合わせください。</string>
+    <string name="sync_status_notif_title">同期化されていません</string>
+    <string name="sync_status_notif_summary">同期化するにはクリックします</string>
+    <string name="fake_data_message">いくつかのアプリで表示されるデータは例のデータですi\'m Cloudであなたのアプリを設定します。</string>
+</resources>

@@ -1,0 +1,4 @@
+/sys/module/lowmemorykiller/parameters/adj: 0,1,2,7,14,15
+/sys/module/lowmemorykiller/parameters/cost: 32
+/sys/module/lowmemorykiller/parameters/debug_level: 2
+/sys/module/lowmemorykiller/parameters/minfree: 1536,2048,4096,5120,5632,6144

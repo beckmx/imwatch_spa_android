@@ -1,0 +1,4 @@
+55501.67 48674.29
+2.60 2.62 2.31 2/307 21351
+Sat Dec 12 15:31:30 UTC 2026
+console=ttyAM0 rw ip=10.0.0.168:10.0.0.11::255.255.255.0::usb0: init=/init no_console_suspend consoleblank=0

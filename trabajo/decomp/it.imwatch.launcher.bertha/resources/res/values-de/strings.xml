@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">App-Konfiguration</string>
+    <string name="application_configuration_dialog_message">Fehlende App-Konfiguration. i\'m Cloud überprüfen</string>
+    <string name="application_connection_dialog_title">App-Verbindung</string>
+    <string name="application_connection_dialog_message">Keine Internetverbindung</string>
+    <string name="service_disconnected">Es kann kein Anruf durchgeführt werden. Versuchen Sie es gleich noch mal</string>
+    <string name="emergency_call_dialog_number_for_display">Notrufnummer</string>
+    <string name="no_preferred_phone">Kein Telefon als bevorzugt eingestellt</string>
+    <string name="no_preferred_phone_connected">Kein Telefon verbunden</string>
+    <string name="device_disconnected">Bluetooth-Profil nicht verbunden. Wiederholen.</string>
+    <string name="hfp_disconnected">Das Profil Anrufe Bluetooth ist nicht aktiviert. Aktivieren und nochmals versuchen</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth deaktiviert</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth ist deaktiviert. Bluetooth aktivieren und fortfahren?</string>
+    <string name="contact_service_disconnected">Die Kontakte können jetzt nicht heruntergeladen werden. Versuchen Sie es gleich noch mal</string>
+    <string name="application_name">Launcher i\'m Watch</string>
+    <string name="activity_not_found">Die Anwendung ist nicht auf Ihrer i\'m Watch installiert.</string>
+    <string name="choose_application_dialog">Schnellwahl-App auswählen</string>
+    <string name="empty_apps_message">Keine App zum Anzeigen</string>
+    <string name="call_log_details_error">Keine Details zum Eintrag in der Anrufliste verfügbar.</string>
+    <string name="error_service_disconnected">Keine Verbindung mehr zum i\'m-Watch-Service.</string>
+    <string name="notif_missedCallTitle">Verpasster Anruf</string>
+    <string name="notif_missedCallsTitle">Verpasste Anrufe</string>
+    <string name="notif_missedCallsMsg">%s verpasste Anrufe</string>
+    <string name="notif_missedCallTicker">Verpasster Anruf von %s</string>
+    <string name="clear_log_confirm">Wollen Sie die Anrufliste wirklich löschen?</string>
+    <string name="ack_all_log_confirm">Wollen Sie wirklich alle Einträge in der Anrufliste als gelesen markieren?</string>
+    <string name="call_log_entry_mark_read">Als gelesen markieren</string>
+    <string name="call_log_entry_call">Anrufen</string>
+    <string name="call_log_entry_remove">Aus der Liste entfernen</string>
+    <string name="unknown">Unbekannt</string>
+    <string name="private_num">Private Nummer</string>
+    <string name="call_error">Anrufaufbau nicht möglich.</string>
+    <string name="empty_message">Anrufliste leer</string>
+</resources>

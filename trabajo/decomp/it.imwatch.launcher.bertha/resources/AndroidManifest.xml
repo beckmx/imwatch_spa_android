@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="2"
+    android:versionName="1.1"
+    package="it.imwatch.launcher.bertha">
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.WRITE_CONTACTS"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="it.kynetics.imwatch.iws.START_STOP_IWS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.SET_PREFERRED_APPLICATIONS"/>
+    <uses-sdk
+        android:minSdkVersion="4"
+        android:targetSdkVersion="4"/>
+    <application
+        android:theme="@style/Theme.imWatch.Launcher"
+        android:label="@string/application_name"
+        android:icon="@drawable/ic_bertha"
+        android:process="android.process.acore">
+        <activity
+            android:name="it.imwatch.launcher.bertha.LauncherActivity"
+            android:clearTaskOnLaunch="true"
+            android:stateNotNeeded="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="nosensor">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.HOME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.MONKEY"/>
+                <category android:name="it.kynetics.imwatch.IMWATCH"/>
+            </intent-filter>
+        </activity>
+        <meta-data
+            android:name="android.app.default_searchable"
+            android:value="*"/>
+        <receiver
+            android:name="it.imwatch.launcher.bertha.utils.CallFinishReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="it.kynetics.imwatch.music.musicservicecommand.call_finished"/>
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="it.imwatch.launcher.bertha.CallLogHandlerService"
+            android:exported="false"/>
+    </application>
+</manifest>

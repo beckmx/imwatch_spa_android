@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="application_configuration_dialog_title">App configuration</string>
+    <string name="application_configuration_dialog_message">Missing app configuration. Check i\'m Cloud</string>
+    <string name="application_connection_dialog_title">App connection</string>
+    <string name="application_connection_dialog_message">No internet connection</string>
+    <string name="service_disconnected">Unable to start calling now. Try again soon.</string>
+    <string name="emergency_call_dialog_number_for_display">Emergency number</string>
+    <string name="no_preferred_phone">No preferred phone configured.</string>
+    <string name="no_preferred_phone_connected">No phone connected.</string>
+    <string name="device_disconnected">Bluetooth profile not connected. Try again.</string>
+    <string name="hfp_disconnected">Bluetooth Calls profile not connected. Turn it on and try again.</string>
+    <string name="dialog_bluetooth_power_title">Bluetooth is turned OFF</string>
+    <string name="dialog_bluetooth_power_message">Bluetooth is OFF. Do you want turn it ON and continue ?</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">Firmware Update</string>
+    <string name="notification_text_new_firmware">New firmware released!</string>
+    <string name="notification_title_offline">Offline</string>
+    <string name="message_new_firmware">A new firmware has been released. Please visit the i\'m Cloud website to download it and update your device.</string>
+    <string name="notification_text_offline">Device is offline</string>
+    <string name="notification_title_update_error">i\'m Cloud Error</string>
+    <string name="notification_text_update_error">Error contacting i\'m Cloud</string>
+    <string name="notification_title_confirmation">Register device</string>
+    <string name="notification_text_confirmation">Click here to confirm</string>
+    <string name="message_confirmation">Please confirm you want to register this device to the user displayed below. If you think this is an error, deny the registration.</string>
+    <string name="confirm">Confirm</string>
+    <string name="deny">Deny</string>
+    <string name="alert_foregorund_text">&lt;b&gt;%1$s&lt;/b&gt; is not behaving in a normal way.\nTha application will be killed</string>
+    <string name="alert_foreground_title">Warning</string>
+    <string name="notification_title_new_terms">Terms and Conditions</string>
+    <string name="notification_text_new_terms">Accept new terms and conditions</string>
+    <string name="message_new_terms">Please visit the i\'m Cloud website and accept the new Terms and Conditions under the \'Personal Info\' section.</string>
+    <string name="message_register_device">Please visit the i\'m Cloud website and register your device.</string>
+    <string name="message_remove_device">Something\'s wrong with your device registration. Try to visit the i\'m Cloud website, remove your device and then register it again. If the problem persists contact the support.</string>
+    <string name="perm_update_label">i\'m Cloud sync</string>
+    <string name="perm_update_description">Allows the app to receive its configuration and data from i\'m Cloud</string>
+    <string name="perm_update_internal_label">i\'m Cloud sync (system)</string>
+    <string name="perm_update_internal_description">Allows the system app to receive its configuration and data from i\'m Cloud</string>
+    <string name="sync_status_notif_title">Never Synced</string>
+    <string name="sync_status_notif_summary">Tap to sync your data</string>
+    <string name="fake_data_message">The data shown in some app are example data. Please configure your apps on i\'m Cloud.</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="application_configuration_dialog_title">程序配置</string>
+    <string name="application_configuration_dialog_message">程序配置丢失。检查 i\'m Cloud</string>
+    <string name="application_connection_dialog_title">程序连接</string>
+    <string name="application_connection_dialog_message">无网络连接</string>
+    <string name="service_disconnected">现在无法呼叫。 请稍候再试</string>
+    <string name="emergency_call_dialog_number_for_display">急救或报警电话</string>
+    <string name="no_preferred_phone">无电话设为最喜爱</string>
+    <string name="no_preferred_phone_connected">无电话连接</string>
+    <string name="device_disconnected">藍牙无法配对.请重试.</string>
+    <string name="hfp_disconnected">蓝牙通话预置文件未被启用。 启用并重试</string>
+    <string name="dialog_bluetooth_power_title">蓝亚禁用</string>
+    <string name="dialog_bluetooth_power_message">蓝亚在禁用状态。 要启用并继续吗?</string>
+    <string name="contact_service_disconnected">现在无法下载联系人。 请稍候再试</string>
+    <string name="app_name">I\'m Agent</string>
+    <string name="notification_title_new_firmware">固件更新</string>
+    <string name="notification_text_new_firmware">新固件发布!</string>
+    <string name="notification_title_offline">离线</string>
+    <string name="message_new_firmware">新固件版本已发布。 请访问i\'m Cloud网站下载并进行你的设备配置更新 。</string>
+    <string name="notification_text_offline">设备离线</string>
+    <string name="notification_title_update_error">i\'m Cloud 错误</string>
+    <string name="notification_text_update_error">到i\'m Cloud连接错误</string>
+    <string name="notification_title_confirmation">注册设备</string>
+    <string name="notification_text_confirmation">点击此区确认</string>
+    <string name="message_confirmation">请确认要为以下用户注册此设备。 如果你认为有错误，请拒绝注册。</string>
+    <string name="confirm">确认</string>
+    <string name="deny">拒绝</string>
+    <string name="notification_title_new_terms">条款和条件</string>
+    <string name="notification_text_new_terms">接受新条款和条件</string>
+    <string name="message_new_terms">请访问i\'m Cloud网站并在 \'个人资料\' 部分中\'接受新条款和条件。</string>
+    <string name="message_register_device">请访问i\'m Cloud网站并注册你的设备。</string>
+    <string name="message_remove_device">你的设备注册出现问题。 访问 i\'m Cloud 网站，删除你的设备并重新注册。 如果问题依然存在联系服务中心。</string>
+    <string name="sync_status_notif_title">Не синхронизирован</string>
+    <string name="sync_status_notif_summary">Щелкни, чтобы синхронизировать</string>
+    <string name="fake_data_message">Отображаемые в отдельных приложениях данные приведены в качестве примера. Сконфигурируй свои приложения в i\'m Cloud.</string>
+</resources>
